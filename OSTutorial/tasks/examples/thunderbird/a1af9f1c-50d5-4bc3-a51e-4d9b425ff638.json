@@ -1,0 +1,125 @@
+{
+  "id": "a1af9f1c-50d5-4bc3-a51e-4d9b425ff638",
+  "snapshot": "thunderbird",
+  "instruction": "Due to certain security considerations and the nature of my work, I prefer not to configure an incoming email service in Thunderbird. However, I still need to send emails. Can you help me set up Thunderbird to send emails from anonym-x2024@outlook.com without configuring its incoming email service?",
+  "source": "https://superuser.com/questions/1764409/how-to-send-email-with-thunderbird-without-configuring-an-incoming-email-service",
+  "config": [
+    {
+      "type": "download",
+      "parameters": {
+        "files": [
+          {
+            "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/thunderbird/15c3b339-88f7-4a86-ab16-e71c58dcb01e/thunderbird-profile-blank.tar.gz",
+            "path": "/home/user/thunderbird-profile-blank.tar.gz"
+          }
+        ]
+      }
+    },
+    {
+      "type": "execute",
+      "parameters": {
+        "command": [
+          "tar",
+          "-xzv",
+          "--recursive-unlink",
+          "-f",
+          "/home/user/thunderbird-profile-blank.tar.gz",
+          "-C",
+          "/home/user/"
+        ]
+      }
+    },
+    {
+      "type": "launch",
+      "parameters": {
+        "command": [
+          "/usr/bin/thunderbird"
+        ]
+      }
+    }
+  ],
+  "trajectory": "trajectories/99146c54-4f37-4ab8-9327-5f3291665e1e",
+  "related_apps": [
+    "thunderbird"
+  ],
+  "evaluator": {
+    "postconfig": [
+      {
+        "type": "close_window",
+        "parameters": {
+          "window_name": "Mail.thunderbird",
+          "strict": true,
+          "by_class": true
+        }
+      },
+      {
+        "type": "sleep",
+        "parameters": {
+          "seconds": 0.5
+        }
+      }
+    ],
+    "func": "check_thunderbird_prefs",
+    "result": {
+      "type": "vm_file",
+      "path": "/home/user/.thunderbird/6ex3j72p.default-release/prefs.js",
+      "dest": "thunder-prefs.js"
+    },
+    "expected": {
+      "type": "rule",
+      "rules": {
+        "expect": {
+          "mail.account.account1.identities": {
+            "method": "eq",
+            "ref": "id1"
+          },
+          "mail.account.account1.server": {
+            "method": "eq",
+            "ref": "server1"
+          },
+          "mail.identity.id1.useremail": {
+            "method": "eq",
+            "ref": "anonym-x2024@outlook.com"
+          },
+          "mail.identity.id1.smtpServer": {
+            "method": "eq",
+            "ref": "smtp1"
+          },
+          "mail.server.server1.hostname": {
+            "method": "in",
+            "ref": [
+              ".outlook.com",
+              "localhost"
+            ]
+          },
+          "mail.smtpserver.smtp1.hostname": {
+            "method": "eq",
+            "ref": "smtp-mail.outlook.com"
+          },
+          "mail.smtpserver.smtp1.port": {
+            "method": "eq",
+            "ref": 587
+          },
+          "mail.smtpserver.smtp1.try_ssl": {
+            "method": "eq",
+            "ref": 2
+          },
+          "mail.smtpserver.smtp1.authMethod": {
+            "method": "in",
+            "ref": [
+              3,
+              10
+            ]
+          },
+          "mail.smtpserver.smtp1.username": {
+            "method": "eq",
+            "ref": "anonym-x2024@outlook.com"
+          }
+        }
+      }
+    }
+  },
+  "proxy": false,
+  "fixed_ip": false,
+  "possibility_of_env_change": "low"
+}

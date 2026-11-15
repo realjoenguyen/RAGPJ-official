@@ -1,0 +1,26 @@
+{
+  "id": "5ca86c6f-f317-49d8-b6a7-b527541caae8",
+  "category": "gimp",
+  "instruction": "Could you help me download the logo of the University of Hong Kong in '.png' format using only GIMP's built-in features, without launching a separate web browser?",
+  "url": "",
+  "fetched_at_unix": 1770862114,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_batch_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/gimp/5ca86c6f-f317-49d8-b6a7-b527541caae8",
+    "article_markdown": "OSTutorial/human/gimp/5ca86c6f-f317-49d8-b6a7-b527541caae8/article_markdown.md",
+    "raw_json": "OSTutorial/human/gimp/5ca86c6f-f317-49d8-b6a7-b527541caae8/raw.json"
+  },
+  "images": {
+    "extracted_count": 1,
+    "downloaded_count": 0,
+    "failed_count": 1,
+    "reprocessed_at_unix": 1771738828
+  },
+  "source_type": "ai_generated",
+  "urls": [],
+  "task_sha256": "e06510bd6549e4458374c23a8ae16a75d8951f48c60b8526e21abf9eb2f37b1d"
+}

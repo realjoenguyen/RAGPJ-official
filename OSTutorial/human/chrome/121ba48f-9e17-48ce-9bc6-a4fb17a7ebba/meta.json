@@ -1,0 +1,26 @@
+{
+  "id": "121ba48f-9e17-48ce-9bc6-a4fb17a7ebba",
+  "category": "chrome",
+  "instruction": "Find Dota 2 game and add all DLC to cart.",
+  "url": "",
+  "fetched_at_unix": 1771737315,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_batch_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/chrome/121ba48f-9e17-48ce-9bc6-a4fb17a7ebba",
+    "article_markdown": "OSTutorial/human/chrome/121ba48f-9e17-48ce-9bc6-a4fb17a7ebba/article_markdown.md",
+    "raw_json": "OSTutorial/human/chrome/121ba48f-9e17-48ce-9bc6-a4fb17a7ebba/raw.json"
+  },
+  "images": {
+    "extracted_count": 13,
+    "downloaded_count": 0,
+    "failed_count": 13,
+    "reprocessed_at_unix": 1771738842
+  },
+  "source_type": "ai_generated",
+  "urls": [],
+  "task_sha256": "649ded27fe606d2c83f5e93320559aafbd944f7a50a63c9a35c65dda9c90b499"
+}

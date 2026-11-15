@@ -1,0 +1,50 @@
+{
+  "id": "04578141-1d42-4146-b9cf-6fab4ce5fd74",
+  "category": "libreoffice_impress",
+  "instruction": "Change the text color in the textboxes to on slide 1 yellow, red, and green, respectively, in top-to-bottom order. Use exactly these colors—no variations (e.g., no dark red, light green, etc.).",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189732,
+  "model": "gemini-3.8-flash",
+  "program": "libreoffice_impress",
+  "version": "7.3.7.2",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://books.libreoffice.org/en/IG70/IG7003-AddingFormattingText.html#toc43",
+    "meta_json": "OSTutorial/human/libreoffice_impress/04578141-1d42-4146-b9cf-6fab4ce5fd74/meta.json",
+    "task_dir": "OSTutorial/human/libreoffice_impress/04578141-1d42-4146-b9cf-6fab4ce5fd74"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "libreoffice font color toolbar button dropdown palette",
+      "\"libreoffice\" select textbox change font color",
+      "\"libreoffice\" \"impress\" font color \"standard\" palette \"Yellow\" \"Red\" \"Green\"",
+      "\"libreoffice impress\" format character font color",
+      "libreoffice impress select text inside shape or textbox shortcut",
+      "libreoffice change font color without selecting text",
+      "libreoffice color palette standard yellow red green hex rgb",
+      "libreoffice 7.3 color palette \"standard\" yellow red green"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/libreoffice_impress/04578141-1d42-4146-b9cf-6fab4ce5fd74",
+    "article_markdown": "OSTutorial/gemini/libreoffice_impress/04578141-1d42-4146-b9cf-6fab4ce5fd74/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/libreoffice_impress/04578141-1d42-4146-b9cf-6fab4ce5fd74/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/libreoffice_impress/04578141-1d42-4146-b9cf-6fab4ce5fd74/raw.json",
+    "meta_json": "OSTutorial/gemini/libreoffice_impress/04578141-1d42-4146-b9cf-6fab4ce5fd74/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/libreoffice_impress/04578141-1d42-4146-b9cf-6fab4ce5fd74/images/post_setup.png"
+  },
+  "task_sha256": "67dde29dabc9775fe4573747b0edd363963aecd0794aa7daf134248aafcebbd3"
+}

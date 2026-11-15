@@ -1,0 +1,25 @@
+{
+  "id": "8f080098-ddb1-424c-b438-4e96e5e4786e",
+  "category": "vlc",
+  "instruction": "Could you convert the song from this music video as an MP3 file? I'd like to have it on my device to play whenever I want. Please save the file just on the desktop and title the file \"Baby Justin Bieber.mp3.\" I really appreciate your help!",
+  "url": "https://medium.com/@jetscribe_ai/how-to-extract-mp3-audio-from-videos-using-vlc-media-player-beeef644ebfb",
+  "fetched_at_unix": 1771722005,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_batch_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/vlc/8f080098-ddb1-424c-b438-4e96e5e4786e",
+    "article_markdown": "OSTutorial/human/vlc/8f080098-ddb1-424c-b438-4e96e5e4786e/article_markdown.md",
+    "raw_json": "OSTutorial/human/vlc/8f080098-ddb1-424c-b438-4e96e5e4786e/raw.json"
+  },
+  "images": {
+    "extracted_count": 17,
+    "downloaded_count": 0,
+    "failed_count": 17,
+    "reprocessed_at_unix": 1771738823
+  },
+  "source_type": "human_with_url",
+  "task_sha256": "c651e4e38def8189b22a2481ba7c5c669106c63d4484f86fa16b884e0321bdcd"
+}

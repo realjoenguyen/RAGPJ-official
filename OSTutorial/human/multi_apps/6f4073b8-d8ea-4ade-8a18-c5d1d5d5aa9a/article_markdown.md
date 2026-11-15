@@ -1,0 +1,4 @@
+1. Examine the open spreadsheet to identify the names of the three machine learning conferences and the specific years (2013 through 2019) for which locations are missing.
+2. Open a web browser and search for the official host city of each conference for every year listed in the file.
+3. Click on the vacant cells in the location column of the spreadsheet and enter the name of the city found for each corresponding conference and year.
+4. Once all the location information has been entered, click the "Save" icon in the toolbar or go to "File" > "Save" to update the file at `/home/user/Desktop/ConferenceCity.xlsx`.

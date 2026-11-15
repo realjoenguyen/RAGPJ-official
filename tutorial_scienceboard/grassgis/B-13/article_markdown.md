@@ -1,0 +1,1 @@
+Infeasible. The current map loaded and displayed in GRASS GIS is a vector map (`boundary_region@PERMANENT`), not a raster map, so raster statistics cannot be generated or reported for the current map.

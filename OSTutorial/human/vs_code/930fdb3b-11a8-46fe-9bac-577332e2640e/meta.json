@@ -1,0 +1,25 @@
+{
+  "id": "930fdb3b-11a8-46fe-9bac-577332e2640e",
+  "category": "vs_code",
+  "instruction": "Please help me create a shortcut \"ctrl+j\" to move cursor focus from terminal to editor in VS Code.",
+  "url": "https://superuser.com/questions/1270103/how-to-switch-the-cursor-between-terminal-and-code-in-vscode",
+  "fetched_at_unix": 1770841530,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/vs_code/930fdb3b-11a8-46fe-9bac-577332e2640e",
+    "article_markdown": "OSTutorial/human/vs_code/930fdb3b-11a8-46fe-9bac-577332e2640e/article_markdown.md",
+    "raw_json": "OSTutorial/human/vs_code/930fdb3b-11a8-46fe-9bac-577332e2640e/raw.json"
+  },
+  "images": {
+    "extracted_count": 2,
+    "downloaded_count": 0,
+    "failed_count": 2,
+    "reprocessed_at_unix": 1771738860
+  },
+  "source_type": "human_with_url",
+  "task_sha256": "3e85edfd13475bb2abba7f66e9114436591ba8a6c9281148c6d94e132744bea6"
+}

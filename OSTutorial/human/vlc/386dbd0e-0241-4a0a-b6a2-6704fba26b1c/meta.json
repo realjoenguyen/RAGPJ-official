@@ -1,0 +1,28 @@
+{
+  "id": "386dbd0e-0241-4a0a-b6a2-6704fba26b1c",
+  "category": "vlc",
+  "instruction": "I am reading lecture note in PDF while a music video is running in VLC media player. But I find I need to switch to the player every time I need to pause/start.Could you help me change the setting to allow pausing the video using keyboard shortcut without minimizing the PDF reader? I want to focus on the lecture note and don't be disturbed by the app switching.",
+  "url": "https://superuser.com/questions/1708415/pause-and-play-vlc-in-background?rq=1",
+  "fetched_at_unix": 1770841517,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/vlc/386dbd0e-0241-4a0a-b6a2-6704fba26b1c",
+    "article_markdown": "OSTutorial/human/vlc/386dbd0e-0241-4a0a-b6a2-6704fba26b1c/article_markdown.md",
+    "raw_json": "OSTutorial/human/vlc/386dbd0e-0241-4a0a-b6a2-6704fba26b1c/raw.json"
+  },
+  "images": {
+    "extracted_count": 1,
+    "downloaded_count": 0,
+    "failed_count": 1,
+    "reprocessed_at_unix": 1771738820
+  },
+  "source_type": "human_with_url",
+  "urls": [
+    "https://superuser.com/questions/1708415/pause-and-play-vlc-in-background?rq=1"
+  ],
+  "task_sha256": "d50d32e24b08c341231a8224cbc1da056ddbd5c23e30119c4c1b15c76681c50b"
+}

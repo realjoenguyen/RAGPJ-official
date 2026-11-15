@@ -1,0 +1,50 @@
+{
+  "id": "e1fc0df3-c8b9-4ee7-864c-d0b590d3aa56",
+  "category": "multi_apps",
+  "instruction": "Install LanguageTool extension for my LibreOffice",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189768,
+  "model": "gemini-3.8-flash",
+  "program": "multi_apps",
+  "version": "task-dependent: Google Chrome 130.0.6723.58; GIMP 2.10.30; LibreOffice 7.3.7.2; Mozilla Thunderbird 115.6.0; VLC 3.0.16; Visual Studio Code 1.85.1",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://github.com/languagetool-org/languagetool-for-libreoffice",
+    "meta_json": "OSTutorial/human/multi_apps/e1fc0df3-c8b9-4ee7-864c-d0b590d3aa56/meta.json",
+    "task_dir": "OSTutorial/human/multi_apps/e1fc0df3-c8b9-4ee7-864c-d0b590d3aa56"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "LanguageTool.oxt download direct link",
+      "libreoffice extensions languagetool oxt",
+      "LanguageTool LibreOffice extension oxt url",
+      "LanguageTool Java requirement LibreOffice Ubuntu",
+      "LibreOffice Extension Manager menu Tools",
+      "LibreOffice install extension Extension Manager shortcut",
+      "LanguageTool extension LibreOffice download install",
+      "LanguageTool libreoffice get more extensions online"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/multi_apps/e1fc0df3-c8b9-4ee7-864c-d0b590d3aa56",
+    "article_markdown": "OSTutorial/gemini/multi_apps/e1fc0df3-c8b9-4ee7-864c-d0b590d3aa56/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/multi_apps/e1fc0df3-c8b9-4ee7-864c-d0b590d3aa56/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/multi_apps/e1fc0df3-c8b9-4ee7-864c-d0b590d3aa56/raw.json",
+    "meta_json": "OSTutorial/gemini/multi_apps/e1fc0df3-c8b9-4ee7-864c-d0b590d3aa56/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/multi_apps/e1fc0df3-c8b9-4ee7-864c-d0b590d3aa56/images/post_setup.png"
+  },
+  "task_sha256": "5f787734870fa59b1677a2ebe2f4d91a00bbee83e5e338e0e0f915a9a6c3e040"
+}

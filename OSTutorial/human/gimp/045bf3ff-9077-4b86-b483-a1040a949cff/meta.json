@@ -1,0 +1,25 @@
+{
+  "id": "045bf3ff-9077-4b86-b483-a1040a949cff",
+  "category": "gimp",
+  "instruction": "Could you turn my image into CYMK mode within GIMP?",
+  "url": "https://docs.gimp.org/2.10/en/glossary.html",
+  "fetched_at_unix": 1771721955,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_batch_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/gimp/045bf3ff-9077-4b86-b483-a1040a949cff",
+    "article_markdown": "OSTutorial/human/gimp/045bf3ff-9077-4b86-b483-a1040a949cff/article_markdown.md",
+    "raw_json": "OSTutorial/human/gimp/045bf3ff-9077-4b86-b483-a1040a949cff/raw.json"
+  },
+  "images": {
+    "extracted_count": 9,
+    "downloaded_count": 0,
+    "failed_count": 9,
+    "reprocessed_at_unix": 1771738831
+  },
+  "source_type": "human_with_url",
+  "task_sha256": "45b6a21c9d5775a611acc336af9c369c29ddcdd2e6e607b2e3493f8958b59dcb"
+}

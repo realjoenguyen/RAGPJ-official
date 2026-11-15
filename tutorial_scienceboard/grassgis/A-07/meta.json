@@ -1,0 +1,15 @@
+{
+  "id": "A-07",
+  "category": "grassgis",
+  "instruction": "Move the center point to 25°E, 20°N in Grass GIS.",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/grassgis/A-07",
+    "article_markdown": "tutorial_scienceboard/grassgis/A-07/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb4",
+  "fetched_at_unix": 1791398608
+}

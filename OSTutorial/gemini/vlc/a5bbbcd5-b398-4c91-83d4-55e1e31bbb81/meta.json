@@ -1,0 +1,50 @@
+{
+  "id": "a5bbbcd5-b398-4c91-83d4-55e1e31bbb81",
+  "category": "vlc",
+  "instruction": "Enable VLC Minimal Interface in window mode so the bottom playback controls are hidden, and make sure the setting persists after restarting VLC. I often multitask on my computer, and the persistent toolbar in VLC is very distracting.",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189812,
+  "model": "gemini-3.8-flash",
+  "program": "vlc",
+  "version": "3.0.16",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://superuser.com/questions/776056/how-to-hide-bottom-toolbar-in-vlc",
+    "meta_json": "OSTutorial/human/vlc/a5bbbcd5-b398-4c91-83d4-55e1e31bbb81/meta.json",
+    "task_dir": "OSTutorial/human/vlc/a5bbbcd5-b398-4c91-83d4-55e1e31bbb81"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "vlc linux qt minimal view persistent setting",
+      "superuser how to hide bottom toolbar in vlc 776056",
+      "vlc hide bottom toolbar minimal interface persist",
+      "vlc start in minimal view mode permanently",
+      "vlc vlcrc qt-minimal-view",
+      "vlc preferences interface minimal view settings",
+      "vlc view minimal view ctrl h persist",
+      "vlc tools preferences interface show controls minimal interface"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/vlc/a5bbbcd5-b398-4c91-83d4-55e1e31bbb81",
+    "article_markdown": "OSTutorial/gemini/vlc/a5bbbcd5-b398-4c91-83d4-55e1e31bbb81/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/vlc/a5bbbcd5-b398-4c91-83d4-55e1e31bbb81/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/vlc/a5bbbcd5-b398-4c91-83d4-55e1e31bbb81/raw.json",
+    "meta_json": "OSTutorial/gemini/vlc/a5bbbcd5-b398-4c91-83d4-55e1e31bbb81/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/vlc/a5bbbcd5-b398-4c91-83d4-55e1e31bbb81/images/post_setup.png"
+  },
+  "task_sha256": "580944dcb023aadc4d5c96921e3b55d062070324f6da88cce518f7e1d062919b"
+}

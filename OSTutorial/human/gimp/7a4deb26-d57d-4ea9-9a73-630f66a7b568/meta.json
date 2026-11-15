@@ -1,0 +1,25 @@
+{
+  "id": "7a4deb26-d57d-4ea9-9a73-630f66a7b568",
+  "category": "gimp",
+  "instruction": "Could you assist me in enhancing the color vibrancy of my photo?",
+  "url": "",
+  "fetched_at_unix": 1770841096,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/gimp/554785e9-4523-4e7a-b8e1-8016f565f56a",
+    "article_markdown": "OSTutorial/human/gimp/554785e9-4523-4e7a-b8e1-8016f565f56a/article_markdown.md",
+    "raw_json": "OSTutorial/human/gimp/554785e9-4523-4e7a-b8e1-8016f565f56a/raw.json"
+  },
+  "images": {
+    "extracted_count": 47,
+    "downloaded_count": 0,
+    "failed_count": 47,
+    "reprocessed_at_unix": 1771738829
+  },
+  "source_type": "ai_generated",
+  "urls": []
+}

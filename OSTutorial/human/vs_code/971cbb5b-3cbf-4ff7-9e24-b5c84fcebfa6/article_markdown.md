@@ -1,0 +1,1 @@
+While it would be super convenient, VS Code actually doesn't have a standard setting (like in your `settings.json` file) to automatically create a specifically named file on startup. However, you can absolutely achieve this natively—without installing any extensions—by using VS Code's built-in **Task** automation!

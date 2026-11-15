@@ -1,0 +1,15 @@
+{
+  "id": "C-06",
+  "category": "grassgis",
+  "instruction": "How many POIs are marked as Christian among the 3609 POIs in the current mapset? Answer the question via an integer.",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/grassgis/C-06",
+    "article_markdown": "tutorial_scienceboard/grassgis/C-06/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb",
+  "fetched_at_unix": 1791390714
+}

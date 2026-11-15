@@ -1,0 +1,54 @@
+{
+  "id": "0e47de2a-32e0-456c-a366-8c607ef7a9d2",
+  "category": "libreoffice_writer",
+  "instruction": "Add page number for every page at the bottom left",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189755,
+  "model": "gemini-3.8-flash",
+  "program": "libreoffice_writer",
+  "version": "7.3.7.2",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://help.libreoffice.org/latest/en-US/text/swriter/guide/footer_pagenumber.html",
+    "meta_json": "OSTutorial/human/libreoffice_writer/0e47de2a-32e0-456c-a366-8c607ef7a9d2/meta.json",
+    "task_dir": "OSTutorial/human/libreoffice_writer/0e47de2a-32e0-456c-a366-8c607ef7a9d2"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 12,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "LibreOffice Writer Insert Page Number wizard dialog",
+      "LibreOffice Writer 7.3 insert page number menu",
+      "LibreOffice Writer insert page number bottom left",
+      "LibreOffice Writer add footer insert page number",
+      "LibreOffice Writer Insert Field Page Number footer",
+      "LibreOffice Writer keyboard shortcut insert page number footer",
+      "LibreOffice Writer alignment left footer page number",
+      "LibreOffice Writer Insert Header and Footer Footer Default Page Style",
+      "site:help.libreoffice.org/7.3 \"Page Number\"",
+      "\"LibreOffice 7.3\" \"Insert\" \"Page Number\" OR \"Page Numbers\"",
+      "\"LibreOffice 7.3\" insert footer page number",
+      "site:help.libreoffice.org/7.3 \"Inserting Page Numbers in Footers\""
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/libreoffice_writer/0e47de2a-32e0-456c-a366-8c607ef7a9d2",
+    "article_markdown": "OSTutorial/gemini/libreoffice_writer/0e47de2a-32e0-456c-a366-8c607ef7a9d2/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/libreoffice_writer/0e47de2a-32e0-456c-a366-8c607ef7a9d2/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/libreoffice_writer/0e47de2a-32e0-456c-a366-8c607ef7a9d2/raw.json",
+    "meta_json": "OSTutorial/gemini/libreoffice_writer/0e47de2a-32e0-456c-a366-8c607ef7a9d2/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/libreoffice_writer/0e47de2a-32e0-456c-a366-8c607ef7a9d2/images/post_setup.png"
+  },
+  "task_sha256": "c10245ff76a54b88888b919f22dcca662fbb4e3785d6dda41ed4210952af49cb"
+}

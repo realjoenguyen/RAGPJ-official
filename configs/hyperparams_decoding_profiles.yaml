@@ -1,0 +1,191 @@
+version: 1
+
+roles:
+  qwen3_vl_policy: &qwen3_vl_policy
+    temperature: 0.7
+    top_p: 0.8
+    top_k: 20
+    repetition_penalty: 1.0
+    presence_penalty: 1.5
+    max_tokens: 4096
+
+  qwen3_vl_rollout: &qwen3_vl_rollout
+    <<: *qwen3_vl_policy
+    max_tokens: 4096
+
+  qwen3_vl_judge: &qwen3_vl_judge
+    temperature: 0.0
+    top_p: 1.0
+    top_k: null
+    repetition_penalty: 1.0
+    presence_penalty: 0.0
+    max_tokens: 1024
+
+  qwen3_vl_rwom_judge: &qwen3_vl_rwom_judge
+    <<: *qwen3_vl_judge
+    max_tokens: 1024
+
+  qwen2_5_vl_policy: &qwen2_5_vl_policy
+    temperature: 0.7
+    top_p: 0.8
+    top_k: 20
+    repetition_penalty: 1.05
+    presence_penalty: 0.0
+    max_tokens: 16384
+
+  qwen2_5_vl_judge: &qwen2_5_vl_judge
+    temperature: 0.0
+    top_p: 1.0
+    top_k: null
+    repetition_penalty: 1.0
+    presence_penalty: 0.0
+    max_tokens: 1024
+
+  qwen2_5_vl_rwom_judge: &qwen2_5_vl_rwom_judge
+    <<: *qwen2_5_vl_judge
+    max_tokens: 1024
+
+  mllm_judge: &mllm_judge
+    temperature: 0.4
+    top_p: 0.2
+    top_k: null
+    repetition_penalty: 1.0
+    presence_penalty: 0.0
+    max_tokens: 1024
+
+  mllm_rwom_judge: &mllm_rwom_judge
+    <<: *mllm_judge
+    max_tokens: 1024
+
+  grounding: &grounding
+    temperature: 0.0
+    top_p: 1.0
+    top_k: null
+    repetition_penalty: 1.0
+    presence_penalty: 0.0
+    max_tokens: 4096
+
+  greedy_policy: &greedy_policy
+    temperature: 0.0
+    top_p: 1.0
+    top_k: null
+    repetition_penalty: 1.0
+    presence_penalty: 0.0
+    max_tokens: 16384
+
+  greedy_rollout: &greedy_rollout
+    <<: *greedy_policy
+    max_tokens: 4096
+
+  # Qwen3.8 (natively multimodal; thinking ON by default). The Qwen3.8-27B
+  # model card's instruct-mode (non-thinking) params are identical to Qwen3-VL:
+  # temp 0.7 / top_p 0.8 / top_k 20 / presence_penalty 1.5. enable_thinking is
+  # sent as chat_template_kwargs so policy/judge/rollout run without <think>.
+  qwen3_8_policy: &qwen3_8_policy
+    <<: *qwen3_vl_policy
+    enable_thinking: false
+
+  qwen3_8_rollout: &qwen3_8_rollout
+    <<: *qwen3_vl_rollout
+    enable_thinking: false
+
+  qwen3_8_judge: &qwen3_8_judge
+    <<: *qwen3_vl_judge
+    enable_thinking: false
+
+  qwen3_8_rwom_judge: &qwen3_8_rwom_judge
+    <<: *qwen3_vl_rwom_judge
+    enable_thinking: false
+
+  qwen3_8_greedy_policy: &qwen3_8_greedy_policy
+    <<: *greedy_policy
+    enable_thinking: false
+
+  qwen3_8_greedy_rollout: &qwen3_8_greedy_rollout
+    <<: *greedy_rollout
+    enable_thinking: false
+
+  qwen3_8_mllm_judge: &qwen3_8_mllm_judge
+    <<: *mllm_judge
+    enable_thinking: false
+
+  qwen3_8_mllm_rwom_judge: &qwen3_8_mllm_rwom_judge
+    <<: *mllm_rwom_judge
+    enable_thinking: false
+
+families:
+  qwen3-vl:
+    policy: *qwen3_vl_policy
+    rollout: *qwen3_vl_rollout
+    judge: *qwen3_vl_judge
+    rwom_judge: *qwen3_vl_rwom_judge
+    grounding: *grounding
+
+  qwen3.5-vl:
+    policy: *qwen3_vl_policy
+    rollout: *qwen3_vl_rollout
+    # Qwen3.8 judge rationales overran 1024 (finish_reason=length) and lost
+    # the trailing ranking field; rwom_judge stays equal so the arms compare.
+    judge:
+      <<: *qwen3_vl_judge
+      max_tokens: 2048
+    rwom_judge:
+      <<: *qwen3_vl_rwom_judge
+      max_tokens: 2048
+    grounding: *grounding
+
+  qwen3.8:
+    policy: *qwen3_8_policy
+    rollout: *qwen3_8_rollout
+    judge: *qwen3_8_judge
+    rwom_judge: *qwen3_8_rwom_judge
+    grounding: *grounding
+
+  qwen3.8-greedy-policy:
+    policy: *qwen3_8_greedy_policy
+    rollout: *qwen3_8_greedy_rollout
+    judge: *qwen3_8_judge
+    rwom_judge: *qwen3_8_rwom_judge
+    grounding: *grounding
+
+  qwen3.8-mllm-judge:
+    policy: *qwen3_8_policy
+    rollout: *qwen3_8_rollout
+    judge: *qwen3_8_mllm_judge
+    rwom_judge: *qwen3_8_mllm_rwom_judge
+    grounding: *grounding
+
+  qwen2.5-vl:
+    policy: *qwen2_5_vl_policy
+    rollout: *qwen2_5_vl_policy
+    judge: *qwen2_5_vl_judge
+    rwom_judge: *qwen2_5_vl_rwom_judge
+    grounding: *grounding
+
+  qwen3-vl-mllm-judge:
+    policy: *qwen3_vl_policy
+    rollout: *qwen3_vl_rollout
+    judge: *mllm_judge
+    rwom_judge: *mllm_rwom_judge
+    grounding: *grounding
+
+  qwen2.5-vl-mllm-judge:
+    policy: *qwen2_5_vl_policy
+    rollout: *qwen2_5_vl_policy
+    judge: *mllm_judge
+    rwom_judge: *mllm_rwom_judge
+    grounding: *grounding
+
+  qwen3-vl-greedy-policy:
+    policy: *greedy_policy
+    rollout: *greedy_rollout
+    judge: *qwen3_vl_judge
+    rwom_judge: *qwen3_vl_rwom_judge
+    grounding: *grounding
+
+  qwen2.5-vl-greedy-policy:
+    policy: *greedy_policy
+    rollout: *greedy_policy
+    judge: *qwen2_5_vl_judge
+    rwom_judge: *qwen2_5_vl_rwom_judge
+    grounding: *grounding

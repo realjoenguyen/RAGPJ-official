@@ -1,0 +1,15 @@
+{
+  "id": "B-07",
+  "category": "lean",
+  "instruction": "theorem AA_3 {K E F : Set α} [Field K] [Field E] [Field F] [Algebra F E] [Algebra F K] (h₁ : F ⊆ E) (h₂ : E ⊆ K) (h₃ : Normal F K) : Nonempty (Algebra E K) ∧ ([Algebra E K] → (Normal E K)) := by sorry",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/lean/B-07",
+    "article_markdown": "tutorial_scienceboard/lean/B-07/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb_human",
+  "fetched_at_unix": 1791575626
+}

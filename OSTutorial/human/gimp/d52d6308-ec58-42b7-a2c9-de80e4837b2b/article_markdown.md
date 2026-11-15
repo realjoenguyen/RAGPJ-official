@@ -1,0 +1,2 @@
+Open GIMP and the from the GIMP menu select Windows -> uncheck Hide Docks. This is also a useful feature if you're precisely cropping a large image and you temporarily need extra real estate in the image pane in order to show the whole image with a larger Zoom level.
+Also see: I accidentally closed my GIMP toolbox. Can I get it back?. In the lower right-hand corner of the Toolbox window there is a blue button surrounded by a yellow arrow that says if you move the mouse cursor over it: "Reset to default values Shift Reset all tool options".

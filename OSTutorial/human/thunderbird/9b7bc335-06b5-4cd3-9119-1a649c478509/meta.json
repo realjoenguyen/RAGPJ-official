@@ -1,0 +1,25 @@
+{
+  "id": "9b7bc335-06b5-4cd3-9119-1a649c478509",
+  "category": "thunderbird",
+  "instruction": "Set up to forward every email received by anonym-x2024@outlook.com in the future to anonym-x2024@gmail.com. Please don't touch the online account. Just locally in the Thunderbird!",
+  "url": "https://support.mozilla.org/en-US/questions/1259354",
+  "fetched_at_unix": 1770841485,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/thunderbird/9b7bc335-06b5-4cd3-9119-1a649c478509",
+    "article_markdown": "OSTutorial/human/thunderbird/9b7bc335-06b5-4cd3-9119-1a649c478509/article_markdown.md",
+    "raw_json": "OSTutorial/human/thunderbird/9b7bc335-06b5-4cd3-9119-1a649c478509/raw.json"
+  },
+  "images": {
+    "extracted_count": 2,
+    "downloaded_count": 0,
+    "failed_count": 2,
+    "reprocessed_at_unix": 1771738819
+  },
+  "source_type": "human_with_url",
+  "task_sha256": "1c63ce991d57dff44d7a0518bd6dc902048c665bde75a3bf59beb826e8a16390"
+}

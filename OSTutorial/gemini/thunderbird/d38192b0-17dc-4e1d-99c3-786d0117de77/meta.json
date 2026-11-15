@@ -1,0 +1,50 @@
+{
+  "id": "d38192b0-17dc-4e1d-99c3-786d0117de77",
+  "category": "thunderbird",
+  "instruction": "Attach the my AWS bill to the email. The bill is stored at ~/aws-bill.pdf. Don't close it or send it. I haven't finish all the contents.",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189799,
+  "model": "gemini-3.8-flash",
+  "program": "thunderbird",
+  "version": "115.6.0",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://support.mozilla.org/en-US/kb/how-use-attachments",
+    "meta_json": "OSTutorial/human/thunderbird/d38192b0-17dc-4e1d-99c3-786d0117de77/meta.json",
+    "task_dir": "OSTutorial/human/thunderbird/d38192b0-17dc-4e1d-99c3-786d0117de77"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "thunderbird attach file drag and drop",
+      "mozilla support thunderbird how to use attachments",
+      "thunderbird 115 attach file shortcut linux",
+      "thunderbird compose attach file keyboard shortcut",
+      "thunderbird attach file menu options",
+      "thunderbird compose window attach file file picker ubuntu",
+      "thunderbird attach file ctrl shift a",
+      "thunderbird menu bar file attach file"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/thunderbird/d38192b0-17dc-4e1d-99c3-786d0117de77",
+    "article_markdown": "OSTutorial/gemini/thunderbird/d38192b0-17dc-4e1d-99c3-786d0117de77/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/thunderbird/d38192b0-17dc-4e1d-99c3-786d0117de77/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/thunderbird/d38192b0-17dc-4e1d-99c3-786d0117de77/raw.json",
+    "meta_json": "OSTutorial/gemini/thunderbird/d38192b0-17dc-4e1d-99c3-786d0117de77/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/thunderbird/d38192b0-17dc-4e1d-99c3-786d0117de77/images/post_setup.png"
+  },
+  "task_sha256": "30c3a27aca28b0d6278feb307e4f81bc6360752dab7e46688553b2d20ac7e561"
+}

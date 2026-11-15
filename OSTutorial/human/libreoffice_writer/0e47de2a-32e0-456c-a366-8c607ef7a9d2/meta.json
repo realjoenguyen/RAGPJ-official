@@ -1,0 +1,12 @@
+{
+  "id": "0e47de2a-32e0-456c-a366-8c607ef7a9d2",
+  "category": "libreoffice_writer",
+  "urls": [
+    "https://help.libreoffice.org/latest/en-US/text/swriter/guide/footer_pagenumber.html",
+    "https://help.libreoffice.org/latest/en-US/text/shared/01/05080100.html?&DbPAR=WRITER&System=UNIX"
+  ],
+  "url": "https://help.libreoffice.org/latest/en-US/text/swriter/guide/footer_pagenumber.html",
+  "source_type": "human_with_url",
+  "fetched_at_unix": 1773361862,
+  "task_sha256": "c10245ff76a54b88888b919f22dcca662fbb4e3785d6dda41ed4210952af49cb"
+}

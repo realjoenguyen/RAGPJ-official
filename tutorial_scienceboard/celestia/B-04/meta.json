@@ -1,0 +1,15 @@
+{
+  "id": "B-04",
+  "category": "celestia",
+  "instruction": "Go to Orcus and display its velocity vector and planetographic grid in Celestia.",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/celestia/B-04",
+    "article_markdown": "tutorial_scienceboard/celestia/B-04/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb",
+  "fetched_at_unix": 1791390414
+}

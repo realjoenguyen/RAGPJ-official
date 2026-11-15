@@ -1,0 +1,50 @@
+{
+  "id": "e0df059f-28a6-4169-924f-b9623e7184cc",
+  "category": "os",
+  "instruction": "I have a directory named \"todo_list_Jan_1\". Can you help me change its name into \"todo_list_Jan_2\"?",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189787,
+  "model": "gemini-3.8-flash",
+  "program": "os",
+  "version": "Ubuntu 22.04.3 LTS",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://help.ubuntu.com/lts/ubuntu-help/files-rename.html.en",
+    "meta_json": "OSTutorial/human/os/e0df059f-28a6-4169-924f-b9623e7184cc/meta.json",
+    "task_dir": "OSTutorial/human/os/e0df059f-28a6-4169-924f-b9623e7184cc"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "ubuntu rename folder keyboard shortcuts GNOME",
+      "ubuntu desktop icons ng rename folder",
+      "ubuntu 22.04 desktop rename folder right click",
+      "ubuntu rename file or folder shortcut F2",
+      "ubuntu rename folder official help documentation",
+      "ubuntu rename folder command line mv",
+      "ubuntu nautilus rename file dialog options",
+      "ubuntu desktop right click rename context menu 22.04"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/os/e0df059f-28a6-4169-924f-b9623e7184cc",
+    "article_markdown": "OSTutorial/gemini/os/e0df059f-28a6-4169-924f-b9623e7184cc/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/os/e0df059f-28a6-4169-924f-b9623e7184cc/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/os/e0df059f-28a6-4169-924f-b9623e7184cc/raw.json",
+    "meta_json": "OSTutorial/gemini/os/e0df059f-28a6-4169-924f-b9623e7184cc/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/os/e0df059f-28a6-4169-924f-b9623e7184cc/images/post_setup.png"
+  },
+  "task_sha256": "4877bb0583ba7e47b9e93b53ec92907c664d34310c40ade1ea696f7cad591ebc"
+}

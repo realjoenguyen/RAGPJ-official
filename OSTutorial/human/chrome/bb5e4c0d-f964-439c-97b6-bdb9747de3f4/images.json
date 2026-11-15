@@ -1,0 +1,27 @@
+{
+  "downloaded": [
+    {
+      "url": "https://lh3.googleusercontent.com/E2q6Vj9j60Dw0Z6NZFEx5vSB9yoZJp7C8suuvQXVA_2weMCXstGD7JEvNrzX3wuQrPtL=h36",
+      "path": "OSTutorial/human/chrome/bb5e4c0d-f964-439c-97b6-bdb9747de3f4/images/E2q6Vj9j60Dw0Z6NZFEx5vSB9yoZJp7C8suuvQXVA_2weMCXstGD7JEvNrzX3wuQrPtL_h36.jpg"
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/3_l97rr0GvhSP2XV5OoCkV2ZDTIisAOczrSdzNCBxhIKWrjXjHucxNwocghoUa39gw=h36",
+      "path": "OSTutorial/human/chrome/bb5e4c0d-f964-439c-97b6-bdb9747de3f4/images/3_l97rr0GvhSP2XV5OoCkV2ZDTIisAOczrSdzNCBxhIKWrjXjHucxNwocghoUa39gw_h36.jpg"
+    }
+  ],
+  "failed": [
+    "https://support.google.com/chrome/answer/images/image_0.jpg",
+    "https://support.google.com/chrome/answer/images/image_1.jpg",
+    "https://support.google.com/chrome/answer/images/image_10.jpg",
+    "https://support.google.com/chrome/answer/images/image_11.jpg",
+    "https://support.google.com/chrome/answer/images/image_2.jpg",
+    "https://support.google.com/chrome/answer/images/image_3.jpg",
+    "https://support.google.com/chrome/answer/images/image_4.jpg",
+    "https://support.google.com/chrome/answer/images/image_5.jpg",
+    "https://support.google.com/chrome/answer/images/image_6.jpg",
+    "https://support.google.com/chrome/answer/images/image_7.jpg",
+    "https://support.google.com/chrome/answer/images/image_8.jpg",
+    "https://support.google.com/chrome/answer/images/image_9.jpg"
+  ],
+  "extracted_count": 0
+}

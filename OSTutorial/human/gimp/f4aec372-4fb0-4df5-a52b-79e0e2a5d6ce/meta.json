@@ -1,0 +1,25 @@
+{
+  "id": "f4aec372-4fb0-4df5-a52b-79e0e2a5d6ce",
+  "category": "gimp",
+  "instruction": "Help me choose the yellow triangle and positioning it at the center of my picture.",
+  "url": "https://superuser.com/questions/612338/how-do-i-select-and-move-an-object-in-gimp",
+  "fetched_at_unix": 1770841101,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/gimp/f4aec372-4fb0-4df5-a52b-79e0e2a5d6ce",
+    "article_markdown": "OSTutorial/human/gimp/f4aec372-4fb0-4df5-a52b-79e0e2a5d6ce/article_markdown.md",
+    "raw_json": "OSTutorial/human/gimp/f4aec372-4fb0-4df5-a52b-79e0e2a5d6ce/raw.json"
+  },
+  "images": {
+    "extracted_count": 1,
+    "downloaded_count": 0,
+    "failed_count": 1,
+    "reprocessed_at_unix": 1771738828
+  },
+  "source_type": "human_with_url",
+  "task_sha256": "df4c2512e301d0c9c403116a38f024cca4c0958c093aa06566d60333293fc7d2"
+}

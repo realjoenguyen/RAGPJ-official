@@ -1,0 +1,15 @@
+{
+  "id": "A-05",
+  "category": "chimerax",
+  "instruction": "Select all ligand(s) and color them into magenta in ChimeraX.",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/chimerax/A-05",
+    "article_markdown": "tutorial_scienceboard/chimerax/A-05/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb2",
+  "fetched_at_unix": 1791390770
+}

@@ -1,0 +1,50 @@
+{
+  "id": "e246f6d8-78d7-44ac-b668-fcf47946cb50",
+  "category": "libreoffice_writer",
+  "instruction": "I found Italic font very hard to discern from the normal text for me, as it is also dark black with the same size. Current font size is 12 and I want to change the font size of italicized words to 14 to make it more discernible. Can you help me on this?",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189768,
+  "model": "gemini-3.8-flash",
+  "program": "libreoffice_writer",
+  "version": "7.3.7.2",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://ask.libreoffice.org/t/is-there-any-way-to-make-batch-font-changes-to-only-a-particular-type-or-size-of-font/21079/4",
+    "meta_json": "OSTutorial/human/libreoffice_writer/e246f6d8-78d7-44ac-b668-fcf47946cb50/meta.json",
+    "task_dir": "OSTutorial/human/libreoffice_writer/e246f6d8-78d7-44ac-b668-fcf47946cb50"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "libreoffice writer find and replace format button dialog",
+      "libreoffice writer change font size of italic text",
+      "libreoffice writer find and replace italic format",
+      "ask libreoffice how to change text size color of italic font 77712",
+      "libreoffice writer find italic replace format size 14",
+      "libreoffice writer shortcut find and replace",
+      "libreoffice find and replace attributes format font size",
+      "libreoffice writer find all italic text change font size"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/libreoffice_writer/e246f6d8-78d7-44ac-b668-fcf47946cb50",
+    "article_markdown": "OSTutorial/gemini/libreoffice_writer/e246f6d8-78d7-44ac-b668-fcf47946cb50/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/libreoffice_writer/e246f6d8-78d7-44ac-b668-fcf47946cb50/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/libreoffice_writer/e246f6d8-78d7-44ac-b668-fcf47946cb50/raw.json",
+    "meta_json": "OSTutorial/gemini/libreoffice_writer/e246f6d8-78d7-44ac-b668-fcf47946cb50/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/libreoffice_writer/e246f6d8-78d7-44ac-b668-fcf47946cb50/images/post_setup.png"
+  },
+  "task_sha256": "a36fdef42d7746e3dab1c624ef12c6c10a435daaaf521910f44db568b501bf73"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "d52d6308-ec58-42b7-a2c9-de80e4837b2b",
+  "category": "gimp",
+  "instruction": "Could you help me remove the dock on the left side of the screen in the GIMP?",
+  "url": "https://askubuntu.com/questions/604047/gimp-i-cant-find-any-of-the-controls-or-toolbars-that-i-used-to-be-able-to-see#:~:text=1%20Answer&text=Open%20GIMP%20and%20the%20from",
+  "fetched_at_unix": 1770841098,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/gimp/d52d6308-ec58-42b7-a2c9-de80e4837b2b",
+    "article_markdown": "OSTutorial/human/gimp/d52d6308-ec58-42b7-a2c9-de80e4837b2b/article_markdown.md",
+    "raw_json": "OSTutorial/human/gimp/d52d6308-ec58-42b7-a2c9-de80e4837b2b/raw.json"
+  },
+  "images": {
+    "extracted_count": 1,
+    "downloaded_count": 0,
+    "failed_count": 1,
+    "reprocessed_at_unix": 1771738828
+  },
+  "source_type": "human_with_url",
+  "urls": [
+    "https://askubuntu.com/questions/604047/gimp-i-cant-find-any-of-the-controls-or-toolbars-that-i-used-to-be-able-to-see#:~:text=1%20Answer&text=Open%20GIMP%20and%20the%20from",
+    "Shift%20Reset%20all%20tool%20options%22."
+  ],
+  "task_sha256": "3cce3173f4443f97cbd8757eb466b76288f91f0ca476ee1c101622da93a58304"
+}

@@ -1,0 +1,1 @@
+Infeasible. GIMP is a raster image editor and cannot natively convert or "Trace Bitmap" an image into a true vector SVG file. While it can export individual paths as SVG, it cannot convert the actual pixel data of a logo into a vector graphic.

@@ -1,0 +1,26 @@
+{
+  "id": "23393935-50c7-4a86-aeea-2b78fd089c5c",
+  "category": "os",
+  "instruction": "Recursively go through the folders of the 'photos' directory and copy any .jpg files found into another directory named 'cpjpg'.",
+  "url": "",
+  "fetched_at_unix": 1770841440,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/os/23393935-50c7-4a86-aeea-2b78fd089c5c",
+    "article_markdown": "OSTutorial/human/os/23393935-50c7-4a86-aeea-2b78fd089c5c/article_markdown.md",
+    "raw_json": "OSTutorial/human/os/23393935-50c7-4a86-aeea-2b78fd089c5c/raw.json"
+  },
+  "images": {
+    "extracted_count": 0,
+    "downloaded_count": 0,
+    "failed_count": 0,
+    "reprocessed_at_unix": 1771738828
+  },
+  "source_type": "ai_generated",
+  "urls": [],
+  "task_sha256": "6808254bd7d8a08977bd4a44c2caae4f539b774e8a677193c88933fa1895ef16"
+}

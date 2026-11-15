@@ -1,0 +1,50 @@
+{
+  "id": "f723c744-e62c-4ae6-98d1-750d3cd7d79d",
+  "category": "gimp",
+  "instruction": "I'd like to make the picture's contrast stronger to really bring out the main subject. Could you assist me in boosting the contrast?",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189061,
+  "model": "gemini-3.8-flash",
+  "program": "gimp",
+  "version": "2.10.30",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://docs.gimp.org/3.0/en/gimp-tool-brightness-contrast.html",
+    "meta_json": "OSTutorial/human/gimp/f723c744-e62c-4ae6-98d1-750d3cd7d79d/meta.json",
+    "task_dir": "OSTutorial/human/gimp/f723c744-e62c-4ae6-98d1-750d3cd7d79d"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "\"GIMP\" Colors Brightness-Contrast dialog options",
+      "\"GIMP\" 2.10 adjust contrast menu options",
+      "\"GIMP\" \"Brightness-Contrast\" menu Colors",
+      "\"GIMP\" boost contrast Curves Levels Colors menu",
+      "\"GIMP\" Colors Levels contrast adjust sliders",
+      "\"GIMP\" Colors Curves contrast S-curve",
+      "\"GIMP\" Colors Auto Equalize contrast",
+      "\"GIMP\" increase contrast keyboard shortcut or menu path"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/gimp/f723c744-e62c-4ae6-98d1-750d3cd7d79d",
+    "article_markdown": "OSTutorial/gemini/gimp/f723c744-e62c-4ae6-98d1-750d3cd7d79d/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/gimp/f723c744-e62c-4ae6-98d1-750d3cd7d79d/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/gimp/f723c744-e62c-4ae6-98d1-750d3cd7d79d/raw.json",
+    "meta_json": "OSTutorial/gemini/gimp/f723c744-e62c-4ae6-98d1-750d3cd7d79d/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/gimp/f723c744-e62c-4ae6-98d1-750d3cd7d79d/images/post_setup.png"
+  },
+  "task_sha256": "56f5099d24537fae81d6a485913edf934dadf6907f5ca97d55a7b942858aeacb"
+}

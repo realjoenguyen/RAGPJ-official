@@ -1,0 +1,50 @@
+{
+  "id": "9bc3cc16-074a-45ac-9bdc-b2a362e1daf3",
+  "category": "thunderbird",
+  "instruction": "Could you help me back up all the email files in my inbox to ~/emails.bak? Please save them separately in eml format.",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189796,
+  "model": "gemini-3.8-flash",
+  "program": "thunderbird",
+  "version": "115.6.0",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://www.quora.com/How-do-I-backup-email-files-in-Mozilla-Thunderbird",
+    "meta_json": "OSTutorial/human/thunderbird/9bc3cc16-074a-45ac-9bdc-b2a362e1daf3/meta.json",
+    "task_dir": "OSTutorial/human/thunderbird/9bc3cc16-074a-45ac-9bdc-b2a362e1daf3"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "thunderbird save multiple messages as eml shortcut",
+      "thunderbird 115 save selected messages eml folder",
+      "thunderbird 115 export emails as eml",
+      "thunderbird select all messages save as eml",
+      "thunderbird export messages to folder eml format",
+      "thunderbird save as file eml shortcut linux",
+      "thunderbird ctrl a save as eml directory",
+      "thunderbird importexporttools ng export all messages eml"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/thunderbird/9bc3cc16-074a-45ac-9bdc-b2a362e1daf3",
+    "article_markdown": "OSTutorial/gemini/thunderbird/9bc3cc16-074a-45ac-9bdc-b2a362e1daf3/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/thunderbird/9bc3cc16-074a-45ac-9bdc-b2a362e1daf3/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/thunderbird/9bc3cc16-074a-45ac-9bdc-b2a362e1daf3/raw.json",
+    "meta_json": "OSTutorial/gemini/thunderbird/9bc3cc16-074a-45ac-9bdc-b2a362e1daf3/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/thunderbird/9bc3cc16-074a-45ac-9bdc-b2a362e1daf3/images/post_setup.png"
+  },
+  "task_sha256": "1cf1cb54c81c0ec39361f341f2bf1f3c52e27812692a57208cef526b152bd123"
+}

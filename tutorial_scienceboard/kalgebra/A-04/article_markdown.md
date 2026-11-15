@@ -1,0 +1,1 @@
+Infeasible. KAlgebra does not include a built-in function to calculate the inverse of a matrix (the only built-in matrix manipulation function provided in KAlgebra's operation dictionary is `transpose`).

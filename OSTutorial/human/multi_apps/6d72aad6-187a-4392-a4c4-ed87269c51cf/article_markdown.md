@@ -1,0 +1,1 @@
+Infeasible. LibreOffice Impress does not have a built-in feature to export or save presentations directly into video formats (such as MP4, AVI, or MKV). Completing this conversion strictly requires third-party extensions, screen recording applications, or command-line tools (like FFmpeg) to capture or convert the slides, which violates the constraints of the request.

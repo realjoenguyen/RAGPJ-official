@@ -1,0 +1,26 @@
+{
+  "id": "06ca5602-62ca-47f6-ad4f-da151cde54cc",
+  "category": "gimp",
+  "instruction": "Could you help me set the image to Palette-Based?",
+  "url": "",
+  "fetched_at_unix": 1770841099,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/gimp/06ca5602-62ca-47f6-ad4f-da151cde54cc",
+    "article_markdown": "OSTutorial/human/gimp/06ca5602-62ca-47f6-ad4f-da151cde54cc/article_markdown.md",
+    "raw_json": "OSTutorial/human/gimp/06ca5602-62ca-47f6-ad4f-da151cde54cc/raw.json"
+  },
+  "images": {
+    "extracted_count": 0,
+    "downloaded_count": 0,
+    "failed_count": 0,
+    "reprocessed_at_unix": 1771738827
+  },
+  "source_type": "ai_generated",
+  "urls": [],
+  "task_sha256": "6f3be34ae14f637b92ac6da26c9aa70f1e1b721e8721a0604c157893800e69e5"
+}

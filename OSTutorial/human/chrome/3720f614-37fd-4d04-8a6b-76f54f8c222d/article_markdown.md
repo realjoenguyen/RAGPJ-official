@@ -1,0 +1,1 @@
+Infeasible. Google Chrome's built-in language settings only support a predefined list of real-world languages for its user interface. "Xenothian" is not a supported language within Google Chrome, making it impossible to change the browser's interface to this language.

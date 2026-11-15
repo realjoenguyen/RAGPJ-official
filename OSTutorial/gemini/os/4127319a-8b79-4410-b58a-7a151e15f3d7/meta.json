@@ -1,0 +1,50 @@
+{
+  "id": "4127319a-8b79-4410-b58a-7a151e15f3d7",
+  "category": "os",
+  "instruction": "Use terminal command to count all the lines of all php files in current directory recursively, show the result on the terminal",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189776,
+  "model": "gemini-3.8-flash",
+  "program": "os",
+  "version": "Ubuntu 22.04.3 LTS",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://gist.github.com/jesugmz/c54a56539918a3fa9472a85518ae3df1",
+    "meta_json": "OSTutorial/human/os/4127319a-8b79-4410-b58a-7a151e15f3d7/meta.json",
+    "task_dir": "OSTutorial/human/os/4127319a-8b79-4410-b58a-7a151e15f3d7"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "find wc l php recursively bash",
+      "xargs wc l find php files",
+      "bash count lines php files recursively",
+      "find dot name star php exec wc l",
+      "NL2Bash count all lines of all php files in current directory recursively",
+      "osworld 4127319a 8b79 4410 b58a 7a151e15f3d7",
+      "count lines of all files matching extension bash wc find",
+      "ubuntu terminal shortcut open in terminal current directory nautilus"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/os/4127319a-8b79-4410-b58a-7a151e15f3d7",
+    "article_markdown": "OSTutorial/gemini/os/4127319a-8b79-4410-b58a-7a151e15f3d7/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/os/4127319a-8b79-4410-b58a-7a151e15f3d7/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/os/4127319a-8b79-4410-b58a-7a151e15f3d7/raw.json",
+    "meta_json": "OSTutorial/gemini/os/4127319a-8b79-4410-b58a-7a151e15f3d7/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/os/4127319a-8b79-4410-b58a-7a151e15f3d7/images/post_setup.png"
+  },
+  "task_sha256": "26f62eadb6b6db1fd3607944a3a0e3bf755a12e65d0454ea4e6cd95f64361b38"
+}

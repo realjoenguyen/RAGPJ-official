@@ -1,0 +1,15 @@
+{
+  "id": "C-13",
+  "category": "kalgebra",
+  "instruction": "Given a function f(x) = (x^2 - x) * e^x - 1 (x < 0). Try to plot a function g(x) such that g(x) is an even function that mirrors f(x) to the positive x-axis in KAlgebra.",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/kalgebra/C-13",
+    "article_markdown": "tutorial_scienceboard/kalgebra/C-13/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb",
+  "fetched_at_unix": 1791390866
+}

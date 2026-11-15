@@ -1,0 +1,25 @@
+{
+  "id": "215dfd39-f493-4bc3-a027-8a97d72c61bf",
+  "category": "vlc",
+  "instruction": "Can you disable the cone icon in the splash screen? I am tired of its skeuomorphic design.",
+  "url": "https://superuser.com/questions/1224784/how-to-change-vlcs-splash-screen",
+  "fetched_at_unix": 1770841495,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/vlc/215dfd39-f493-4bc3-a027-8a97d72c61bf",
+    "article_markdown": "OSTutorial/human/vlc/215dfd39-f493-4bc3-a027-8a97d72c61bf/article_markdown.md",
+    "raw_json": "OSTutorial/human/vlc/215dfd39-f493-4bc3-a027-8a97d72c61bf/raw.json"
+  },
+  "images": {
+    "extracted_count": 1,
+    "downloaded_count": 0,
+    "failed_count": 1,
+    "reprocessed_at_unix": 1771738823
+  },
+  "source_type": "human_with_url",
+  "task_sha256": "4b6493903e5a70c78185b592d90a6c3a899aa95c79e75ce1c3f9fe5722495274"
+}

@@ -1,0 +1,1 @@
+Put the cursor at the beginning of the first word of the newly added bullet point, press Backspace to delete the bullet point. The indentation will remain although the bullet point has been deleted.

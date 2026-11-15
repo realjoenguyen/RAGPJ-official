@@ -1,0 +1,1 @@
+Infeasible. Visual Studio Code does not natively support setting an image as a background for the editor. This functionality requires the installation of third-party extensions to modify the CSS of the application.

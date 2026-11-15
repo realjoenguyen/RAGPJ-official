@@ -1,0 +1,50 @@
+{
+  "id": "2ad9387a-65d8-4e33-ad5b-7580065a27ca",
+  "category": "chrome",
+  "instruction": "Can you make a new folder for me on the bookmarks bar in my internet browser? Let's call it 'Favorites.'",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189716,
+  "model": "gemini-3.8-flash",
+  "program": "chrome",
+  "version": "130.0.6723.58",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://support.google.com/chrome/answer/188842?hl=en&co=GENIE.Platform%3DDesktop",
+    "meta_json": "OSTutorial/human/chrome/2ad9387a-65d8-4e33-ad5b-7580065a27ca/meta.json",
+    "task_dir": "OSTutorial/human/chrome/2ad9387a-65d8-4e33-ad5b-7580065a27ca"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "chrome 130 bookmarks bar new folder",
+      "chrome three dots menu bookmarks and lists add folder",
+      "chrome show bookmarks bar keyboard shortcut linux ubuntu",
+      "chrome add folder to bookmarks bar",
+      "chrome bookmark manager add new folder",
+      "chrome bookmarks bar shortcut ctrl shift b ubuntu",
+      "chrome bookmarks manager url chrome bookmarks",
+      "chrome bookmarks bar context menu add folder"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/chrome/2ad9387a-65d8-4e33-ad5b-7580065a27ca",
+    "article_markdown": "OSTutorial/gemini/chrome/2ad9387a-65d8-4e33-ad5b-7580065a27ca/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/chrome/2ad9387a-65d8-4e33-ad5b-7580065a27ca/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/chrome/2ad9387a-65d8-4e33-ad5b-7580065a27ca/raw.json",
+    "meta_json": "OSTutorial/gemini/chrome/2ad9387a-65d8-4e33-ad5b-7580065a27ca/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/chrome/2ad9387a-65d8-4e33-ad5b-7580065a27ca/images/post_setup.png"
+  },
+  "task_sha256": "72b1d0cfaa55c518c26075bea008d44727e788f2b00366efdd33bbf2bc851352"
+}

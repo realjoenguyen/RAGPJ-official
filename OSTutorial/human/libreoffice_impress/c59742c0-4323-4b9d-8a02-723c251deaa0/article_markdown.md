@@ -1,0 +1,4 @@
+-   Open your presentation in **LibreOffice Impress** and select the slide where you want the audio to start.
+-   Go to the top menu, click **Insert**, and select **Audio or Video**.
+-   A file dialog box will appear. Navigate to your Desktop, select the **Baseball.mp3** file, and click **Open**.
+-   A speaker/sound icon will appear on the slide.

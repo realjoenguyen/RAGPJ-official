@@ -1,0 +1,15 @@
+{
+  "id": "A-09",
+  "category": "grassgis",
+  "instruction": "Which type of maps is more than the other in grassdata_piemonte_utm32n_wgs84_grass7/PERMANENT? Answer the question via either `ANS raster` or `ANS vector`.",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/grassgis/A-09",
+    "article_markdown": "tutorial_scienceboard/grassgis/A-09/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb",
+  "fetched_at_unix": 1791390502
+}

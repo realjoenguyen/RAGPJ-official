@@ -1,0 +1,54 @@
+{
+  "id": "21760ecb-8f62-40d2-8d85-0cee5725cb72",
+  "category": "libreoffice_impress",
+  "instruction": "Could you help me add slide transition \"dissolve\" to my first page?",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189735,
+  "model": "gemini-3.8-flash",
+  "program": "libreoffice_impress",
+  "version": "7.3.7.2",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://help.libreoffice.org/latest/ar/text/simpress/guide/animated_slidechange.html",
+    "meta_json": "OSTutorial/human/libreoffice_impress/21760ecb-8f62-40d2-8d85-0cee5725cb72/meta.json",
+    "task_dir": "OSTutorial/human/libreoffice_impress/21760ecb-8f62-40d2-8d85-0cee5725cb72"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 12,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "libreoffice impress 7.3 \"Slide Transition\" dissolve",
+      "libreoffice impress \"Slide Transition\" menu bar",
+      "\"LibreOffice Impress\" slide transition dissolve",
+      "libreoffice impress slide transition sidebar icon name",
+      "libreoffice impress slide transition keyboard shortcut",
+      "libreoffice impress how to apply slide transition to first slide",
+      "libreoffice impress slide transition options duration variant",
+      "libreoffice impress slide transition sidebar panel",
+      "\"Slide Transition\" \"View\" menu libreoffice impress",
+      "\"Slide Transition\" \"Slide\" menu libreoffice impress",
+      "\"Dissolve\" slide transition \"LibreOffice Impress\"",
+      "\"Dissolve\" in \"Slide Transition\" list libreoffice"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/libreoffice_impress/21760ecb-8f62-40d2-8d85-0cee5725cb72",
+    "article_markdown": "OSTutorial/gemini/libreoffice_impress/21760ecb-8f62-40d2-8d85-0cee5725cb72/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/libreoffice_impress/21760ecb-8f62-40d2-8d85-0cee5725cb72/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/libreoffice_impress/21760ecb-8f62-40d2-8d85-0cee5725cb72/raw.json",
+    "meta_json": "OSTutorial/gemini/libreoffice_impress/21760ecb-8f62-40d2-8d85-0cee5725cb72/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/libreoffice_impress/21760ecb-8f62-40d2-8d85-0cee5725cb72/images/post_setup.png"
+  },
+  "task_sha256": "edcebc8828c7f13e9c8f5eb2d9dd18bfb764e508f464849026a44e146c3ddb1f"
+}

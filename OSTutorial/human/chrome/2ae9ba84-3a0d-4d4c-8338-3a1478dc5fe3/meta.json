@@ -1,0 +1,28 @@
+{
+  "id": "2ae9ba84-3a0d-4d4c-8338-3a1478dc5fe3",
+  "category": "chrome",
+  "instruction": "Lately I have changed my English name to Thomas. I want to update my username. Could you help me change the username in chrome profiles to Thomas?",
+  "url": "https://support.google.com/chrome/answer/2364824?hl=en&ai1hc=1",
+  "fetched_at_unix": 1770841092,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/chrome/2ae9ba84-3a0d-4d4c-8338-3a1478dc5fe3",
+    "article_markdown": "OSTutorial/human/chrome/2ae9ba84-3a0d-4d4c-8338-3a1478dc5fe3/article_markdown.md",
+    "raw_json": "OSTutorial/human/chrome/2ae9ba84-3a0d-4d4c-8338-3a1478dc5fe3/raw.json"
+  },
+  "images": {
+    "extracted_count": 0,
+    "downloaded_count": 0,
+    "failed_count": 0,
+    "reprocessed_at_unix": 1771738829
+  },
+  "source_type": "human_with_url",
+  "urls": [
+    "https://support.google.com/chrome/answer/2364824?hl=en&ai1hc=1"
+  ],
+  "task_sha256": "c62bb6de4479b2e21362f0e16941a4baaa4e1edb5168966b24cedd66fb137fa8"
+}

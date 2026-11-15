@@ -1,0 +1,15 @@
+{
+  "id": "C-05",
+  "category": "texstudio",
+  "instruction": "The Lean 4 code shown in TeXstudio is erroneous; try to correct it by modifying exact one word. You may use VS Code supplied to debug.",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/texstudio/C-05",
+    "article_markdown": "tutorial_scienceboard/texstudio/C-05/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb_35_v2",
+  "fetched_at_unix": 1791577281
+}

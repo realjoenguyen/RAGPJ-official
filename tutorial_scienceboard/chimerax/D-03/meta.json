@@ -1,0 +1,15 @@
+{
+  "id": "D-03",
+  "category": "chimerax",
+  "instruction": "Predict the corresponding protein structure for the nucleic acid sequence of 'MGNDAFKLSSADRGDITINNESGHLIVNTAILSGDIVTLRGGEIRLVL' via AlphaFold in ChimeraX.",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/chimerax/D-03",
+    "article_markdown": "tutorial_scienceboard/chimerax/D-03/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb4",
+  "fetched_at_unix": 1791398757
+}

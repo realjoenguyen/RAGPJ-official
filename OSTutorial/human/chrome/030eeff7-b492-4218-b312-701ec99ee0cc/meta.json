@@ -1,0 +1,28 @@
+{
+  "id": "030eeff7-b492-4218-b312-701ec99ee0cc",
+  "category": "chrome",
+  "instruction": "Can you enable the 'Do Not Track' feature in Chrome to enhance my online privacy?",
+  "url": "https://support.google.com/chrome/answer/2790761?hl=en&co=GENIE.Platform%3DDesktop",
+  "fetched_at_unix": 1770841080,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/chrome/030eeff7-b492-4218-b312-701ec99ee0cc",
+    "article_markdown": "OSTutorial/human/chrome/030eeff7-b492-4218-b312-701ec99ee0cc/article_markdown.md",
+    "raw_json": "OSTutorial/human/chrome/030eeff7-b492-4218-b312-701ec99ee0cc/raw.json"
+  },
+  "images": {
+    "extracted_count": 0,
+    "downloaded_count": 0,
+    "failed_count": 0,
+    "reprocessed_at_unix": 1771738834
+  },
+  "source_type": "human_with_url",
+  "urls": [
+    "https://support.google.com/chrome/answer/2790761?hl=en&co=GENIE.Platform%3DDesktop"
+  ],
+  "task_sha256": "09127183db2c78a47e95ca1b8fcfc3c319a3d7db8ee0dec3e98675f63718e3f3"
+}

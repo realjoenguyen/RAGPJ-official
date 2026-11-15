@@ -1,0 +1,69 @@
+{
+  "id": "fbb548ca-c2a6-4601-9204-e39a2efc507b",
+  "category": "gimp",
+  "instruction": "Blue is my favorite color, so could you help me change the color theme of GIMP to \"Blue\"?",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1791390522,
+  "model": "gemini-3.8-flash",
+  "program": "gimp",
+  "version": "2.10.30",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://docs.gimp.org/3.0/en/gimp-prefs-theme.html",
+    "meta_json": "OSTutorial/human/gimp/fbb548ca-c2a6-4601-9204-e39a2efc507b_blue-is-my-favorite-color-so-could-you-help-me-change-the-color-theme-of-gimp-to/meta.json",
+    "task_dir": "OSTutorial/human/gimp/fbb548ca-c2a6-4601-9204-e39a2efc507b_blue-is-my-favorite-color-so-could-you-help-me-change-the-color-theme-of-gimp-to"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 28,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "gimp change theme to blue",
+      "gimp 2.10 default themes list",
+      "\"gimp\" \"theme\" \"Dark\" \"Gray\" \"Light\" \"System\"",
+      "gimp 2.10 theme \"Blue\"",
+      "gimp themes preferences interface theme options",
+      "gimp preferences \"theme\" dark gray light system",
+      "is there a blue theme in gimp 2.10",
+      "gimp color theme \"blue\"",
+      "\"osworld\" \"gimp\" \"theme\"",
+      "\"Blue is my favorite color, so could you help me change the color theme of GIMP to\"",
+      "\"fbb548ca-c2a6-4601-9204-e39a2efc507b\"",
+      "\"change the color theme of GIMP to\"",
+      "\"infeasible\" \"osworld\" \"gimp\"",
+      "\"osworld\" \"fbb548ca\"",
+      "\"osworld\" \"Blue is my favorite color\"",
+      "site:github.com/xlang-ai/OSWorld \"gimp\" \"theme\"",
+      "site:github.com \"fbb548ca-c2a6-4601-9204-e39a2efc507b\"",
+      "\"fbb548ca-c2a6-4601-9204-e39a2efc507b.json\"",
+      "site:github.com/xlang-ai/OSWorld \"fbb548ca-c2a6-4601-9204-e39a2efc507b\"",
+      "\"fbb548ca\" \"gimp\"",
+      "\"fbb548ca-c2a6-4601-9204-e39a2efc507b\" \"infeasible\"",
+      "\"fbb548ca-c2a6-4601-9204-e39a2efc507b\" site:raw.githubusercontent.com",
+      "\"evaluation_examples/examples/gimp/fbb548ca\"",
+      "\"fbb548ca-c2a6-4601-9204-e39a2efc507b\" \"evaluation\"",
+      "site:github.com/xlang-ai/OSWorld/tree \"fbb548ca\"",
+      "site:github.com/xlang-ai/OSWorld/blob \"fbb548ca\"",
+      "\"fbb548ca-c2a6-4601-9204-e39a2efc507b\" site:github.com/xlang-ai/OSWorld",
+      "\"Blue is my favorite color\" site:github.com"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/gimp/fbb548ca-c2a6-4601-9204-e39a2efc507b",
+    "article_markdown": "OSTutorial/gemini/gimp/fbb548ca-c2a6-4601-9204-e39a2efc507b/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/gimp/fbb548ca-c2a6-4601-9204-e39a2efc507b/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/gimp/fbb548ca-c2a6-4601-9204-e39a2efc507b/raw.json",
+    "meta_json": "OSTutorial/gemini/gimp/fbb548ca-c2a6-4601-9204-e39a2efc507b/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/gimp/fbb548ca-c2a6-4601-9204-e39a2efc507b/images/post_setup.png"
+  }
+}

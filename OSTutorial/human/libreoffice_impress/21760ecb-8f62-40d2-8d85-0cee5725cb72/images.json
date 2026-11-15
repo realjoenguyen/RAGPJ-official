@@ -1,0 +1,38 @@
+{
+  "downloaded": [
+    {
+      "url": "https://help.libreoffice.org/latest/media/icon-themes/res/helpimg/note.svg",
+      "path": "OSTutorial/human/libreoffice_impress/21760ecb-8f62-40d2-8d85-0cee5725cb72/images/note.svg"
+    },
+    {
+      "url": "https://help.libreoffice.org/latest/media/icon-themes/sd/res/fade_effect_indicator.svg",
+      "path": "OSTutorial/human/libreoffice_impress/21760ecb-8f62-40d2-8d85-0cee5725cb72/images/fade_effect_indicator.svg"
+    },
+    {
+      "url": "https://help.libreoffice.org/latest/media/icon-themes/sd/res/presenterscreen-Transition.svg",
+      "path": "OSTutorial/human/libreoffice_impress/21760ecb-8f62-40d2-8d85-0cee5725cb72/images/presenterscreen-Transition.svg"
+    },
+    {
+      "url": "https://help.libreoffice.org/latest/media/icon-themes/cmd/sc_zoom.svg",
+      "path": "OSTutorial/human/libreoffice_impress/21760ecb-8f62-40d2-8d85-0cee5725cb72/images/sc_zoom.svg"
+    },
+    {
+      "url": "https://help.libreoffice.org/latest/media/icon-themes/res/helpimg/note.svg",
+      "path": "OSTutorial/human/libreoffice_impress/21760ecb-8f62-40d2-8d85-0cee5725cb72/images/note_1.svg"
+    },
+    {
+      "url": "https://help.libreoffice.org/latest/media/icon-themes/sd/res/fade_effect_indicator.svg",
+      "path": "OSTutorial/human/libreoffice_impress/21760ecb-8f62-40d2-8d85-0cee5725cb72/images/fade_effect_indicator_1.svg"
+    },
+    {
+      "url": "https://help.libreoffice.org/latest/media/icon-themes/sd/res/presenterscreen-Transition.svg",
+      "path": "OSTutorial/human/libreoffice_impress/21760ecb-8f62-40d2-8d85-0cee5725cb72/images/presenterscreen-Transition_1.svg"
+    },
+    {
+      "url": "https://help.libreoffice.org/latest/media/icon-themes/cmd/sc_zoom.svg",
+      "path": "OSTutorial/human/libreoffice_impress/21760ecb-8f62-40d2-8d85-0cee5725cb72/images/sc_zoom_1.svg"
+    }
+  ],
+  "failed": [],
+  "extracted_count": 0
+}

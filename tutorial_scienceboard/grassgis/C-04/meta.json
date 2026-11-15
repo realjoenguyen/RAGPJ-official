@@ -1,0 +1,15 @@
+{
+  "id": "C-04",
+  "category": "grassgis",
+  "instruction": "Submit your answer: number of hospitals in ASTI according to the current mapset.",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/grassgis/C-04",
+    "article_markdown": "tutorial_scienceboard/grassgis/C-04/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb_human",
+  "fetched_at_unix": 1791575588
+}

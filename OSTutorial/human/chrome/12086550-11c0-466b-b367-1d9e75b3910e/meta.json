@@ -1,0 +1,28 @@
+{
+  "id": "12086550-11c0-466b-b367-1d9e75b3910e",
+  "category": "chrome",
+  "instruction": "Computer, please navigate to the area in my browser settings where my passwords are stored. I want to check my login information for Etsy without revealing it just yet.",
+  "url": "https://support.google.com/chrome/answer/95606?co=GENIE.Platform%3DDesktop#zippy=%2Cshow-edit-delete-or-export-saved-passwords",
+  "fetched_at_unix": 1770841084,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/chrome/12086550-11c0-466b-b367-1d9e75b3910e",
+    "article_markdown": "OSTutorial/human/chrome/12086550-11c0-466b-b367-1d9e75b3910e/article_markdown.md",
+    "raw_json": "OSTutorial/human/chrome/12086550-11c0-466b-b367-1d9e75b3910e/raw.json"
+  },
+  "images": {
+    "extracted_count": 18,
+    "downloaded_count": 0,
+    "failed_count": 18,
+    "reprocessed_at_unix": 1771738836
+  },
+  "source_type": "human_with_url",
+  "urls": [
+    "https://support.google.com/chrome/answer/95606?co=GENIE.Platform%3DDesktop#zippy=%2Cshow-edit-delete-or-export-saved-passwords"
+  ],
+  "task_sha256": "5d11c631a535dd9bc8539fc4ca50ff0edce04c9222f9098bfa2a8e798fa98f20"
+}

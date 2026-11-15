@@ -1,0 +1,15 @@
+{
+  "id": "D-02",
+  "category": "celestia",
+  "instruction": "Answer the question: on which day of December will the last lunar eclipse occur on Earth in 2056?",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/celestia/D-02",
+    "article_markdown": "tutorial_scienceboard/celestia/D-02/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb4",
+  "fetched_at_unix": 1791398776
+}

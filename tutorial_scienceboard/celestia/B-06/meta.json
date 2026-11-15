@@ -1,0 +1,15 @@
+{
+  "id": "B-06",
+  "category": "celestia",
+  "instruction": "Go to the brightest star in absolute magnitude within 20ly of Earth in Celestia.",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/celestia/B-06",
+    "article_markdown": "tutorial_scienceboard/celestia/B-06/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb",
+  "fetched_at_unix": 1791390376
+}

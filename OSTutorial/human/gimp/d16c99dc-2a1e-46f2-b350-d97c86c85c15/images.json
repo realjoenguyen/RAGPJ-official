@@ -1,0 +1,18 @@
+{
+  "downloaded": [
+    {
+      "url": "https://docs.gimp.org/3.0/en/images/menus/layer/scale.png",
+      "path": "OSTutorial/human/gimp/d16c99dc-2a1e-46f2-b350-d97c86c85c15/images/scale.png"
+    },
+    {
+      "url": "https://docs.gimp.org/3.0/en/images/stock-icons/gimp-vchain.svg",
+      "path": "OSTutorial/human/gimp/d16c99dc-2a1e-46f2-b350-d97c86c85c15/images/gimp-vchain.svg"
+    }
+  ],
+  "failed": [
+    "https://stackoverflow.com/questions/75185543/images/Hm33L.png",
+    "https://stackoverflow.com/questions/75185543/images/NVdok.png",
+    "https://stackoverflow.com/questions/75185543/images/cb7lf.png"
+  ],
+  "extracted_count": 0
+}

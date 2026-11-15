@@ -1,0 +1,17 @@
+{
+  "downloaded": [
+    {
+      "url": "https://i.sstatic.net/4qq35.png",
+      "path": "OSTutorial/human/vs_code/930fdb3b-11a8-46fe-9bac-577332e2640e/images/4qq35.png"
+    },
+    {
+      "url": "https://i.sstatic.net/FCKEA.png",
+      "path": "OSTutorial/human/vs_code/930fdb3b-11a8-46fe-9bac-577332e2640e/images/FCKEA.png"
+    }
+  ],
+  "failed": [
+    "https://superuser.com/questions/1270103/images/0PqDS.png",
+    "https://superuser.com/questions/1270103/images/LjBGf.png"
+  ],
+  "extracted_count": 2
+}

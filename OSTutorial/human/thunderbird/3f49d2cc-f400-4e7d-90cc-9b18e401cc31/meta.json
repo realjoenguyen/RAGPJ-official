@@ -1,0 +1,11 @@
+{
+  "id": "3f49d2cc-f400-4e7d-90cc-9b18e401cc31",
+  "category": "thunderbird",
+  "url": "https://support.mozilla.org/en-US/questions/1009047",
+  "source_type": "human_with_url",
+  "fetched_at_unix": 1773189265,
+  "urls": [
+    "https://support.mozilla.org/en-US/questions/1009047"
+  ],
+  "task_sha256": "4ab5b3efc0d6ffb3c7efd1b2a163b3f46728c25203b526f00a977e920dd7e8b9"
+}

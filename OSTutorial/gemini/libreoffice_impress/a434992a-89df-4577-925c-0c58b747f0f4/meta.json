@@ -1,0 +1,50 @@
+{
+  "id": "a434992a-89df-4577-925c-0c58b747f0f4",
+  "category": "libreoffice_impress",
+  "instruction": "Change the font size of the content to 12, and change the font color to orange. Change the slide's background to red.",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189741,
+  "model": "gemini-3.8-flash",
+  "program": "libreoffice_impress",
+  "version": "7.3.7.2",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://books.libreoffice.org/en/IG70/IG7003-AddingFormattingText.html#toc23",
+    "meta_json": "OSTutorial/human/libreoffice_impress/a434992a-89df-4577-925c-0c58b747f0f4/meta.json",
+    "task_dir": "OSTutorial/human/libreoffice_impress/a434992a-89df-4577-925c-0c58b747f0f4"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "libreoffice impress change slide background color",
+      "\"16_2.pptx\" osworld",
+      "\"a434992a-89df-4577-925c-0c58b747f0f4\"",
+      "\"Change the font size of the content to 12, and change the font color to orange. Change the slide's background to red.\"",
+      "libreoffice impress change slide background properties sidebar",
+      "libreoffice impress change font size and color sidebar properties",
+      "libreoffice impress select content textbox",
+      "libreoffice impress \"Slide Properties\" background color red"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/libreoffice_impress/a434992a-89df-4577-925c-0c58b747f0f4",
+    "article_markdown": "OSTutorial/gemini/libreoffice_impress/a434992a-89df-4577-925c-0c58b747f0f4/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/libreoffice_impress/a434992a-89df-4577-925c-0c58b747f0f4/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/libreoffice_impress/a434992a-89df-4577-925c-0c58b747f0f4/raw.json",
+    "meta_json": "OSTutorial/gemini/libreoffice_impress/a434992a-89df-4577-925c-0c58b747f0f4/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/libreoffice_impress/a434992a-89df-4577-925c-0c58b747f0f4/images/post_setup.png"
+  },
+  "task_sha256": "bae45bfa10dab4ad1e78d7fbcaaf552e5520d500d93821bd18a78e0936c984f6"
+}

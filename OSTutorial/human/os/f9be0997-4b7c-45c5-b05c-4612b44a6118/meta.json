@@ -1,0 +1,26 @@
+{
+  "id": "f9be0997-4b7c-45c5-b05c-4612b44a6118",
+  "category": "os",
+  "instruction": "I am currently working on a ubuntu system but I do not want the notifications to bother me. Can you help me to switch to 'Do not disturb mode'?",
+  "url": "",
+  "fetched_at_unix": 1770841418,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/os/f9be0997-4b7c-45c5-b05c-4612b44a6118",
+    "article_markdown": "OSTutorial/human/os/f9be0997-4b7c-45c5-b05c-4612b44a6118/article_markdown.md",
+    "raw_json": "OSTutorial/human/os/f9be0997-4b7c-45c5-b05c-4612b44a6118/raw.json"
+  },
+  "images": {
+    "extracted_count": 0,
+    "downloaded_count": 0,
+    "failed_count": 0,
+    "reprocessed_at_unix": 1771738829
+  },
+  "source_type": "ai_generated",
+  "urls": [],
+  "task_sha256": "eaacef4e6eb646f40f232741f69312b1a3038b2471687096e2395a072382a855"
+}

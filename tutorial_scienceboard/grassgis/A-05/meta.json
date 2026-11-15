@@ -1,0 +1,15 @@
+{
+  "id": "A-05",
+  "category": "grassgis",
+  "instruction": "Switch the status bar to display rows and cols data in Grass GIS.",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/grassgis/A-05",
+    "article_markdown": "tutorial_scienceboard/grassgis/A-05/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb",
+  "fetched_at_unix": 1791390673
+}

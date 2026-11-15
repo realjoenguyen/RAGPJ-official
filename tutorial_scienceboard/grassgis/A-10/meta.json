@@ -1,0 +1,15 @@
+{
+  "id": "A-10",
+  "category": "grassgis",
+  "instruction": "How many provinces are there in Piemonte? Submit your answer via an integer.",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/grassgis/A-10",
+    "article_markdown": "tutorial_scienceboard/grassgis/A-10/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb",
+  "fetched_at_unix": 1791390506
+}

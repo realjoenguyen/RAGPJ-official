@@ -1,0 +1,26 @@
+{
+  "id": "7b6c7e24-c58a-49fc-a5bb-d57b80e5b4c3",
+  "category": "chrome",
+  "instruction": "Can you help me clean up my computer by getting rid of all the tracking things that Amazon might have saved? I want to make sure my browsing is private and those sites don't remember me.",
+  "url": "",
+  "fetched_at_unix": 1771722018,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_batch_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/chrome/7b6c7e24-c58a-49fc-a5bb-d57b80e5b4c3",
+    "article_markdown": "OSTutorial/human/chrome/7b6c7e24-c58a-49fc-a5bb-d57b80e5b4c3/article_markdown.md",
+    "raw_json": "OSTutorial/human/chrome/7b6c7e24-c58a-49fc-a5bb-d57b80e5b4c3/raw.json"
+  },
+  "images": {
+    "extracted_count": 32,
+    "downloaded_count": 0,
+    "failed_count": 32,
+    "reprocessed_at_unix": 1771738860
+  },
+  "source_type": "ai_generated",
+  "urls": [],
+  "task_sha256": "d199956b71110b4feec69210c1a2702a36355d96fcc82df3c22c0da54c672a6e"
+}

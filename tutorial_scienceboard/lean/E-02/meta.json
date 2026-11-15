@@ -1,0 +1,15 @@
+{
+  "id": "E-02",
+  "category": "lean",
+  "instruction": "def OP_2 (I : Set (Set α)) (h : ideal I) : Decidable (∃ A ⊆ I, (inter_family A) ∧ (∀ B ⊆ I, (inter_family B) → (#B ≤ #A)) ∧ (star A)) := by sorry",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/lean/E-02",
+    "article_markdown": "tutorial_scienceboard/lean/E-02/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb6",
+  "fetched_at_unix": 1791400032
+}

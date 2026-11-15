@@ -1,0 +1,62 @@
+{
+  "id": "0ed39f63-6049-43d4-ba4d-5fa2fe04a951",
+  "category": "vs_code",
+  "instruction": "Please help me change all the places in this document that say \"text\" to \"test\".",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189823,
+  "model": "gemini-3.8-flash",
+  "program": "vs_code",
+  "version": "1.85.1",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://www.quora.com/How-do-you-find-and-replace-text-in-Visual-Studio-Code",
+    "meta_json": "OSTutorial/human/vs_code/0ed39f63-6049-43d4-ba4d-5fa2fe04a951/meta.json",
+    "task_dir": "OSTutorial/human/vs_code/0ed39f63-6049-43d4-ba4d-5fa2fe04a951"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 20,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "vscode match case whole word replace",
+      "\"How do you find and replace text in Visual Studio Code\" quora",
+      "\"0ed39f63-6049-43d4-ba4d-5fa2fe04a951\"",
+      "\"vscode_replace_text.txt\"",
+      "vscode replace all shortcut linux",
+      "vscode replace in file menu edit replace",
+      "vscode find and replace shortcut ubuntu linux",
+      "\"During the texting phase\" vscode",
+      "\"0ed39f63-6049-43d4-ba4d-5fa2fe04a951\" gold",
+      "\"0ed39f63-6049-43d4-ba4d-5fa2fe04a951\" evaluation",
+      "\"0ed39f63-6049-43d4-ba4d-5fa2fe04a951\" \"eval\"",
+      "\"vscode_replace_text.txt\" evaluation",
+      "\"0ed39f63-6049-43d4-ba4d-5fa2fe04a951\" \"test\"",
+      "\"Please help me change all the places in this document that say \\\"text\\\" to \\\"test\\\"\"",
+      "\"vscode_replace_text_gold.txt\"",
+      "\"vscode/0ed39f63-6049-43d4-ba4d-5fa2fe04a951\"",
+      "\"vscode_replace_text_gold.txt\" diff",
+      "\"vscode_replace_text_gold.txt\" site:huggingface.co",
+      "\"0ed39f63-6049-43d4-ba4d-5fa2fe04a951.json\"",
+      "\"vscode_replace_text_gold.txt\" site:github.com"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/vs_code/0ed39f63-6049-43d4-ba4d-5fa2fe04a951",
+    "article_markdown": "OSTutorial/gemini/vs_code/0ed39f63-6049-43d4-ba4d-5fa2fe04a951/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/vs_code/0ed39f63-6049-43d4-ba4d-5fa2fe04a951/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/vs_code/0ed39f63-6049-43d4-ba4d-5fa2fe04a951/raw.json",
+    "meta_json": "OSTutorial/gemini/vs_code/0ed39f63-6049-43d4-ba4d-5fa2fe04a951/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/vs_code/0ed39f63-6049-43d4-ba4d-5fa2fe04a951/images/post_setup.png"
+  },
+  "task_sha256": "4b85aef2076237c824058ada454f2931df71490a182dc4d132964f6b97337219"
+}

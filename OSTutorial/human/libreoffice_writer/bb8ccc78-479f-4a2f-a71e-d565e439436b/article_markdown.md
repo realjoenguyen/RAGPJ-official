@@ -1,0 +1,1 @@
+Infeasible. LibreOffice Writer is a local desktop application that does not include a built-in server or cloud infrastructure to host documents for real-time, multi-user collaborative editing.

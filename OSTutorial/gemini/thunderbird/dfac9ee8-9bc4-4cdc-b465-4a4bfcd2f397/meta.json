@@ -1,0 +1,50 @@
+{
+  "id": "dfac9ee8-9bc4-4cdc-b465-4a4bfcd2f397",
+  "category": "thunderbird",
+  "instruction": "Help me to remove the account \"anonym-x2024@outlook.com\"",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189803,
+  "model": "gemini-3.8-flash",
+  "program": "thunderbird",
+  "version": "115.6.0",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://www.wikihow.com/Remove-an-Email-Account-from-Thunderbird",
+    "meta_json": "OSTutorial/human/thunderbird/dfac9ee8-9bc4-4cdc-b465-4a4bfcd2f397/meta.json",
+    "task_dir": "OSTutorial/human/thunderbird/dfac9ee8-9bc4-4cdc-b465-4a4bfcd2f397"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "thunderbird remove account dialog confirmation options",
+      "thunderbird right click account settings remove account",
+      "thunderbird supernova remove account steps",
+      "thunderbird 115 remove email account",
+      "thunderbird 115 delete account settings Account Actions",
+      "thunderbird account actions bottom of account settings",
+      "thunderbird 115 account settings shortcut key",
+      "how to remove account thunderbird support mozilla"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/thunderbird/dfac9ee8-9bc4-4cdc-b465-4a4bfcd2f397",
+    "article_markdown": "OSTutorial/gemini/thunderbird/dfac9ee8-9bc4-4cdc-b465-4a4bfcd2f397/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/thunderbird/dfac9ee8-9bc4-4cdc-b465-4a4bfcd2f397/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/thunderbird/dfac9ee8-9bc4-4cdc-b465-4a4bfcd2f397/raw.json",
+    "meta_json": "OSTutorial/gemini/thunderbird/dfac9ee8-9bc4-4cdc-b465-4a4bfcd2f397/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/thunderbird/dfac9ee8-9bc4-4cdc-b465-4a4bfcd2f397/images/post_setup.png"
+  },
+  "task_sha256": "f7e85ff3bb1432108c829bdd1ca4353460fdd3afc48f2eb526d8ddb29320e5c3"
+}

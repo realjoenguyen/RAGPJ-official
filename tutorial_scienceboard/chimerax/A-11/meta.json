@@ -1,0 +1,15 @@
+{
+  "id": "A-11",
+  "category": "chimerax",
+  "instruction": "Show nucleotides as ladders of H-bond in ChimeraX.",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/chimerax/A-11",
+    "article_markdown": "tutorial_scienceboard/chimerax/A-11/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb_human",
+  "fetched_at_unix": 1791575325
+}

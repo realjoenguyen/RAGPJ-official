@@ -1,0 +1,12 @@
+{
+  "id": "778efd0a-153f-4842-9214-f05fc176b877",
+  "category": "multi_apps",
+  "url": "https://www.uniscribe.co/blog/extract-audio-from-video-vlc-guide",
+  "source_type": "human_with_url",
+  "fetched_at_unix": 1773262205,
+  "urls": [
+    "https://www.uniscribe.co/blog/extract-audio-from-video-vlc-guide",
+    "https://wiki.documentfoundation.org/Faq/Impress/101"
+  ],
+  "task_sha256": "a609099e58ce2881ab9e727ae5e012dee2411ace1916e6b3a89b02c78f9c2daf"
+}

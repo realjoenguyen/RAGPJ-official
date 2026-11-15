@@ -1,0 +1,50 @@
+{
+  "id": "276cc624-87ea-4f08-ab93-f770e3790175",
+  "category": "vs_code",
+  "instruction": "Please help me set the current user's line length for code wrapping to 50 characters in VS Code.",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189817,
+  "model": "gemini-3.8-flash",
+  "program": "vs_code",
+  "version": "1.85.1",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://www.quora.com/unanswered/How-do-you-set-the-line-length-in-Visual-Studio-Code",
+    "meta_json": "OSTutorial/human/vs_code/276cc624-87ea-4f08-ab93-f770e3790175/meta.json",
+    "task_dir": "OSTutorial/human/vs_code/276cc624-87ea-4f08-ab93-f770e3790175"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "vscode diff editor word wrap column",
+      "vscode editor wordwrap wordwrapcolumn",
+      "vscode wrap lines at specific column",
+      "vscode line length for code wrapping setting",
+      "vscode word wrap column setting name",
+      "vscode open user settings json shortcut linux",
+      "vscode settings json path ubuntu",
+      "vscode editor wordWrapColumn"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/vs_code/276cc624-87ea-4f08-ab93-f770e3790175",
+    "article_markdown": "OSTutorial/gemini/vs_code/276cc624-87ea-4f08-ab93-f770e3790175/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/vs_code/276cc624-87ea-4f08-ab93-f770e3790175/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/vs_code/276cc624-87ea-4f08-ab93-f770e3790175/raw.json",
+    "meta_json": "OSTutorial/gemini/vs_code/276cc624-87ea-4f08-ab93-f770e3790175/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/vs_code/276cc624-87ea-4f08-ab93-f770e3790175/images/post_setup.png"
+  },
+  "task_sha256": "d45d2cb5b37334e222c8dfaec337664eecc0cde031139a36d463aa42619b5111"
+}

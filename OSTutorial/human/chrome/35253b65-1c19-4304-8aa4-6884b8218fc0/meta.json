@@ -1,0 +1,25 @@
+{
+  "id": "35253b65-1c19-4304-8aa4-6884b8218fc0",
+  "category": "chrome",
+  "instruction": "Hey, I need a quick way back to this site. Could you whip up a shortcut on my desktop for me using Chrome's built-in feature?",
+  "url": "https://support.google.com/chrome/answer/15085120?hl=en&co=GENIE.Platform%3DDesktop",
+  "fetched_at_unix": 1771722881,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_batch_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/chrome/35253b65-1c19-4304-8aa4-6884b8218fc0",
+    "article_markdown": "OSTutorial/human/chrome/35253b65-1c19-4304-8aa4-6884b8218fc0/article_markdown.md",
+    "raw_json": "OSTutorial/human/chrome/35253b65-1c19-4304-8aa4-6884b8218fc0/raw.json"
+  },
+  "images": {
+    "extracted_count": 9,
+    "downloaded_count": 0,
+    "failed_count": 9,
+    "reprocessed_at_unix": 1771738834
+  },
+  "source_type": "human_with_url",
+  "task_sha256": "587d2d10b53641412ba4783c24ca378aff39bc7405b94ec9c617564b1a174990"
+}

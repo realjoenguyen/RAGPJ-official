@@ -1,0 +1,50 @@
+{
+  "id": "aa4b5023-aef6-4ed9-bdc9-705f59ab9ad6",
+  "category": "vlc",
+  "instruction": "Hey, could you turn this video the right way up for me? And once it's flipped around, could you save it for me with the name '1984_Apple_Macintosh_Commercial.mp4' on the main screen where all my files are?",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189820,
+  "model": "gemini-3.8-flash",
+  "program": "vlc",
+  "version": "3.0.16",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://www.dedoimedo.com/computers/vlc-rotate-videos.html",
+    "meta_json": "OSTutorial/human/vlc/aa4b5023-aef6-4ed9-bdc9-705f59ab9ad6/meta.json",
+    "task_dir": "OSTutorial/human/vlc/aa4b5023-aef6-4ed9-bdc9-705f59ab9ad6"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "vlc tools effects and filters video effects geometry transform rotate",
+      "vlc 3 rotate video and save permanently convert stream",
+      "vlc rotate video and save permanently site:dedoimedo.com",
+      "how to rotate a video in vlc and save it permanently",
+      "vlc convert save video filter transform 180",
+      "vlc rotate video command line transcode",
+      "vlc preferences all sout stream output transcode video filter",
+      "vlc save rotated video desktop ubuntu"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/vlc/aa4b5023-aef6-4ed9-bdc9-705f59ab9ad6",
+    "article_markdown": "OSTutorial/gemini/vlc/aa4b5023-aef6-4ed9-bdc9-705f59ab9ad6/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/vlc/aa4b5023-aef6-4ed9-bdc9-705f59ab9ad6/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/vlc/aa4b5023-aef6-4ed9-bdc9-705f59ab9ad6/raw.json",
+    "meta_json": "OSTutorial/gemini/vlc/aa4b5023-aef6-4ed9-bdc9-705f59ab9ad6/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/vlc/aa4b5023-aef6-4ed9-bdc9-705f59ab9ad6/images/post_setup.png"
+  },
+  "task_sha256": "8f364081c54e9d57525846acbd956f464e02f5194f07bcb24719730f1e5d18c0"
+}

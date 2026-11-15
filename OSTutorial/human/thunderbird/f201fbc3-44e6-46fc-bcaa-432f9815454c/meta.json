@@ -1,0 +1,24 @@
+{
+  "id": "f201fbc3-44e6-46fc-bcaa-432f9815454c",
+  "category": "thunderbird",
+  "instruction": "When I reply to an email, it quotes the original message but offsets it with an indentation and \">\" character. I would like to quote the original message with no indentation, and no special character. Could you help me remove the indentation and \">\" for me?",
+  "url": "https://superuser.com/questions/1781004/how-do-i-remove-the-indentation-and-character-in-quoted-text-of-a-reply-mess",
+  "fetched_at_unix": 1770841491,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/thunderbird/f201fbc3-44e6-46fc-bcaa-432f9815454c",
+    "article_markdown": "OSTutorial/human/thunderbird/f201fbc3-44e6-46fc-bcaa-432f9815454c/article_markdown.md",
+    "raw_json": "OSTutorial/human/thunderbird/f201fbc3-44e6-46fc-bcaa-432f9815454c/raw.json"
+  },
+  "images": {
+    "extracted_count": 2,
+    "downloaded_count": 0,
+    "failed_count": 2,
+    "reprocessed_at_unix": 1771738820
+  },
+  "source_type": "human_with_url"
+}

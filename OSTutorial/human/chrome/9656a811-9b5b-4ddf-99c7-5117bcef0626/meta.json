@@ -1,0 +1,25 @@
+{
+  "id": "9656a811-9b5b-4ddf-99c7-5117bcef0626",
+  "category": "chrome",
+  "instruction": "I want Chrome to warn me whenever I visit a potentially harmful or unsafe website. Can you enable this safety feature?",
+  "url": "https://support.google.com/chrome/answer/9890866?hl=en&co=GENIE.Platform%3DDesktop",
+  "fetched_at_unix": 1770862093,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_batch_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/chrome/9656a811-9b5b-4ddf-99c7-5117bcef0626",
+    "article_markdown": "OSTutorial/human/chrome/9656a811-9b5b-4ddf-99c7-5117bcef0626/article_markdown.md",
+    "raw_json": "OSTutorial/human/chrome/9656a811-9b5b-4ddf-99c7-5117bcef0626/raw.json"
+  },
+  "images": {
+    "extracted_count": 3,
+    "downloaded_count": 0,
+    "failed_count": 3,
+    "reprocessed_at_unix": 1771738834
+  },
+  "source_type": "human_with_url",
+  "task_sha256": "b0320d50def9e2482a8e6d4ac935c1de4aa8aeff50ca3cddfdc6459bcb428516"
+}

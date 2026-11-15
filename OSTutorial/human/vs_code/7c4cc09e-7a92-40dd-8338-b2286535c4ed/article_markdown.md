@@ -1,0 +1,1 @@
+Infeasible. Visual Studio Code only includes English (United States) in its default installation. Any other display language, including Arabic, requires the installation of an official Language Pack extension from the Marketplace.

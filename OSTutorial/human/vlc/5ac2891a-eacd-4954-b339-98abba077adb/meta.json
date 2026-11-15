@@ -1,0 +1,26 @@
+{
+  "id": "5ac2891a-eacd-4954-b339-98abba077adb",
+  "category": "vlc",
+  "instruction": "My VLC Media Player has been auto-closing once the video ends. It is very annoying. Could you help me prevent the VLC Media Player from auto-closing once the video ends?",
+  "url": "",
+  "fetched_at_unix": 1770841521,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/vlc/5ac2891a-eacd-4954-b339-98abba077adb",
+    "article_markdown": "OSTutorial/human/vlc/5ac2891a-eacd-4954-b339-98abba077adb/article_markdown.md",
+    "raw_json": "OSTutorial/human/vlc/5ac2891a-eacd-4954-b339-98abba077adb/raw.json"
+  },
+  "images": {
+    "extracted_count": 2,
+    "downloaded_count": 0,
+    "failed_count": 2,
+    "reprocessed_at_unix": 1771738821
+  },
+  "source_type": "ai_generated",
+  "urls": [],
+  "task_sha256": "35750384797e4778bc7dea36acbcd38da914c0ed95ae1eb801fa8585ca7a2cef"
+}

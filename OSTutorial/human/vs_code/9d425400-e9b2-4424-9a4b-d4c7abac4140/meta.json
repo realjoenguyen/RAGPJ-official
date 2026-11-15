@@ -1,0 +1,25 @@
+{
+  "id": "9d425400-e9b2-4424-9a4b-d4c7abac4140",
+  "category": "vs_code",
+  "instruction": "I want to make the tabs wrapped over multiple lines when exceeding available space, please help modify the setting of VS Code.",
+  "url": "https://superuser.com/questions/1466771/is-there-a-way-to-make-editor-tabs-stack-in-vs-code",
+  "fetched_at_unix": 1770841524,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/vs_code/9d425400-e9b2-4424-9a4b-d4c7abac4140",
+    "article_markdown": "OSTutorial/human/vs_code/9d425400-e9b2-4424-9a4b-d4c7abac4140/article_markdown.md",
+    "raw_json": "OSTutorial/human/vs_code/9d425400-e9b2-4424-9a4b-d4c7abac4140/raw.json"
+  },
+  "images": {
+    "extracted_count": 0,
+    "downloaded_count": 0,
+    "failed_count": 0,
+    "reprocessed_at_unix": 1771738855
+  },
+  "source_type": "human_with_url",
+  "task_sha256": "781aa76b5e5f3748a44b140a769e47b779eb80a00f89c3e54a586fde294244ae"
+}

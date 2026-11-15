@@ -1,0 +1,50 @@
+{
+  "id": "a10b69e1-6034-4a2b-93e1-571d45194f75",
+  "category": "thunderbird",
+  "instruction": "Create two local folders in Thunderbird for me: COMPANY and UNIVERSITY.",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189795,
+  "model": "gemini-3.8-flash",
+  "program": "thunderbird",
+  "version": "115.6.0",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://support.mozilla.org/bm/questions/1027435",
+    "meta_json": "OSTutorial/human/thunderbird/a10b69e1-6034-4a2b-93e1-571d45194f75/meta.json",
+    "task_dir": "OSTutorial/human/thunderbird/a10b69e1-6034-4a2b-93e1-571d45194f75"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "thunderbird 115 new folder dialog box",
+      "mozilla support thunderbird create folder local folders",
+      "thunderbird 115 create folder under local folders",
+      "thunderbird create new local folder",
+      "thunderbird right click local folders new folder",
+      "thunderbird keyboard shortcut new folder",
+      "thunderbird 115 folder pane create folder",
+      "thunderbird menu bar file new folder"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/thunderbird/a10b69e1-6034-4a2b-93e1-571d45194f75",
+    "article_markdown": "OSTutorial/gemini/thunderbird/a10b69e1-6034-4a2b-93e1-571d45194f75/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/thunderbird/a10b69e1-6034-4a2b-93e1-571d45194f75/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/thunderbird/a10b69e1-6034-4a2b-93e1-571d45194f75/raw.json",
+    "meta_json": "OSTutorial/gemini/thunderbird/a10b69e1-6034-4a2b-93e1-571d45194f75/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/thunderbird/a10b69e1-6034-4a2b-93e1-571d45194f75/images/post_setup.png"
+  },
+  "task_sha256": "446b37e85d05d45e1263fbc226cb3d06cb3e70d77d1b52faba2dd97d37ae5f02"
+}

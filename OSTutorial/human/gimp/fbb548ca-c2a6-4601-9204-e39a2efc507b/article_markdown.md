@@ -1,0 +1,1 @@
+Infeasible. GIMP does not have a built-in "Blue" theme included by default; it only provides Dark, Gray, Light, and System themes out of the box.

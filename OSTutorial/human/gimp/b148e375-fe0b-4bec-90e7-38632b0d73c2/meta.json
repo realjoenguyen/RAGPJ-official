@@ -1,0 +1,25 @@
+{
+  "id": "b148e375-fe0b-4bec-90e7-38632b0d73c2",
+  "category": "gimp",
+  "instruction": "Could you assist me in adding a new layer and naming it 'Square'?",
+  "url": "https://www.quora.com/How-do-I-add-layers-in-GIMP",
+  "fetched_at_unix": 1770841095,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/gimp/b148e375-fe0b-4bec-90e7-38632b0d73c2",
+    "article_markdown": "OSTutorial/human/gimp/b148e375-fe0b-4bec-90e7-38632b0d73c2/article_markdown.md",
+    "raw_json": "OSTutorial/human/gimp/b148e375-fe0b-4bec-90e7-38632b0d73c2/raw.json"
+  },
+  "images": {
+    "extracted_count": 22,
+    "downloaded_count": 0,
+    "failed_count": 22,
+    "reprocessed_at_unix": 1771738827
+  },
+  "source_type": "human_with_url",
+  "task_sha256": "541642e374f1fe7a325898f0e8ec7602efa60c249f0fb6b8ce88a9e0a185df89"
+}

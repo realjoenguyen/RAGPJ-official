@@ -1,0 +1,15 @@
+{
+  "id": "A-05",
+  "category": "lean",
+  "instruction": "theorem ST_3 (h : 𝔠 > ℵ_ (ord ℵ₁)) : (ℷ (ℵ_ ω) = 2 ^ ℵ₀) ∧ (ℷ (ℵ_ <| ω_ 1) = 2 ^ ℵ₁) := by sorry",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/lean/A-05",
+    "article_markdown": "tutorial_scienceboard/lean/A-05/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb4",
+  "fetched_at_unix": 1791393185
+}

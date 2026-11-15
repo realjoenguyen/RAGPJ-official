@@ -1,0 +1,52 @@
+{
+  "id": "937087b6-f668-4ba6-9110-60682ee33441",
+  "category": "multi_apps",
+  "instruction": "I am currently using a ubuntu system. Could you help me set the default video player as VLC?",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189770,
+  "model": "gemini-3.8-flash",
+  "program": "multi_apps",
+  "version": "task-dependent: Google Chrome 130.0.6723.58; GIMP 2.10.30; LibreOffice 7.3.7.2; Mozilla Thunderbird 115.6.0; VLC 3.0.16; Visual Studio Code 1.85.1",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://askubuntu.com/questions/1284306/default-video-player-for-ubuntu-20-04as%20default%20(bottom%20right).",
+    "meta_json": "OSTutorial/human/multi_apps/937087b6-f668-4ba6-9110-60682ee33441/meta.json",
+    "task_dir": "OSTutorial/human/multi_apps/937087b6-f668-4ba6-9110-60682ee33441"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 10,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "ubuntu default applications video player vlc command line",
+      "ubuntu 22.04 change default video player settings default applications",
+      "ubuntu 22.04 set default video player vlc settings",
+      "ubuntu 22.04 default applications settings panel",
+      "xdg-mime default vlc.desktop video",
+      "ubuntu 22.04 settings default applications video dropdown",
+      "ubuntu 22.04 system settings default applications location",
+      "ubuntu settings open default applications gnome-control-center",
+      "\"Ubuntu 22.04\" \"Default Applications\" settings left sidebar",
+      "\"Default Applications\" \"Ubuntu 22.04\" \"Settings\" \"Video\""
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/multi_apps/937087b6-f668-4ba6-9110-60682ee33441",
+    "article_markdown": "OSTutorial/gemini/multi_apps/937087b6-f668-4ba6-9110-60682ee33441/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/multi_apps/937087b6-f668-4ba6-9110-60682ee33441/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/multi_apps/937087b6-f668-4ba6-9110-60682ee33441/raw.json",
+    "meta_json": "OSTutorial/gemini/multi_apps/937087b6-f668-4ba6-9110-60682ee33441/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/multi_apps/937087b6-f668-4ba6-9110-60682ee33441/images/post_setup.png"
+  },
+  "task_sha256": "c8615837bbbedc2d3bd2add4d1b6f50e5c9b7e82438da30b92fb11ef33b520fc"
+}

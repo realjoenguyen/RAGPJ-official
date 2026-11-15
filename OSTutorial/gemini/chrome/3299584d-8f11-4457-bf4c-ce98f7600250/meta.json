@@ -1,0 +1,50 @@
+{
+  "id": "3299584d-8f11-4457-bf4c-ce98f7600250",
+  "category": "chrome",
+  "instruction": "On my surface pro whenever I launch Chrome it always opens \"funbrain.com.\" I don't want this. I cleared my cache but it still happens. What should I do?",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189716,
+  "model": "gemini-3.8-flash",
+  "program": "chrome",
+  "version": "130.0.6723.58",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://www.reddit.com/r/techsupport/comments/12zwymy/how_to_stop_website_from_opening_whenever_i/",
+    "meta_json": "OSTutorial/human/chrome/3299584d-8f11-4457-bf4c-ce98f7600250/meta.json",
+    "task_dir": "OSTutorial/human/chrome/3299584d-8f11-4457-bf4c-ce98f7600250"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "chrome restore on startup 4 1 5 meaning",
+      "chrome 130 settings on startup options",
+      "chrome remove specific page on startup settings",
+      "chrome settings on startup url",
+      "chrome change startup page chrome settings onStartup",
+      "chrome settings keyboard shortcut ubuntu",
+      "chrome open settings url chrome://settings/onStartup",
+      "chrome preferences restore_on_startup values"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/chrome/3299584d-8f11-4457-bf4c-ce98f7600250",
+    "article_markdown": "OSTutorial/gemini/chrome/3299584d-8f11-4457-bf4c-ce98f7600250/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/chrome/3299584d-8f11-4457-bf4c-ce98f7600250/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/chrome/3299584d-8f11-4457-bf4c-ce98f7600250/raw.json",
+    "meta_json": "OSTutorial/gemini/chrome/3299584d-8f11-4457-bf4c-ce98f7600250/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/chrome/3299584d-8f11-4457-bf4c-ce98f7600250/images/post_setup.png"
+  },
+  "task_sha256": "9f4c7f5b667950f8957d6693f7d195a8d165de4e9b8f8af6963fab2db49b0e26"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "D-05",
+  "category": "lean",
+  "instruction": "theorem MT_2 [MeasurableSpace Ω] (μ_ : ℕ → Measure Ω) (f : Set Ω → ℝ≥0∞) (h₁ : ∀ n : ℕ, ∀ A : Set Ω, (μ_ n).measureOf A ≤ (μ_ (n + 1)).measureOf A) (h₂ : ∀ A : Set Ω, Tendsto (fun n => (μ_ n).measureOf A) atTop (𝓝 (f A))) : ∃ μ : Measure Ω, μ.measureOf = f := by sorry",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/lean/D-05",
+    "article_markdown": "tutorial_scienceboard/lean/D-05/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb4",
+  "fetched_at_unix": 1791398825
+}

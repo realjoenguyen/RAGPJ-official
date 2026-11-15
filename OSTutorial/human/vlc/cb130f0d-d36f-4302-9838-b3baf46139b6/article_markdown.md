@@ -1,0 +1,2 @@
+Infeasible.
+VLC Media Player does not have the capability to interface with ambient light sensors or webcams to detect your physical room's lighting conditions. Consequently, it lacks any built-in feature to automatically adjust a video's brightness and contrast based on your external environment. While you can manually adjust brightness and contrast using VLC's "Effects and Filters" menu, the software cannot perform this task automatically.

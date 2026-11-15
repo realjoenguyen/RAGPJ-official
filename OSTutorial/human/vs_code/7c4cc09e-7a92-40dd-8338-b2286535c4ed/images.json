@@ -1,0 +1,14 @@
+{
+  "downloaded": [
+    {
+      "url": "https://vscode-docs.readthedocs.io/en/latest/customization/images/locales/configure-language-command.png",
+      "path": "OSTutorial/human/vs_code/7c4cc09e-7a92-40dd-8338-b2286535c4ed/images/configure-language-command.png"
+    },
+    {
+      "url": "https://vscode-docs.readthedocs.io/en/latest/customization/images/locales/locale-intellisense.png",
+      "path": "OSTutorial/human/vs_code/7c4cc09e-7a92-40dd-8338-b2286535c4ed/images/locale-intellisense.png"
+    }
+  ],
+  "failed": [],
+  "extracted_count": 0
+}

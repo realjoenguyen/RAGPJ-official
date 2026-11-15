@@ -1,0 +1,4 @@
+-   **Access Size Settings:** Right-click the image and select **Position and Size**.
+-   **Maintain Proportion:** In the dialog, check the **Keep Ratio** box.
+-   **Set Position:** Set the Base Point to the center (middle dot) and set Position X and Y to 0 (or center manually).
+-   **Adjust Size:** Adjust the width or height until the image covers the entire slide.

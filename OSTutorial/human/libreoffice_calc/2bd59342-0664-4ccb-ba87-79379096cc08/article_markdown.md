@@ -1,0 +1,1 @@
+Infeasible. The native Sparklines feature is not available in LibreOffice Calc version 7.3.7.2, as it was only introduced in version 7.4.

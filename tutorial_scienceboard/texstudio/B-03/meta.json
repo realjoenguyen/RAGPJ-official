@@ -1,0 +1,15 @@
+{
+  "id": "B-03",
+  "category": "texstudio",
+  "instruction": "The citation of Grass GIS has been written in refs.bib. Find the number of provinces in Piemonte and fill it in the table of the article shown in TeXstudio replacing the placeholder of '0', and then cite Grass GIS right after it by filling the \\cite macro directly.",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/texstudio/B-03",
+    "article_markdown": "tutorial_scienceboard/texstudio/B-03/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb_35_v2",
+  "fetched_at_unix": 1791577233
+}

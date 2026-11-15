@@ -1,0 +1,13 @@
+[
+  {
+    "host": "gw.dataimpulse.com",
+    "port": 823,
+    "username": "YOUR_PROXY_USERNAME",
+    "password": "YOUR_PROXY_PASSWORD",
+    "protocol": "http",
+    "provider": "dataimpulse",
+    "type": "residential",
+    "country": "US",
+    "note": "Copy to dataimpulse.json and fill in your own credentials"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "id": "B-03",
+  "category": "lean",
+  "instruction": "theorem DM_3 {L : Language} [L.Structure M₁] [L.Structure M₂] (h : M₁ ≅[L] M₂) : ∃ N : Bundled L.Structure, Nonempty (M₁ ↪ₑ[L] N) ∧ Nonempty (M₂ ↪ₑ[L] N) := by sorry",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/lean/B-03",
+    "article_markdown": "tutorial_scienceboard/lean/B-03/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb4",
+  "fetched_at_unix": 1791398683
+}

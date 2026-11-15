@@ -1,0 +1,25 @@
+{
+  "id": "72f83cdc-bf76-4531-9a1b-eb893a13f8aa",
+  "category": "gimp",
+  "instruction": "Please rotate my figure to mirror it horizontally.",
+  "url": "https://docs.gimp.org/2.10/sl/gimp-image-flip-horizontal.html",
+  "fetched_at_unix": 1770862117,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_batch_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/gimp/72f83cdc-bf76-4531-9a1b-eb893a13f8aa",
+    "article_markdown": "OSTutorial/human/gimp/72f83cdc-bf76-4531-9a1b-eb893a13f8aa/article_markdown.md",
+    "raw_json": "OSTutorial/human/gimp/72f83cdc-bf76-4531-9a1b-eb893a13f8aa/raw.json"
+  },
+  "images": {
+    "extracted_count": 0,
+    "downloaded_count": 0,
+    "failed_count": 0,
+    "reprocessed_at_unix": 1771738827
+  },
+  "source_type": "human_with_url",
+  "task_sha256": "3a5498e5d260d51f8d2a3702f090fb1e78fa4f8301703a3fa80bb2a5114a1506"
+}

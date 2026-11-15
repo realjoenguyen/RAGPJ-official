@@ -1,0 +1,2 @@
+It is not possible to play Stranger Things purchased from the Google Play store directly in VLC. Content purchased through Google Play/YouTube is protected by DRM (Digital Rights Management) and is only playable within the Google Play app or web browser. VLC cannot decrypt this protected content. Additionally, Stranger Things is a Netflix original series. 
+To watch, you must use the official Google TV, YouTube, or Netflix apps/websites.

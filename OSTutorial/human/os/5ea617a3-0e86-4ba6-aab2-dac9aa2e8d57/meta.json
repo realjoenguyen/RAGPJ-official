@@ -1,0 +1,25 @@
+{
+  "id": "5ea617a3-0e86-4ba6-aab2-dac9aa2e8d57",
+  "category": "os",
+  "instruction": "I am currently using an Ubuntu system, and I have wrongly deleted a poster of party night. Could you help me recover it from the Trash?",
+  "url": "https://help.ubuntu.com/lts/ubuntu-help/files-recover.html.en",
+  "fetched_at_unix": 1770841414,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/os/5ea617a3-0e86-4ba6-aab2-dac9aa2e8d57",
+    "article_markdown": "OSTutorial/human/os/5ea617a3-0e86-4ba6-aab2-dac9aa2e8d57/article_markdown.md",
+    "raw_json": "OSTutorial/human/os/5ea617a3-0e86-4ba6-aab2-dac9aa2e8d57/raw.json"
+  },
+  "images": {
+    "extracted_count": 0,
+    "downloaded_count": 0,
+    "failed_count": 0,
+    "reprocessed_at_unix": 1771738829
+  },
+  "source_type": "human_with_url",
+  "task_sha256": "0e09c89d758cc17b6f8df5400dae51dc24ed6e88832a16e9e7e25818d2a504e1"
+}

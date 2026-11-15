@@ -1,0 +1,52 @@
+{
+  "id": "5e2d93d8-8ad0-4435-b150-1692aacaa994",
+  "category": "vs_code",
+  "instruction": "Please help me save current project as workspace \"project\" at \"/home/user/project/\".",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189821,
+  "model": "gemini-3.8-flash",
+  "program": "vs_code",
+  "version": "1.85.1",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://code.visualstudio.com/docs/editing/workspaces/multi-root-workspaces",
+    "meta_json": "OSTutorial/human/vs_code/5e2d93d8-8ad0-4435-b150-1692aacaa994/meta.json",
+    "task_dir": "OSTutorial/human/vs_code/5e2d93d8-8ad0-4435-b150-1692aacaa994"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 10,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "vscode multi root workspace save workspace as",
+      "vscode workspace file extension code-workspace",
+      "vscode save workspace as menu item",
+      "vscode Save Workspace As documentation",
+      "vscode save workspace as command palette",
+      "vscode file menu save workspace as shortcut",
+      "vscode ubuntu save workspace dialog",
+      "vscode save workspace in current folder",
+      "\"workbench.action.saveWorkspaceAs\" command palette label",
+      "\"Save Workspace As\" \"Command Palette\" vs code"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/vs_code/5e2d93d8-8ad0-4435-b150-1692aacaa994",
+    "article_markdown": "OSTutorial/gemini/vs_code/5e2d93d8-8ad0-4435-b150-1692aacaa994/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/vs_code/5e2d93d8-8ad0-4435-b150-1692aacaa994/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/vs_code/5e2d93d8-8ad0-4435-b150-1692aacaa994/raw.json",
+    "meta_json": "OSTutorial/gemini/vs_code/5e2d93d8-8ad0-4435-b150-1692aacaa994/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/vs_code/5e2d93d8-8ad0-4435-b150-1692aacaa994/images/post_setup.png"
+  },
+  "task_sha256": "b786baed85389749453537d7f7d7d94e6d3c1adf669bf29747d9c331964e74b5"
+}

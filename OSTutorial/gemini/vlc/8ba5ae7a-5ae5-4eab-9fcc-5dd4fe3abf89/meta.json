@@ -1,0 +1,58 @@
+{
+  "id": "8ba5ae7a-5ae5-4eab-9fcc-5dd4fe3abf89",
+  "category": "vlc",
+  "instruction": "Help me modify the folder used to store my recordings to Desktop",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189095,
+  "model": "gemini-3.8-flash",
+  "program": "vlc",
+  "version": "3.0.16",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://docs.videolan.me/vlc-user/desktop/3.0/en/basic/recording/playing.html#choose-your-recordings-folder",
+    "meta_json": "OSTutorial/human/vlc/8ba5ae7a-5ae5-4eab-9fcc-5dd4fe3abf89/meta.json",
+    "task_dir": "OSTutorial/human/vlc/8ba5ae7a-5ae5-4eab-9fcc-5dd4fe3abf89"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 16,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "vlc official documentation choose your recordings folder",
+      "vlc change recording folder",
+      "vlc preferences input codecs record directory or filename",
+      "vlc 3.0 input codecs record directory",
+      "vlc simple preferences input codecs record directory",
+      "vlc keyboard shortcut preferences ubuntu",
+      "vlc change record directory linux ubuntu",
+      "vlc linux default recording folder desktop",
+      "site:docs.videolan.me \"recordings folder\"",
+      "\"docs.videolan.me\" \"Choose your recordings folder\"",
+      "\"Help me modify the folder used to store my recordings to Desktop\"",
+      "\"8ba5ae7a-5ae5-4eab-9fcc-5dd4fe3abf89\"",
+      "\"record-path\" vlcrc desktop",
+      "\"input-record-path\" vlcrc",
+      "\"8ba5ae7a-5ae5-4eab-9fcc-5dd4fe3abf89.json\"",
+      "vlc config file record directory"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/vlc/8ba5ae7a-5ae5-4eab-9fcc-5dd4fe3abf89",
+    "article_markdown": "OSTutorial/gemini/vlc/8ba5ae7a-5ae5-4eab-9fcc-5dd4fe3abf89/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/vlc/8ba5ae7a-5ae5-4eab-9fcc-5dd4fe3abf89/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/vlc/8ba5ae7a-5ae5-4eab-9fcc-5dd4fe3abf89/raw.json",
+    "meta_json": "OSTutorial/gemini/vlc/8ba5ae7a-5ae5-4eab-9fcc-5dd4fe3abf89/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/vlc/8ba5ae7a-5ae5-4eab-9fcc-5dd4fe3abf89/images/post_setup.png"
+  },
+  "task_sha256": "d30d2908c954b3ac8dcad85d9640af2950e11fb8a739507ebb6b47ccfa083141"
+}

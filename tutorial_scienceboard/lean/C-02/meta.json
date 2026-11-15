@@ -1,0 +1,15 @@
+{
+  "id": "C-02",
+  "category": "lean",
+  "instruction": "theorem TP_2 [TopologicalSpace X] (A B : Set X) (h : (derivedSet A) ⊆ B ∧ B ⊆ A) : IsClosed B := by sorry",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/lean/C-02",
+    "article_markdown": "tutorial_scienceboard/lean/C-02/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb2",
+  "fetched_at_unix": 1791391148
+}

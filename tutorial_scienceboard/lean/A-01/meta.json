@@ -1,0 +1,15 @@
+{
+  "id": "A-01",
+  "category": "lean",
+  "instruction": "theorem PT_1 {R : Sort u → Sort u → Prop} (h₁ : ∀ x, ∀ y, R x y → R y x) (h₂ : ∀ x, ∀ y, ∀ z, R x y ∧ R y z →  R x z) (h₃ : ∀ x, ∃ y, R x y) : ∀ x, R x x := by sorry",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/lean/A-01",
+    "article_markdown": "tutorial_scienceboard/lean/A-01/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb2",
+  "fetched_at_unix": 1791390895
+}

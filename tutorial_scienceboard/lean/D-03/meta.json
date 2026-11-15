@@ -1,0 +1,15 @@
+{
+  "id": "D-03",
+  "category": "lean",
+  "instruction": "theorem AP_3 {a b : ℝ} (f : ℝ → ℝ) (h₁ : ContinuousOn f (Icc a b)) (h₂ : (∫ x in a..b, (f x) ^ 2) = 0) : ∀ x ∈ Icc a b, f x = 0 := by sorry",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/lean/D-03",
+    "article_markdown": "tutorial_scienceboard/lean/D-03/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb4",
+  "fetched_at_unix": 1791398828
+}

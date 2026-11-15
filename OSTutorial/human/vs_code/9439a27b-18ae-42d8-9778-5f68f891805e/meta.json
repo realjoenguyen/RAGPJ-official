@@ -1,0 +1,25 @@
+{
+  "id": "9439a27b-18ae-42d8-9778-5f68f891805e",
+  "category": "vs_code",
+  "instruction": "Please help me modify the setting of VS Code to keep my cursor focused on the debug console when debugging in VS Code, instead of automatically focusing back on the Editor.",
+  "url": "https://stackoverflow.com/questions/75832474/how-to-keep-cursor-in-debug-console-when-debugging-in-visual-studio-code",
+  "fetched_at_unix": 1770841539,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/vs_code/9439a27b-18ae-42d8-9778-5f68f891805e",
+    "article_markdown": "OSTutorial/human/vs_code/9439a27b-18ae-42d8-9778-5f68f891805e/article_markdown.md",
+    "raw_json": "OSTutorial/human/vs_code/9439a27b-18ae-42d8-9778-5f68f891805e/raw.json"
+  },
+  "images": {
+    "extracted_count": 0,
+    "downloaded_count": 0,
+    "failed_count": 0,
+    "reprocessed_at_unix": 1771738851
+  },
+  "source_type": "human_with_url",
+  "task_sha256": "39854c14912b6d1e0454f879988ec5266ee89831a014c9e81396f8c599ee6df1"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "8d9fd4e2-6fdb-46b0-b9b9-02f06495c62f",
+  "category": "vlc",
+  "instruction": "Can you enable fullscreen mode in VLC so that the video fill up the whole screen?",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189803,
+  "model": "gemini-3.8-flash",
+  "program": "vlc",
+  "version": "3.0.16",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://www.tenforums.com/software-apps/162214-vlc-player.html",
+    "meta_json": "OSTutorial/human/vlc/8d9fd4e2-6fdb-46b0-b9b9-02f06495c62f/meta.json",
+    "task_dir": "OSTutorial/human/vlc/8d9fd4e2-6fdb-46b0-b9b9-02f06495c62f"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "vlc fullscreen hotkey settings",
+      "vlc exit fullscreen shortcut",
+      "vlc fullscreen shortcut ubuntu F11 or F",
+      "vlc fullscreen keyboard shortcut linux",
+      "vlc menu fullscreen option Video Fullscreen",
+      "vlc double click fullscreen",
+      "vlc 3 0 fullscreen interface menu",
+      "vlc bottom toolbar fullscreen button icon"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/vlc/8d9fd4e2-6fdb-46b0-b9b9-02f06495c62f",
+    "article_markdown": "OSTutorial/gemini/vlc/8d9fd4e2-6fdb-46b0-b9b9-02f06495c62f/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/vlc/8d9fd4e2-6fdb-46b0-b9b9-02f06495c62f/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/vlc/8d9fd4e2-6fdb-46b0-b9b9-02f06495c62f/raw.json",
+    "meta_json": "OSTutorial/gemini/vlc/8d9fd4e2-6fdb-46b0-b9b9-02f06495c62f/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/vlc/8d9fd4e2-6fdb-46b0-b9b9-02f06495c62f/images/post_setup.png"
+  },
+  "task_sha256": "0c856fd05f3ac369136e31b9bf4bdab93406014ee0742768ef3b1a785ff39c21"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "C-04",
+  "category": "celestia",
+  "instruction": "What is the radius of UVCet? Answer the question unitted in RSun.",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/celestia/C-04",
+    "article_markdown": "tutorial_scienceboard/celestia/C-04/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb",
+  "fetched_at_unix": 1791389940
+}

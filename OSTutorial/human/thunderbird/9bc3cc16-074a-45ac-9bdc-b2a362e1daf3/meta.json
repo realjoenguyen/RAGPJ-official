@@ -1,0 +1,32 @@
+{
+  "id": "9bc3cc16-074a-45ac-9bdc-b2a362e1daf3",
+  "category": "thunderbird",
+  "instruction": "Could you help me back up all the email files in my inbox to ~/emails.bak? Please save them separately in eml format.",
+  "url": "https://www.quora.com/How-do-I-backup-email-files-in-Mozilla-Thunderbird",
+  "fetched_at_unix": 1770841458,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/thunderbird/9bc3cc16-074a-45ac-9bdc-b2a362e1daf3",
+    "article_markdown": "OSTutorial/human/thunderbird/9bc3cc16-074a-45ac-9bdc-b2a362e1daf3/article_markdown.md",
+    "raw_json": "OSTutorial/human/thunderbird/9bc3cc16-074a-45ac-9bdc-b2a362e1daf3/raw.json"
+  },
+  "images": {
+    "extracted_count": 24,
+    "downloaded_count": 0,
+    "failed_count": 24,
+    "reprocessed_at_unix": 1771738820
+  },
+  "source_type": "human_with_url",
+  "replaced_human_tutorial": {
+    "original_source_type": "human_with_url",
+    "original_url": "https://www.quora.com/How-do-I-backup-email-files-in-Mozilla-Thunderbird",
+    "reason": "Human tutorial's ImportExportTools NG add-on path was unreliable; replaced with Gemini-verified native-UI tutorial from tutorial_osworld_gemini.",
+    "replaced_from": "OSTutorial/gemini/thunderbird/9bc3cc16-074a-45ac-9bdc-b2a362e1daf3/meta.json",
+    "replaced_at_unix": 1785878969
+  },
+  "task_sha256": "1cf1cb54c81c0ec39361f341f2bf1f3c52e27812692a57208cef526b152bd123"
+}

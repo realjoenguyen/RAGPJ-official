@@ -1,0 +1,71 @@
+"""Compatibility facade for GT-rollout snapshot lifecycle helpers."""
+
+from __future__ import annotations
+
+from mm_agents.gta1.gt_rollout.snapshot_chrome import (
+    _maybe_drain_microtasks,
+    _maybe_kill_network_service,
+    _maybe_probe_timeticks,
+    _maybe_quiesce_chrome,
+    maybe_drain_microtasks,
+    maybe_kill_network_service,
+    maybe_probe_timeticks,
+    maybe_quiesce_chrome,
+)
+from mm_agents.gta1.gt_rollout.snapshot_lifecycle import (
+    _async_last_loadvm_enabled,
+    _async_reference_state0_enabled,
+    _async_savevm_enabled,
+    _snapshot_exists_on_manager,
+    cleanup_snapshot_resources,
+    consume_async_reference_state0,
+    discard_async_reference_state0,
+    ensure_snapshot_ready,
+    get_snapshot_manager_class,
+    join_async_last_loadvm,
+    normalize_restored_main_state0,
+    publish_restored_main_cursor,
+    start_async_reference_state0,
+    start_async_last_loadvm,
+    start_async_savevm,
+)
+from mm_agents.gta1.gt_rollout.snapshot_recovery import (
+    _env_float,
+    _env_int,
+    _log_guest_flask_stack,
+    _log_host_diag_at_failure,
+    _poll_vm_responsive,
+    wait_for_vm_recovery,
+)
+
+__all__ = [
+    "_async_last_loadvm_enabled",
+    "_async_reference_state0_enabled",
+    "_async_savevm_enabled",
+    "_env_float",
+    "_env_int",
+    "_log_guest_flask_stack",
+    "_log_host_diag_at_failure",
+    "_maybe_drain_microtasks",
+    "_maybe_kill_network_service",
+    "_maybe_probe_timeticks",
+    "_maybe_quiesce_chrome",
+    "_poll_vm_responsive",
+    "_snapshot_exists_on_manager",
+    "cleanup_snapshot_resources",
+    "consume_async_reference_state0",
+    "discard_async_reference_state0",
+    "ensure_snapshot_ready",
+    "get_snapshot_manager_class",
+    "join_async_last_loadvm",
+    "normalize_restored_main_state0",
+    "publish_restored_main_cursor",
+    "maybe_drain_microtasks",
+    "maybe_kill_network_service",
+    "maybe_probe_timeticks",
+    "maybe_quiesce_chrome",
+    "start_async_last_loadvm",
+    "start_async_reference_state0",
+    "start_async_savevm",
+    "wait_for_vm_recovery",
+]

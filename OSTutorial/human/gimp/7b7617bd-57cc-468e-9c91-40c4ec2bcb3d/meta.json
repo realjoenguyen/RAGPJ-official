@@ -1,0 +1,25 @@
+{
+  "id": "7b7617bd-57cc-468e-9c91-40c4ec2bcb3d",
+  "category": "gimp",
+  "instruction": "Set the minimum number of undo steps to 100.",
+  "url": "https://docs.gimp.org/3.0/en/gimp-concepts-undo.html",
+  "fetched_at_unix": 1771722672,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_batch_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/gimp/7b7617bd-57cc-468e-9c91-40c4ec2bcb3d",
+    "article_markdown": "OSTutorial/human/gimp/7b7617bd-57cc-468e-9c91-40c4ec2bcb3d/article_markdown.md",
+    "raw_json": "OSTutorial/human/gimp/7b7617bd-57cc-468e-9c91-40c4ec2bcb3d/raw.json"
+  },
+  "images": {
+    "extracted_count": 0,
+    "downloaded_count": 0,
+    "failed_count": 0,
+    "reprocessed_at_unix": 1771738827
+  },
+  "source_type": "human_with_url",
+  "task_sha256": "71aa3cc94d102746b3fed728bfef537b6d7c74708db5a2cc9aa6c3277905f8a8"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "734d6579-c07d-47a8-9ae2-13339795476b",
+  "category": "gimp",
+  "instruction": "Could you fill the background layer with green color, leaving the object layer as is?",
+  "url": "",
+  "fetched_at_unix": 1770862108,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_batch_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/gimp/734d6579-c07d-47a8-9ae2-13339795476b",
+    "article_markdown": "OSTutorial/human/gimp/734d6579-c07d-47a8-9ae2-13339795476b/article_markdown.md",
+    "raw_json": "OSTutorial/human/gimp/734d6579-c07d-47a8-9ae2-13339795476b/raw.json"
+  },
+  "images": {
+    "extracted_count": 0,
+    "downloaded_count": 0,
+    "failed_count": 0,
+    "reprocessed_at_unix": 1771738827
+  },
+  "source_type": "ai_generated",
+  "urls": [],
+  "task_sha256": "c5f4eedb00903150f3dd48e55bf8b1a1e5d5676215cd0a70e1a8e1968a126c36"
+}

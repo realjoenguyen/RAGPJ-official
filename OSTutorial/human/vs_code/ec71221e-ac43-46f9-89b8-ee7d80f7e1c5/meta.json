@@ -1,0 +1,25 @@
+{
+  "id": "ec71221e-ac43-46f9-89b8-ee7d80f7e1c5",
+  "category": "vs_code",
+  "instruction": "Please help me increase the indent of line 2 to line 10 by one tab.",
+  "url": "https://stackoverflow.com/questions/47903209/how-to-shift-a-block-of-code-left-right-by-one-space-in-vscode",
+  "fetched_at_unix": 1770841533,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/vs_code/ec71221e-ac43-46f9-89b8-ee7d80f7e1c5",
+    "article_markdown": "OSTutorial/human/vs_code/ec71221e-ac43-46f9-89b8-ee7d80f7e1c5/article_markdown.md",
+    "raw_json": "OSTutorial/human/vs_code/ec71221e-ac43-46f9-89b8-ee7d80f7e1c5/raw.json"
+  },
+  "images": {
+    "extracted_count": 2,
+    "downloaded_count": 0,
+    "failed_count": 2,
+    "reprocessed_at_unix": 1771738861
+  },
+  "source_type": "human_with_url",
+  "task_sha256": "42ea89cda9b056995fc686e751da0d359b2eea2663be1ddddfcb5496a84b8417"
+}

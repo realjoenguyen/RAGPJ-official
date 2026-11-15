@@ -1,0 +1,28 @@
+{
+  "id": "ae78f875-5b98-4907-bbb5-9c737fc68c03",
+  "category": "chrome",
+  "instruction": "Could you please change the number of search results displayed on one page to 50? I find that having more results visible at once significantly enhances my research efficiency, as it reduces the need to constantly click through multiple pages.",
+  "url": "https://www.axartechs.com/google-results-per-page-setting/",
+  "fetched_at_unix": 1770841087,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/chrome/ae78f875-5b98-4907-bbb5-9c737fc68c03",
+    "article_markdown": "OSTutorial/human/chrome/ae78f875-5b98-4907-bbb5-9c737fc68c03/article_markdown.md",
+    "raw_json": "OSTutorial/human/chrome/ae78f875-5b98-4907-bbb5-9c737fc68c03/raw.json"
+  },
+  "images": {
+    "extracted_count": 0,
+    "downloaded_count": 0,
+    "failed_count": 0,
+    "reprocessed_at_unix": 1771738832
+  },
+  "source_type": "human_with_url",
+  "urls": [
+    "https://www.axartechs.com/google-results-per-page-setting/"
+  ],
+  "task_sha256": "81c1c49c8e394ac1b4c02bca0e94aae9328dc7c6845a7071e4aa764f1e73ee50"
+}

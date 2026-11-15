@@ -1,0 +1,50 @@
+{
+  "id": "4bcb1253-a636-4df4-8cb0-a35c04dfef31",
+  "category": "libreoffice_writer",
+  "instruction": "Export the current document into PDF, keep the file name",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189748,
+  "model": "gemini-3.8-flash",
+  "program": "libreoffice_writer",
+  "version": "7.3.7.2",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://books.libreoffice.org/en/GS75/GS7510-FileFormatsSecurityExporting.html#toc18",
+    "meta_json": "OSTutorial/human/libreoffice_writer/4bcb1253-a636-4df4-8cb0-a35c04dfef31/meta.json",
+    "task_dir": "OSTutorial/human/libreoffice_writer/4bcb1253-a636-4df4-8cb0-a35c04dfef31"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "libreoffice writer file export as pdf dialog",
+      "libreoffice writer export directly as pdf toolbar icon",
+      "libreoffice writer export as pdf shortcut ubuntu",
+      "libreoffice writer export pdf same directory as source file",
+      "libreoffice writer export to pdf keep file name",
+      "libreoffice 7.3 export to pdf menu path",
+      "libreoffice writer export directly as pdf default location",
+      "libreoffice writer file export as export directly as pdf difference"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/libreoffice_writer/4bcb1253-a636-4df4-8cb0-a35c04dfef31",
+    "article_markdown": "OSTutorial/gemini/libreoffice_writer/4bcb1253-a636-4df4-8cb0-a35c04dfef31/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/libreoffice_writer/4bcb1253-a636-4df4-8cb0-a35c04dfef31/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/libreoffice_writer/4bcb1253-a636-4df4-8cb0-a35c04dfef31/raw.json",
+    "meta_json": "OSTutorial/gemini/libreoffice_writer/4bcb1253-a636-4df4-8cb0-a35c04dfef31/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/libreoffice_writer/4bcb1253-a636-4df4-8cb0-a35c04dfef31/images/post_setup.png"
+  },
+  "task_sha256": "4c93f68efb4b5da773232834bbd42380497cc970b14cfa73fbc5f0e088f2da9c"
+}

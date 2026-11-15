@@ -1,0 +1,26 @@
+{
+  "id": "fbb548ca-c2a6-4601-9204-e39a2efc507b",
+  "category": "gimp",
+  "instruction": "Blue is my favorite color, so could you help me change the color theme of GIMP to \"Blue\"?",
+  "url": "",
+  "fetched_at_unix": 1771722661,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_batch_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/gimp/fbb548ca-c2a6-4601-9204-e39a2efc507b",
+    "article_markdown": "OSTutorial/human/gimp/fbb548ca-c2a6-4601-9204-e39a2efc507b/article_markdown.md",
+    "raw_json": "OSTutorial/human/gimp/fbb548ca-c2a6-4601-9204-e39a2efc507b/raw.json"
+  },
+  "images": {
+    "extracted_count": 1,
+    "downloaded_count": 0,
+    "failed_count": 1,
+    "reprocessed_at_unix": 1771738828
+  },
+  "source_type": "ai_generated",
+  "urls": [],
+  "task_sha256": "a02ceb1e7289a5dca4be73b3c432be79b6edddf21acc8d9e0011f172d8cc2754"
+}

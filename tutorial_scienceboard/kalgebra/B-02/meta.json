@@ -1,0 +1,15 @@
+{
+  "id": "B-02",
+  "category": "kalgebra",
+  "instruction": "Remove Euler's constant from variables list in KAlgebra.",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/kalgebra/B-02",
+    "article_markdown": "tutorial_scienceboard/kalgebra/B-02/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb4",
+  "fetched_at_unix": 1791398767
+}

@@ -1,0 +1,15 @@
+{
+  "id": "A-02",
+  "category": "lean",
+  "instruction": "theorem PT_2 : ack x (y + 1) < ack (x + 1) y := by sorry",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/lean/A-02",
+    "article_markdown": "tutorial_scienceboard/lean/A-02/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb4",
+  "fetched_at_unix": 1791393268
+}

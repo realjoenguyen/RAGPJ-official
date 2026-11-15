@@ -1,0 +1,50 @@
+{
+  "id": "3ef2b351-8a84-4ff2-8724-d86eae9b842e",
+  "category": "libreoffice_writer",
+  "instruction": "Help me center align the heading in LibreOffice.",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189747,
+  "model": "gemini-3.8-flash",
+  "program": "libreoffice_writer",
+  "version": "7.3.7.2",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://askubuntu.com/questions/1066351/how-do-you-center-align-in-libreoffice",
+    "meta_json": "OSTutorial/human/libreoffice_writer/3ef2b351-8a84-4ff2-8724-d86eae9b842e/meta.json",
+    "task_dir": "OSTutorial/human/libreoffice_writer/3ef2b351-8a84-4ff2-8724-d86eae9b842e"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "libreoffice writer keyboard shortcut ctrl e center align",
+      "libreoffice writer align center menu path",
+      "libreoffice writer center align shortcut",
+      "libreoffice writer format paragraph alignment center",
+      "libreoffice writer text alignment documentation",
+      "libreoffice center heading shortcut linux",
+      "libreoffice writer toolbar align center icon",
+      "libreoffice align center context menu"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/libreoffice_writer/3ef2b351-8a84-4ff2-8724-d86eae9b842e",
+    "article_markdown": "OSTutorial/gemini/libreoffice_writer/3ef2b351-8a84-4ff2-8724-d86eae9b842e/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/libreoffice_writer/3ef2b351-8a84-4ff2-8724-d86eae9b842e/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/libreoffice_writer/3ef2b351-8a84-4ff2-8724-d86eae9b842e/raw.json",
+    "meta_json": "OSTutorial/gemini/libreoffice_writer/3ef2b351-8a84-4ff2-8724-d86eae9b842e/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/libreoffice_writer/3ef2b351-8a84-4ff2-8724-d86eae9b842e/images/post_setup.png"
+  },
+  "task_sha256": "982b1eef5f868a581f2438a868b96558ed7c3e5d1f2298b66e754547149e414e"
+}

@@ -1,0 +1,18 @@
+{
+  "downloaded": [
+    {
+      "url": "https://code.visualstudio.com/assets/docs/editing/workspaces/workspaces/multi-root-workspace.png",
+      "path": "OSTutorial/human/vs_code/847a96b6-df94-4927-97e6-8cc9ea66ced7/images/multi-root-workspace.png"
+    },
+    {
+      "url": "https://code.visualstudio.com/assets/docs/editing/workspaces/workspaces/add-remove-folder-in-workspace.png",
+      "path": "OSTutorial/human/vs_code/847a96b6-df94-4927-97e6-8cc9ea66ced7/images/add-remove-folder-in-workspace.png"
+    },
+    {
+      "url": "https://code.visualstudio.com/assets/docs/editing/workspaces/workspaces/untitled-workspace.png",
+      "path": "OSTutorial/human/vs_code/847a96b6-df94-4927-97e6-8cc9ea66ced7/images/untitled-workspace.png"
+    }
+  ],
+  "failed": [],
+  "extracted_count": 0
+}

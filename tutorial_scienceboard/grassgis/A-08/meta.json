@@ -1,0 +1,15 @@
+{
+  "id": "A-08",
+  "category": "grassgis",
+  "instruction": "Fully display Bulgaria on the map with the current scale unchanged in Grass GIS.",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/grassgis/A-08",
+    "article_markdown": "tutorial_scienceboard/grassgis/A-08/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb4",
+  "fetched_at_unix": 1791397808
+}

@@ -1,0 +1,15 @@
+{
+  "id": "C-17",
+  "category": "kalgebra",
+  "instruction": "If the equation of a cylinder directrix is { x^2 + y^2 + z^2 = 1, 2x^2 + 2y^2 + z^2 = 2 } and the direction numbers of its busbar are -1, 0, 1, please plot this cylinder in KAlgebra.",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/kalgebra/C-17",
+    "article_markdown": "tutorial_scienceboard/kalgebra/C-17/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb_human_v2",
+  "fetched_at_unix": 1791576881
+}

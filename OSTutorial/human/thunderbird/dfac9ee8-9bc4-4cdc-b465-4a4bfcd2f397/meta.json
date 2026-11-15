@@ -1,0 +1,25 @@
+{
+  "id": "dfac9ee8-9bc4-4cdc-b465-4a4bfcd2f397",
+  "category": "thunderbird",
+  "instruction": "Help me to remove the account \"anonym-x2024@outlook.com\"",
+  "url": "https://www.wikihow.com/Remove-an-Email-Account-from-Thunderbird",
+  "fetched_at_unix": 1771737352,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_batch_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/thunderbird/dfac9ee8-9bc4-4cdc-b465-4a4bfcd2f397",
+    "article_markdown": "OSTutorial/human/thunderbird/dfac9ee8-9bc4-4cdc-b465-4a4bfcd2f397/article_markdown.md",
+    "raw_json": "OSTutorial/human/thunderbird/dfac9ee8-9bc4-4cdc-b465-4a4bfcd2f397/raw.json"
+  },
+  "images": {
+    "extracted_count": 14,
+    "downloaded_count": 0,
+    "failed_count": 14,
+    "reprocessed_at_unix": 1771738829
+  },
+  "source_type": "human_with_url",
+  "task_sha256": "f7e85ff3bb1432108c829bdd1ca4353460fdd3afc48f2eb526d8ddb29320e5c3"
+}

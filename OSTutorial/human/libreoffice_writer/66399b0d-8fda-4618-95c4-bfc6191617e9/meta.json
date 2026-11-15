@@ -1,0 +1,11 @@
+{
+  "id": "66399b0d-8fda-4618-95c4-bfc6191617e9",
+  "category": "libreoffice_writer",
+  "urls": [
+    "https://help.libreoffice.org/latest/en-US/text/swriter/guide/table_insert.html"
+  ],
+  "url": "https://help.libreoffice.org/latest/en-US/text/swriter/guide/table_insert.html",
+  "source_type": "human_with_url",
+  "fetched_at_unix": 1773362436,
+  "task_sha256": "32a35fde400b77f7508b55d888701318d00628a0e9658bda3c053e2a86c0a9d8"
+}

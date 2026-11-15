@@ -1,0 +1,17 @@
+# Args to expose in the "Filter by Arg" dropdown.
+# One key per line (must match field names in args.json).
+# Optional default selected value: key, default=value
+# Optional per-key fallback for missing/null values: key, not_set=value
+# Lines starting with # are ignored.
+# sampling_profile, default=auto
+# obs_caption, default=False, not_set=True
+# max_image_history_length, default=2, not_set=2
+rollout_horizon, default=3, not_set=1
+# zoom_in, default=False, not_set=False
+rag_policy, default=False, not_set=False
+include_old_thought, default=False, not_set=False
+max_steps, default=50, not_set=15
+adaptive_policy, default=True, not_set=False
+num_actions, default=3, not_set=3
+ai_tutorials_for_human_tutorial_tasks, default=False, not_set=False
+vanilla_policy_judge, default=False, not_set=False

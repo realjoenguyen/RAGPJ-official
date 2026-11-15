@@ -1,0 +1,15 @@
+{
+  "id": "C-12",
+  "category": "kalgebra",
+  "instruction": "Plot a curve of all points whose Euclidean distance product from (1, 0) and (-1, 0) is equal to 16 in KAlgebra.",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/kalgebra/C-12",
+    "article_markdown": "tutorial_scienceboard/kalgebra/C-12/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb_human",
+  "fetched_at_unix": 1791575547
+}

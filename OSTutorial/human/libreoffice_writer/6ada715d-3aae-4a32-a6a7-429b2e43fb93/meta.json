@@ -1,0 +1,12 @@
+{
+  "id": "6ada715d-3aae-4a32-a6a7-429b2e43fb93",
+  "category": "libreoffice_writer",
+  "urls": [
+    "https://books.libreoffice.org/en/WG76/WG7611-ImagesAndGraphics.html#toc11",
+    "https://books.libreoffice.org/en/WG76/WG7611-ImagesAndGraphics.html#toc13"
+  ],
+  "url": "https://books.libreoffice.org/en/WG76/WG7611-ImagesAndGraphics.html#toc11",
+  "source_type": "human_with_url",
+  "fetched_at_unix": 1773362756,
+  "task_sha256": "69d0599a058dc88e41851a282127978dcaab66d18197ab210be224b192900529"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "b3d4a89c-53f2-4d6b-8b6a-541fb5d205fa",
+  "category": "os",
+  "instruction": "I want to switch on the Bluetooth. Can you help me?",
+  "url": "https://help.ubuntu.com/lts/ubuntu-help/bluetooth-turn-on-off.html.en",
+  "fetched_at_unix": 1770841431,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/os/b3d4a89c-53f2-4d6b-8b6a-541fb5d205fa",
+    "article_markdown": "OSTutorial/human/os/b3d4a89c-53f2-4d6b-8b6a-541fb5d205fa/article_markdown.md",
+    "raw_json": "OSTutorial/human/os/b3d4a89c-53f2-4d6b-8b6a-541fb5d205fa/raw.json"
+  },
+  "images": {
+    "extracted_count": 1,
+    "downloaded_count": 0,
+    "failed_count": 1,
+    "reprocessed_at_unix": 1771738829
+  },
+  "source_type": "human_with_url",
+  "task_sha256": "b8c744df7fa1f6d1c0d0251fee803c19c1ee4f74b08ab1afc4ebf6b3f23275da"
+}

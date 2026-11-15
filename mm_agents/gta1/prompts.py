@@ -1,0 +1,55 @@
+"""Compatibility exports for GTA1 prompts split by prompt role."""
+
+from mm_agents.gta1.prompt_grounding import (
+    GROUNDING_ELEMENT_NOT_FOUND_ERROR,
+    GROUNDING_IMPOSSIBLE_ESCALATION,
+    GROUNDING_MISSING_DESCRIPTION_ERROR,
+    GROUNDING_NO_COORDS_ERROR,
+    GROUNDING_SYSTEM_PROMPT,
+    KV_GROUND_GROUNDING_SYSTEM_PROMPT,
+    MAI_UI_GROUNDING_SYSTEM_PROMPT,
+    UI_VENUS_GROUNDING_PROMPT,
+)
+from mm_agents.gta1.prompt_gta1_judge import JUDGE_ROLE_PROMPT, JUDGE_USER_PROMPT
+from mm_agents.gta1.prompt_action_space import AGENT_CLASS, AGENT_METHODS_LIST
+from mm_agents.gta1.prompt_policy_K_actions import (
+    POLICY_K_ROLE,
+    POLICY_K_ROLE_ADAPTIVE,
+    POLICY_K_ROLE_WITH_TUTORIAL,
+    POLICY_K_ROLE_WITH_TUTORIAL_ADAPTIVE,
+    POLICY_K_USER,
+)
+from mm_agents.gta1.prompt_policy_K_actions_retry import SINGLE_CALL_K_RETRY_PROMPT
+from mm_agents.gta1.prompt_policy_common import (
+    ACTION_FORMAT,
+    GENERIC_JSON_FORMAT,
+    GENERIC_JSON_FORMAT_WITH_TUTORIAL,
+    JSON_REQUIREMENTS,
+    JSON_REQUIREMENTS_ADAPTIVE,
+    JSON_REQUIREMENTS_DIVERSE,
+    JSON_REQUIREMENTS_ADAPTIVE_DIVERSE,
+    MANY_ACTIONS_ADAPTIVE,
+    POLICY_SYSTEM_INTRO,
+    THOUGHT_FORMAT,
+    THOUGHT_FORMAT_WITH_TUTORIAL,
+)
+from mm_agents.gta1.prompt_policy_K_actions import (
+    POLICY_K_OUTPUT_FORMAT,
+    POLICY_K_OUTPUT_FORMAT_WITH_TUTORIAL,
+)
+from mm_agents.gta1.prompt_policy_vanilla import (
+    POLICY_VANILLA_SYSTEM,
+    POLICY_VANILLA_OUTPUT_FORMAT,
+    POLICY_VANILLA_OUTPUT_FORMAT_WITH_TUTORIAL,
+    POLICY_VANILLA_SYSTEM_WITH_TUTORIAL,
+    POLICY_VANILLA_USER_PROMPT,
+)
+from mm_agents.gta1.prompt_policy_vanilla_retry import RETRY_PROMPT
+
+# Compatibility aliases for older analysis/reporting code. These names are
+# prompt fragments only; active policy code should use the split prompt modules.
+GTA1_SYSTEM_PREFIX = POLICY_SYSTEM_INTRO
+GTA1_POLICY_ROLE_TAIL = POLICY_VANILLA_OUTPUT_FORMAT
+GTA1_POLICY_ROLE_TAIL_WITH_TUTORIAL = POLICY_VANILLA_OUTPUT_FORMAT_WITH_TUTORIAL
+GTA1_POLICY_K_ROLE_TAIL = POLICY_K_OUTPUT_FORMAT
+GTA1_POLICY_K_ROLE_TAIL_RATIONALE = POLICY_K_OUTPUT_FORMAT_WITH_TUTORIAL

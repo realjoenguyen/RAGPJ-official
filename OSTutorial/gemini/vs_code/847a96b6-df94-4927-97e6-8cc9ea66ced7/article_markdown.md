@@ -1,0 +1,1 @@
+Infeasible. Visual Studio Code does not support opening two separate workspace files (`.code-workspace`) simultaneously within the same window, as a single VS Code window can only host one workspace at a time.

@@ -1,0 +1,25 @@
+{
+  "id": "3ce045a0-877b-42aa-8d2c-b4a863336ab8",
+  "category": "os",
+  "instruction": "My glasses are broken, and I'm having trouble seeing small things clearly. Could you help me enlarge the text on my screen so it's easier to read?",
+  "url": "https://help.ubuntu.com/lts/ubuntu-help/a11y-font-size.html.en",
+  "fetched_at_unix": 1770841432,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/os/3ce045a0-877b-42aa-8d2c-b4a863336ab8",
+    "article_markdown": "OSTutorial/human/os/3ce045a0-877b-42aa-8d2c-b4a863336ab8/article_markdown.md",
+    "raw_json": "OSTutorial/human/os/3ce045a0-877b-42aa-8d2c-b4a863336ab8/raw.json"
+  },
+  "images": {
+    "extracted_count": 0,
+    "downloaded_count": 0,
+    "failed_count": 0,
+    "reprocessed_at_unix": 1771738829
+  },
+  "source_type": "human_with_url",
+  "task_sha256": "bf0654233c62d46bab8d624be236dfe73635a0e319bb159d8b9962b7fa53abfc"
+}

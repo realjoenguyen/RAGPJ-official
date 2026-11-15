@@ -1,0 +1,849 @@
+[
+  {
+    "category": "chrome",
+    "task_id": "030eeff7-b492-4218-b312-701ec99ee0cc",
+    "status": "present",
+    "source": "OSTutorial/human/chrome/030eeff7-b492-4218-b312-701ec99ee0cc/images/post_setup.png",
+    "post_setup": "OSTutorial/human/chrome/030eeff7-b492-4218-b312-701ec99ee0cc/images/post_setup.png"
+  },
+  {
+    "category": "chrome",
+    "task_id": "12086550-11c0-466b-b367-1d9e75b3910e",
+    "status": "present",
+    "source": "OSTutorial/human/chrome/12086550-11c0-466b-b367-1d9e75b3910e/images/post_setup.png",
+    "post_setup": "OSTutorial/human/chrome/12086550-11c0-466b-b367-1d9e75b3910e/images/post_setup.png"
+  },
+  {
+    "category": "chrome",
+    "task_id": "2ad9387a-65d8-4e33-ad5b-7580065a27ca",
+    "status": "present",
+    "source": "OSTutorial/human/chrome/2ad9387a-65d8-4e33-ad5b-7580065a27ca/images/post_setup.png",
+    "post_setup": "OSTutorial/human/chrome/2ad9387a-65d8-4e33-ad5b-7580065a27ca/images/post_setup.png"
+  },
+  {
+    "category": "chrome",
+    "task_id": "2ae9ba84-3a0d-4d4c-8338-3a1478dc5fe3",
+    "status": "present",
+    "source": "OSTutorial/human/chrome/2ae9ba84-3a0d-4d4c-8338-3a1478dc5fe3/images/post_setup.png",
+    "post_setup": "OSTutorial/human/chrome/2ae9ba84-3a0d-4d4c-8338-3a1478dc5fe3/images/post_setup.png"
+  },
+  {
+    "category": "chrome",
+    "task_id": "3299584d-8f11-4457-bf4c-ce98f7600250",
+    "status": "present",
+    "source": "OSTutorial/human/chrome/3299584d-8f11-4457-bf4c-ce98f7600250/images/post_setup.png",
+    "post_setup": "OSTutorial/human/chrome/3299584d-8f11-4457-bf4c-ce98f7600250/images/post_setup.png"
+  },
+  {
+    "category": "chrome",
+    "task_id": "35253b65-1c19-4304-8aa4-6884b8218fc0",
+    "status": "present",
+    "source": "OSTutorial/human/chrome/35253b65-1c19-4304-8aa4-6884b8218fc0/images/post_setup.png",
+    "post_setup": "OSTutorial/human/chrome/35253b65-1c19-4304-8aa4-6884b8218fc0/images/post_setup.png"
+  },
+  {
+    "category": "chrome",
+    "task_id": "480bcfea-d68f-4aaa-a0a9-2589ef319381",
+    "status": "present",
+    "source": "OSTutorial/human/chrome/480bcfea-d68f-4aaa-a0a9-2589ef319381/images/post_setup.png",
+    "post_setup": "OSTutorial/human/chrome/480bcfea-d68f-4aaa-a0a9-2589ef319381/images/post_setup.png"
+  },
+  {
+    "category": "chrome",
+    "task_id": "7a5a7856-f1b6-42a4-ade9-1ca81ca0f263",
+    "status": "present",
+    "source": "OSTutorial/human/chrome/7a5a7856-f1b6-42a4-ade9-1ca81ca0f263/images/post_setup.png",
+    "post_setup": "OSTutorial/human/chrome/7a5a7856-f1b6-42a4-ade9-1ca81ca0f263/images/post_setup.png"
+  },
+  {
+    "category": "chrome",
+    "task_id": "93eabf48-6a27-4cb6-b963-7d5fe1e0d3a9",
+    "status": "present",
+    "source": "OSTutorial/human/chrome/93eabf48-6a27-4cb6-b963-7d5fe1e0d3a9/images/post_setup.png",
+    "post_setup": "OSTutorial/human/chrome/93eabf48-6a27-4cb6-b963-7d5fe1e0d3a9/images/post_setup.png"
+  },
+  {
+    "category": "chrome",
+    "task_id": "9656a811-9b5b-4ddf-99c7-5117bcef0626",
+    "status": "present",
+    "source": "OSTutorial/human/chrome/9656a811-9b5b-4ddf-99c7-5117bcef0626/images/post_setup.png",
+    "post_setup": "OSTutorial/human/chrome/9656a811-9b5b-4ddf-99c7-5117bcef0626/images/post_setup.png"
+  },
+  {
+    "category": "chrome",
+    "task_id": "99146c54-4f37-4ab8-9327-5f3291665e1e",
+    "status": "present",
+    "source": "OSTutorial/human/chrome/99146c54-4f37-4ab8-9327-5f3291665e1e/images/post_setup.png",
+    "post_setup": "OSTutorial/human/chrome/99146c54-4f37-4ab8-9327-5f3291665e1e/images/post_setup.png"
+  },
+  {
+    "category": "chrome",
+    "task_id": "ae78f875-5b98-4907-bbb5-9c737fc68c03",
+    "status": "present",
+    "source": "OSTutorial/human/chrome/ae78f875-5b98-4907-bbb5-9c737fc68c03/images/post_setup.png",
+    "post_setup": "OSTutorial/human/chrome/ae78f875-5b98-4907-bbb5-9c737fc68c03/images/post_setup.png"
+  },
+  {
+    "category": "chrome",
+    "task_id": "af630914-714e-4a24-a7bb-f9af687d3b91",
+    "status": "present",
+    "source": "OSTutorial/human/chrome/af630914-714e-4a24-a7bb-f9af687d3b91/images/post_setup.png",
+    "post_setup": "OSTutorial/human/chrome/af630914-714e-4a24-a7bb-f9af687d3b91/images/post_setup.png"
+  },
+  {
+    "category": "chrome",
+    "task_id": "b45cfe6453378588",
+    "status": "present",
+    "source": "OSTutorial/human/chrome/b45cfe6453378588_can-you-enable-the-do-not-track-feature-in-chrome-to-enhance-my-online-privacy/images/post_setup.png",
+    "post_setup": "OSTutorial/human/chrome/b45cfe6453378588_can-you-enable-the-do-not-track-feature-in-chrome-to-enhance-my-online-privacy/images/post_setup.png"
+  },
+  {
+    "category": "chrome",
+    "task_id": "bb5e4c0d-f964-439c-97b6-bdb9747de3f4",
+    "status": "present",
+    "source": "OSTutorial/human/chrome/bb5e4c0d-f964-439c-97b6-bdb9747de3f4/images/post_setup.png",
+    "post_setup": "OSTutorial/human/chrome/bb5e4c0d-f964-439c-97b6-bdb9747de3f4/images/post_setup.png"
+  },
+  {
+    "category": "gimp",
+    "task_id": "045bf3ff-9077-4b86-b483-a1040a949cff",
+    "status": "present",
+    "source": "OSTutorial/human/gimp/045bf3ff-9077-4b86-b483-a1040a949cff/images/post_setup.png",
+    "post_setup": "OSTutorial/human/gimp/045bf3ff-9077-4b86-b483-a1040a949cff/images/post_setup.png"
+  },
+  {
+    "category": "gimp",
+    "task_id": "72f83cdc-bf76-4531-9a1b-eb893a13f8aa",
+    "status": "present",
+    "source": "OSTutorial/human/gimp/72f83cdc-bf76-4531-9a1b-eb893a13f8aa/images/post_setup.png",
+    "post_setup": "OSTutorial/human/gimp/72f83cdc-bf76-4531-9a1b-eb893a13f8aa/images/post_setup.png"
+  },
+  {
+    "category": "gimp",
+    "task_id": "7767eef2-56a3-4cea-8c9f-48c070c7d65b",
+    "status": "present",
+    "source": "OSTutorial/human/gimp/7767eef2-56a3-4cea-8c9f-48c070c7d65b/images/post_setup.png",
+    "post_setup": "OSTutorial/human/gimp/7767eef2-56a3-4cea-8c9f-48c070c7d65b/images/post_setup.png"
+  },
+  {
+    "category": "gimp",
+    "task_id": "7a4deb26-d57d-4ea9-9a73-630f66a7b568",
+    "status": "present",
+    "source": "OSTutorial/human/gimp/7a4deb26-d57d-4ea9-9a73-630f66a7b568_could-you-tone-down-the-brightness-of-my-photo/images/post_setup.png",
+    "post_setup": "OSTutorial/human/gimp/7a4deb26-d57d-4ea9-9a73-630f66a7b568_could-you-tone-down-the-brightness-of-my-photo/images/post_setup.png"
+  },
+  {
+    "category": "gimp",
+    "task_id": "7b7617bd-57cc-468e-9c91-40c4ec2bcb3d",
+    "status": "present",
+    "source": "OSTutorial/human/gimp/7b7617bd-57cc-468e-9c91-40c4ec2bcb3d/images/post_setup.png",
+    "post_setup": "OSTutorial/human/gimp/7b7617bd-57cc-468e-9c91-40c4ec2bcb3d/images/post_setup.png"
+  },
+  {
+    "category": "gimp",
+    "task_id": "a746add2-cab0-4740-ac36-c3769d9bfb46",
+    "status": "present",
+    "source": "OSTutorial/human/gimp/a746add2-cab0-4740-ac36-c3769d9bfb46/images/post_setup.png",
+    "post_setup": "OSTutorial/human/gimp/a746add2-cab0-4740-ac36-c3769d9bfb46/images/post_setup.png"
+  },
+  {
+    "category": "gimp",
+    "task_id": "b148e375-fe0b-4bec-90e7-38632b0d73c2",
+    "status": "present",
+    "source": "OSTutorial/human/gimp/b148e375-fe0b-4bec-90e7-38632b0d73c2/images/post_setup.png",
+    "post_setup": "OSTutorial/human/gimp/b148e375-fe0b-4bec-90e7-38632b0d73c2/images/post_setup.png"
+  },
+  {
+    "category": "gimp",
+    "task_id": "d16c99dc-2a1e-46f2-b350-d97c86c85c15",
+    "status": "present",
+    "source": "OSTutorial/human/gimp/d16c99dc-2a1e-46f2-b350-d97c86c85c15/images/post_setup.png",
+    "post_setup": "OSTutorial/human/gimp/d16c99dc-2a1e-46f2-b350-d97c86c85c15/images/post_setup.png"
+  },
+  {
+    "category": "gimp",
+    "task_id": "d52d6308-ec58-42b7-a2c9-de80e4837b2b",
+    "status": "present",
+    "source": "OSTutorial/human/gimp/d52d6308-ec58-42b7-a2c9-de80e4837b2b/images/post_setup.png",
+    "post_setup": "OSTutorial/human/gimp/d52d6308-ec58-42b7-a2c9-de80e4837b2b/images/post_setup.png"
+  },
+  {
+    "category": "gimp",
+    "task_id": "dbbf4b99-2253-4b10-9274-45f246af2466",
+    "status": "present",
+    "source": "OSTutorial/human/gimp/dbbf4b99-2253-4b10-9274-45f246af2466/images/post_setup.png",
+    "post_setup": "OSTutorial/human/gimp/dbbf4b99-2253-4b10-9274-45f246af2466/images/post_setup.png"
+  },
+  {
+    "category": "gimp",
+    "task_id": "ebc7847182240691",
+    "status": "present",
+    "source": "OSTutorial/human/gimp/ebc7847182240691_could-you-tone-down-the-brightness-of-my-photo-at-desktop/images/post_setup.png",
+    "post_setup": "OSTutorial/human/gimp/ebc7847182240691_could-you-tone-down-the-brightness-of-my-photo-at-desktop/images/post_setup.png"
+  },
+  {
+    "category": "gimp",
+    "task_id": "f4aec372-4fb0-4df5-a52b-79e0e2a5d6ce",
+    "status": "present",
+    "source": "OSTutorial/human/gimp/f4aec372-4fb0-4df5-a52b-79e0e2a5d6ce/images/post_setup.png",
+    "post_setup": "OSTutorial/human/gimp/f4aec372-4fb0-4df5-a52b-79e0e2a5d6ce/images/post_setup.png"
+  },
+  {
+    "category": "gimp",
+    "task_id": "f723c744-e62c-4ae6-98d1-750d3cd7d79d",
+    "status": "present",
+    "source": "OSTutorial/human/gimp/f723c744-e62c-4ae6-98d1-750d3cd7d79d/images/post_setup.png",
+    "post_setup": "OSTutorial/human/gimp/f723c744-e62c-4ae6-98d1-750d3cd7d79d/images/post_setup.png"
+  },
+  {
+    "category": "gimp",
+    "task_id": "fbb548ca-c2a6-4601-9204-e39a2efc507b",
+    "status": "present",
+    "source": "OSTutorial/human/gimp/fbb548ca-c2a6-4601-9204-e39a2efc507b_blue-is-my-favorite-color-so-could-you-help-me-change-the-color-theme-of-gimp-to/images/post_setup.png",
+    "post_setup": "OSTutorial/human/gimp/fbb548ca-c2a6-4601-9204-e39a2efc507b_blue-is-my-favorite-color-so-could-you-help-me-change-the-color-theme-of-gimp-to/images/post_setup.png"
+  },
+  {
+    "category": "libreoffice_impress",
+    "task_id": "04578141-1d42-4146-b9cf-6fab4ce5fd74",
+    "status": "present",
+    "source": "OSTutorial/human/libreoffice_impress/04578141-1d42-4146-b9cf-6fab4ce5fd74/images/post_setup.png",
+    "post_setup": "OSTutorial/human/libreoffice_impress/04578141-1d42-4146-b9cf-6fab4ce5fd74/images/post_setup.png"
+  },
+  {
+    "category": "libreoffice_impress",
+    "task_id": "05dd4c1d-c489-4c85-8389-a7836c4f0567",
+    "status": "present",
+    "source": "OSTutorial/human/libreoffice_impress/05dd4c1d-c489-4c85-8389-a7836c4f0567/images/post_setup.png",
+    "post_setup": "OSTutorial/human/libreoffice_impress/05dd4c1d-c489-4c85-8389-a7836c4f0567/images/post_setup.png"
+  },
+  {
+    "category": "libreoffice_impress",
+    "task_id": "21760ecb-8f62-40d2-8d85-0cee5725cb72",
+    "status": "present",
+    "source": "OSTutorial/human/libreoffice_impress/21760ecb-8f62-40d2-8d85-0cee5725cb72/images/post_setup.png",
+    "post_setup": "OSTutorial/human/libreoffice_impress/21760ecb-8f62-40d2-8d85-0cee5725cb72/images/post_setup.png"
+  },
+  {
+    "category": "libreoffice_impress",
+    "task_id": "455d3c66-7dc6-4537-a39a-36d3e9119df7",
+    "status": "present",
+    "source": "OSTutorial/human/libreoffice_impress/455d3c66-7dc6-4537-a39a-36d3e9119df7/images/post_setup.png",
+    "post_setup": "OSTutorial/human/libreoffice_impress/455d3c66-7dc6-4537-a39a-36d3e9119df7/images/post_setup.png"
+  },
+  {
+    "category": "libreoffice_impress",
+    "task_id": "8979838c-54a5-4454-a2b8-3d135a1a5c8f",
+    "status": "present",
+    "source": "OSTutorial/human/libreoffice_impress/8979838c-54a5-4454-a2b8-3d135a1a5c8f/images/post_setup.png",
+    "post_setup": "OSTutorial/human/libreoffice_impress/8979838c-54a5-4454-a2b8-3d135a1a5c8f/images/post_setup.png"
+  },
+  {
+    "category": "libreoffice_impress",
+    "task_id": "9ec204e4-f0a3-42f8-8458-b772a6797cab",
+    "status": "present",
+    "source": "OSTutorial/human/libreoffice_impress/9ec204e4-f0a3-42f8-8458-b772a6797cab/images/post_setup.png",
+    "post_setup": "OSTutorial/human/libreoffice_impress/9ec204e4-f0a3-42f8-8458-b772a6797cab/images/post_setup.png"
+  },
+  {
+    "category": "libreoffice_impress",
+    "task_id": "a097acff-6266-4291-9fbd-137af7ecd439",
+    "status": "present",
+    "source": "OSTutorial/human/libreoffice_impress/a097acff-6266-4291-9fbd-137af7ecd439/images/post_setup.png",
+    "post_setup": "OSTutorial/human/libreoffice_impress/a097acff-6266-4291-9fbd-137af7ecd439/images/post_setup.png"
+  },
+  {
+    "category": "libreoffice_impress",
+    "task_id": "a434992a-89df-4577-925c-0c58b747f0f4",
+    "status": "present",
+    "source": "OSTutorial/human/libreoffice_impress/a434992a-89df-4577-925c-0c58b747f0f4/images/post_setup.png",
+    "post_setup": "OSTutorial/human/libreoffice_impress/a434992a-89df-4577-925c-0c58b747f0f4/images/post_setup.png"
+  },
+  {
+    "category": "libreoffice_impress",
+    "task_id": "a53f80cd-4a90-4490-8310-097b011433f6",
+    "status": "present",
+    "source": "OSTutorial/human/libreoffice_impress/a53f80cd-4a90-4490-8310-097b011433f6/images/post_setup.png",
+    "post_setup": "OSTutorial/human/libreoffice_impress/a53f80cd-4a90-4490-8310-097b011433f6/images/post_setup.png"
+  },
+  {
+    "category": "libreoffice_impress",
+    "task_id": "a669ef01-ded5-4099-9ea9-25e99b569840",
+    "status": "present",
+    "source": "OSTutorial/human/libreoffice_impress/a669ef01-ded5-4099-9ea9-25e99b569840/images/post_setup.png",
+    "post_setup": "OSTutorial/human/libreoffice_impress/a669ef01-ded5-4099-9ea9-25e99b569840/images/post_setup.png"
+  },
+  {
+    "category": "libreoffice_impress",
+    "task_id": "ac9bb6cb-1888-43ab-81e4-a98a547918cd",
+    "status": "present",
+    "source": "OSTutorial/human/libreoffice_impress/ac9bb6cb-1888-43ab-81e4-a98a547918cd/images/post_setup.png",
+    "post_setup": "OSTutorial/human/libreoffice_impress/ac9bb6cb-1888-43ab-81e4-a98a547918cd/images/post_setup.png"
+  },
+  {
+    "category": "libreoffice_impress",
+    "task_id": "af23762e-2bfd-4a1d-aada-20fa8de9ce07",
+    "status": "present",
+    "source": "OSTutorial/human/libreoffice_impress/af23762e-2bfd-4a1d-aada-20fa8de9ce07/images/post_setup.png",
+    "post_setup": "OSTutorial/human/libreoffice_impress/af23762e-2bfd-4a1d-aada-20fa8de9ce07/images/post_setup.png"
+  },
+  {
+    "category": "libreoffice_impress",
+    "task_id": "c82632a4-56b6-4db4-9dd1-3820ee3388e4",
+    "status": "present",
+    "source": "OSTutorial/human/libreoffice_impress/c82632a4-56b6-4db4-9dd1-3820ee3388e4/images/post_setup.png",
+    "post_setup": "OSTutorial/human/libreoffice_impress/c82632a4-56b6-4db4-9dd1-3820ee3388e4/images/post_setup.png"
+  },
+  {
+    "category": "libreoffice_impress",
+    "task_id": "f23acfd2-c485-4b7c-a1e7-d4303ddfe864",
+    "status": "present",
+    "source": "OSTutorial/human/libreoffice_impress/f23acfd2-c485-4b7c-a1e7-d4303ddfe864/images/post_setup.png",
+    "post_setup": "OSTutorial/human/libreoffice_impress/f23acfd2-c485-4b7c-a1e7-d4303ddfe864/images/post_setup.png"
+  },
+  {
+    "category": "libreoffice_writer",
+    "task_id": "0810415c-bde4-4443-9047-d5f70165a697",
+    "status": "present",
+    "source": "OSTutorial/human/libreoffice_writer/0810415c-bde4-4443-9047-d5f70165a697/images/post_setup.png",
+    "post_setup": "OSTutorial/human/libreoffice_writer/0810415c-bde4-4443-9047-d5f70165a697/images/post_setup.png"
+  },
+  {
+    "category": "libreoffice_writer",
+    "task_id": "0e47de2a-32e0-456c-a366-8c607ef7a9d2",
+    "status": "present",
+    "source": "OSTutorial/human/libreoffice_writer/0e47de2a-32e0-456c-a366-8c607ef7a9d2/images/post_setup.png",
+    "post_setup": "OSTutorial/human/libreoffice_writer/0e47de2a-32e0-456c-a366-8c607ef7a9d2/images/post_setup.png"
+  },
+  {
+    "category": "libreoffice_writer",
+    "task_id": "0e763496-b6bb-4508-a427-fad0b6c3e195",
+    "status": "present",
+    "source": "OSTutorial/human/libreoffice_writer/0e763496-b6bb-4508-a427-fad0b6c3e195/images/post_setup.png",
+    "post_setup": "OSTutorial/human/libreoffice_writer/0e763496-b6bb-4508-a427-fad0b6c3e195/images/post_setup.png"
+  },
+  {
+    "category": "libreoffice_writer",
+    "task_id": "3ef2b351-8a84-4ff2-8724-d86eae9b842e",
+    "status": "present",
+    "source": "OSTutorial/human/libreoffice_writer/3ef2b351-8a84-4ff2-8724-d86eae9b842e/images/post_setup.png",
+    "post_setup": "OSTutorial/human/libreoffice_writer/3ef2b351-8a84-4ff2-8724-d86eae9b842e/images/post_setup.png"
+  },
+  {
+    "category": "libreoffice_writer",
+    "task_id": "4bcb1253-a636-4df4-8cb0-a35c04dfef31",
+    "status": "present",
+    "source": "OSTutorial/human/libreoffice_writer/4bcb1253-a636-4df4-8cb0-a35c04dfef31/images/post_setup.png",
+    "post_setup": "OSTutorial/human/libreoffice_writer/4bcb1253-a636-4df4-8cb0-a35c04dfef31/images/post_setup.png"
+  },
+  {
+    "category": "libreoffice_writer",
+    "task_id": "66399b0d-8fda-4618-95c4-bfc6191617e9",
+    "status": "present",
+    "source": "OSTutorial/human/libreoffice_writer/66399b0d-8fda-4618-95c4-bfc6191617e9/images/post_setup.png",
+    "post_setup": "OSTutorial/human/libreoffice_writer/66399b0d-8fda-4618-95c4-bfc6191617e9/images/post_setup.png"
+  },
+  {
+    "category": "libreoffice_writer",
+    "task_id": "6ada715d-3aae-4a32-a6a7-429b2e43fb93",
+    "status": "present",
+    "source": "OSTutorial/human/libreoffice_writer/6ada715d-3aae-4a32-a6a7-429b2e43fb93/images/post_setup.png",
+    "post_setup": "OSTutorial/human/libreoffice_writer/6ada715d-3aae-4a32-a6a7-429b2e43fb93/images/post_setup.png"
+  },
+  {
+    "category": "libreoffice_writer",
+    "task_id": "72b810ef-4156-4d09-8f08-a0cf57e7cefe",
+    "status": "present",
+    "source": "OSTutorial/human/libreoffice_writer/72b810ef-4156-4d09-8f08-a0cf57e7cefe/images/post_setup.png",
+    "post_setup": "OSTutorial/human/libreoffice_writer/72b810ef-4156-4d09-8f08-a0cf57e7cefe/images/post_setup.png"
+  },
+  {
+    "category": "libreoffice_writer",
+    "task_id": "88fe4b2d-3040-4c70-9a70-546a47764b48",
+    "status": "present",
+    "source": "OSTutorial/human/libreoffice_writer/88fe4b2d-3040-4c70-9a70-546a47764b48/images/post_setup.png",
+    "post_setup": "OSTutorial/human/libreoffice_writer/88fe4b2d-3040-4c70-9a70-546a47764b48/images/post_setup.png"
+  },
+  {
+    "category": "libreoffice_writer",
+    "task_id": "936321ce-5236-426a-9a20-e0e3c5dc536f",
+    "status": "present",
+    "source": "OSTutorial/human/libreoffice_writer/936321ce-5236-426a-9a20-e0e3c5dc536f/images/post_setup.png",
+    "post_setup": "OSTutorial/human/libreoffice_writer/936321ce-5236-426a-9a20-e0e3c5dc536f/images/post_setup.png"
+  },
+  {
+    "category": "libreoffice_writer",
+    "task_id": "b21acd93-60fd-4127-8a43-2f5178f4a830",
+    "status": "present",
+    "source": "OSTutorial/human/libreoffice_writer/b21acd93-60fd-4127-8a43-2f5178f4a830/images/post_setup.png",
+    "post_setup": "OSTutorial/human/libreoffice_writer/b21acd93-60fd-4127-8a43-2f5178f4a830/images/post_setup.png"
+  },
+  {
+    "category": "libreoffice_writer",
+    "task_id": "d53ff5ee-3b1a-431e-b2be-30ed2673079b",
+    "status": "present",
+    "source": "OSTutorial/human/libreoffice_writer/d53ff5ee-3b1a-431e-b2be-30ed2673079b/images/post_setup.png",
+    "post_setup": "OSTutorial/human/libreoffice_writer/d53ff5ee-3b1a-431e-b2be-30ed2673079b/images/post_setup.png"
+  },
+  {
+    "category": "libreoffice_writer",
+    "task_id": "e246f6d8-78d7-44ac-b668-fcf47946cb50",
+    "status": "present",
+    "source": "OSTutorial/human/libreoffice_writer/e246f6d8-78d7-44ac-b668-fcf47946cb50/images/post_setup.png",
+    "post_setup": "OSTutorial/human/libreoffice_writer/e246f6d8-78d7-44ac-b668-fcf47946cb50/images/post_setup.png"
+  },
+  {
+    "category": "libreoffice_writer",
+    "task_id": "ecc2413d-8a48-416e-a3a2-d30106ca36cb",
+    "status": "present",
+    "source": "OSTutorial/human/libreoffice_writer/ecc2413d-8a48-416e-a3a2-d30106ca36cb/images/post_setup.png",
+    "post_setup": "OSTutorial/human/libreoffice_writer/ecc2413d-8a48-416e-a3a2-d30106ca36cb/images/post_setup.png"
+  },
+  {
+    "category": "libreoffice_writer",
+    "task_id": "f178a4a9-d090-4b56-bc4c-4b72a61a035d",
+    "status": "present",
+    "source": "OSTutorial/human/libreoffice_writer/f178a4a9-d090-4b56-bc4c-4b72a61a035d/images/post_setup.png",
+    "post_setup": "OSTutorial/human/libreoffice_writer/f178a4a9-d090-4b56-bc4c-4b72a61a035d/images/post_setup.png"
+  },
+  {
+    "category": "multi_apps",
+    "task_id": "48d05431-6cd5-4e76-82eb-12b60d823f7d",
+    "status": "present",
+    "source": "OSTutorial/human/multi_apps/48d05431-6cd5-4e76-82eb-12b60d823f7d/images/post_setup.png",
+    "post_setup": "OSTutorial/human/multi_apps/48d05431-6cd5-4e76-82eb-12b60d823f7d/images/post_setup.png"
+  },
+  {
+    "category": "multi_apps",
+    "task_id": "778efd0a-153f-4842-9214-f05fc176b877",
+    "status": "present",
+    "source": "OSTutorial/human/multi_apps/778efd0a-153f-4842-9214-f05fc176b877/images/post_setup.png",
+    "post_setup": "OSTutorial/human/multi_apps/778efd0a-153f-4842-9214-f05fc176b877/images/post_setup.png"
+  },
+  {
+    "category": "multi_apps",
+    "task_id": "873cafdd-a581-47f6-8b33-b9696ddb7b05",
+    "status": "present",
+    "source": "OSTutorial/human/multi_apps/873cafdd-a581-47f6-8b33-b9696ddb7b05/images/post_setup.png",
+    "post_setup": "OSTutorial/human/multi_apps/873cafdd-a581-47f6-8b33-b9696ddb7b05/images/post_setup.png"
+  },
+  {
+    "category": "multi_apps",
+    "task_id": "937087b6-f668-4ba6-9110-60682ee33441",
+    "status": "present",
+    "source": "OSTutorial/human/multi_apps/937087b6-f668-4ba6-9110-60682ee33441/images/post_setup.png",
+    "post_setup": "OSTutorial/human/multi_apps/937087b6-f668-4ba6-9110-60682ee33441/images/post_setup.png"
+  },
+  {
+    "category": "multi_apps",
+    "task_id": "e1fc0df3-c8b9-4ee7-864c-d0b590d3aa56",
+    "status": "present",
+    "source": "OSTutorial/human/multi_apps/e1fc0df3-c8b9-4ee7-864c-d0b590d3aa56/images/post_setup.png",
+    "post_setup": "OSTutorial/human/multi_apps/e1fc0df3-c8b9-4ee7-864c-d0b590d3aa56/images/post_setup.png"
+  },
+  {
+    "category": "multi_apps",
+    "task_id": "f7dfbef3-7697-431c-883a-db8583a4e4f9",
+    "status": "present",
+    "source": "OSTutorial/human/multi_apps/f7dfbef3-7697-431c-883a-db8583a4e4f9/images/post_setup.png",
+    "post_setup": "OSTutorial/human/multi_apps/f7dfbef3-7697-431c-883a-db8583a4e4f9/images/post_setup.png"
+  },
+  {
+    "category": "os",
+    "task_id": "28cc3b7e-b194-4bc9-8353-d04c0f4d56d2",
+    "status": "present",
+    "source": "OSTutorial/human/os/28cc3b7e-b194-4bc9-8353-d04c0f4d56d2/images/post_setup.png",
+    "post_setup": "OSTutorial/human/os/28cc3b7e-b194-4bc9-8353-d04c0f4d56d2/images/post_setup.png"
+  },
+  {
+    "category": "os",
+    "task_id": "3ce045a0-877b-42aa-8d2c-b4a863336ab8",
+    "status": "present",
+    "source": "OSTutorial/human/os/3ce045a0-877b-42aa-8d2c-b4a863336ab8/images/post_setup.png",
+    "post_setup": "OSTutorial/human/os/3ce045a0-877b-42aa-8d2c-b4a863336ab8/images/post_setup.png"
+  },
+  {
+    "category": "os",
+    "task_id": "4127319a-8b79-4410-b58a-7a151e15f3d7",
+    "status": "present",
+    "source": "OSTutorial/human/os/4127319a-8b79-4410-b58a-7a151e15f3d7/images/post_setup.png",
+    "post_setup": "OSTutorial/human/os/4127319a-8b79-4410-b58a-7a151e15f3d7/images/post_setup.png"
+  },
+  {
+    "category": "os",
+    "task_id": "5812b315-e7bd-4265-b51f-863c02174c28",
+    "status": "present",
+    "source": "OSTutorial/human/os/5812b315-e7bd-4265-b51f-863c02174c28/images/post_setup.png",
+    "post_setup": "OSTutorial/human/os/5812b315-e7bd-4265-b51f-863c02174c28/images/post_setup.png"
+  },
+  {
+    "category": "os",
+    "task_id": "5ea617a3-0e86-4ba6-aab2-dac9aa2e8d57",
+    "status": "present",
+    "source": "OSTutorial/human/os/5ea617a3-0e86-4ba6-aab2-dac9aa2e8d57/images/post_setup.png",
+    "post_setup": "OSTutorial/human/os/5ea617a3-0e86-4ba6-aab2-dac9aa2e8d57/images/post_setup.png"
+  },
+  {
+    "category": "os",
+    "task_id": "6f56bf42-85b8-4fbb-8e06-6c44960184ba",
+    "status": "present",
+    "source": "OSTutorial/human/os/6f56bf42-85b8-4fbb-8e06-6c44960184ba/images/post_setup.png",
+    "post_setup": "OSTutorial/human/os/6f56bf42-85b8-4fbb-8e06-6c44960184ba/images/post_setup.png"
+  },
+  {
+    "category": "os",
+    "task_id": "94d95f96-9699-4208-98ba-3c3119edf9c2",
+    "status": "present",
+    "source": "OSTutorial/human/os/94d95f96-9699-4208-98ba-3c3119edf9c2/images/post_setup.png",
+    "post_setup": "OSTutorial/human/os/94d95f96-9699-4208-98ba-3c3119edf9c2/images/post_setup.png"
+  },
+  {
+    "category": "os",
+    "task_id": "a462a795-fdc7-4b23-b689-e8b6df786b78",
+    "status": "present",
+    "source": "OSTutorial/human/os/a462a795-fdc7-4b23-b689-e8b6df786b78/images/post_setup.png",
+    "post_setup": "OSTutorial/human/os/a462a795-fdc7-4b23-b689-e8b6df786b78/images/post_setup.png"
+  },
+  {
+    "category": "os",
+    "task_id": "a4d98375-215b-4a4d-aee9-3d4370fccc41",
+    "status": "present",
+    "source": "OSTutorial/human/os/a4d98375-215b-4a4d-aee9-3d4370fccc41/images/post_setup.png",
+    "post_setup": "OSTutorial/human/os/a4d98375-215b-4a4d-aee9-3d4370fccc41/images/post_setup.png"
+  },
+  {
+    "category": "os",
+    "task_id": "b3d4a89c-53f2-4d6b-8b6a-541fb5d205fa",
+    "status": "present",
+    "source": "OSTutorial/human/os/b3d4a89c-53f2-4d6b-8b6a-541fb5d205fa/images/post_setup.png",
+    "post_setup": "OSTutorial/human/os/b3d4a89c-53f2-4d6b-8b6a-541fb5d205fa/images/post_setup.png"
+  },
+  {
+    "category": "os",
+    "task_id": "b6781586-6346-41cd-935a-a6b1487918fc",
+    "status": "present",
+    "source": "OSTutorial/human/os/b6781586-6346-41cd-935a-a6b1487918fc/images/post_setup.png",
+    "post_setup": "OSTutorial/human/os/b6781586-6346-41cd-935a-a6b1487918fc/images/post_setup.png"
+  },
+  {
+    "category": "os",
+    "task_id": "bedcedc4-4d72-425e-ad62-21960b11fe0d",
+    "status": "present",
+    "source": "OSTutorial/human/os/bedcedc4-4d72-425e-ad62-21960b11fe0d/images/post_setup.png",
+    "post_setup": "OSTutorial/human/os/bedcedc4-4d72-425e-ad62-21960b11fe0d/images/post_setup.png"
+  },
+  {
+    "category": "os",
+    "task_id": "e0df059f-28a6-4169-924f-b9623e7184cc",
+    "status": "present",
+    "source": "OSTutorial/human/os/e0df059f-28a6-4169-924f-b9623e7184cc/images/post_setup.png",
+    "post_setup": "OSTutorial/human/os/e0df059f-28a6-4169-924f-b9623e7184cc/images/post_setup.png"
+  },
+  {
+    "category": "os",
+    "task_id": "ec4e3f68-9ea4-4c18-a5c9-69f89d1178b3",
+    "status": "present",
+    "source": "OSTutorial/human/os/ec4e3f68-9ea4-4c18-a5c9-69f89d1178b3/images/post_setup.png",
+    "post_setup": "OSTutorial/human/os/ec4e3f68-9ea4-4c18-a5c9-69f89d1178b3/images/post_setup.png"
+  },
+  {
+    "category": "os",
+    "task_id": "fe41f596-a71b-4c2f-9b2f-9dcd40b568c3",
+    "status": "present",
+    "source": "OSTutorial/human/os/fe41f596-a71b-4c2f-9b2f-9dcd40b568c3/images/post_setup.png",
+    "post_setup": "OSTutorial/human/os/fe41f596-a71b-4c2f-9b2f-9dcd40b568c3/images/post_setup.png"
+  },
+  {
+    "category": "thunderbird",
+    "task_id": "08c73485-7c6d-4681-999d-919f5c32dcfa",
+    "status": "present",
+    "source": "OSTutorial/human/thunderbird/08c73485-7c6d-4681-999d-919f5c32dcfa/images/post_setup.png",
+    "post_setup": "OSTutorial/human/thunderbird/08c73485-7c6d-4681-999d-919f5c32dcfa/images/post_setup.png"
+  },
+  {
+    "category": "thunderbird",
+    "task_id": "10a730d5-d414-4b40-b479-684bed1ae522",
+    "status": "present",
+    "source": "OSTutorial/human/thunderbird/10a730d5-d414-4b40-b479-684bed1ae522/images/post_setup.png",
+    "post_setup": "OSTutorial/human/thunderbird/10a730d5-d414-4b40-b479-684bed1ae522/images/post_setup.png"
+  },
+  {
+    "category": "thunderbird",
+    "task_id": "15c3b339-88f7-4a86-ab16-e71c58dcb01e",
+    "status": "present",
+    "source": "OSTutorial/human/thunderbird/15c3b339-88f7-4a86-ab16-e71c58dcb01e/images/post_setup.png",
+    "post_setup": "OSTutorial/human/thunderbird/15c3b339-88f7-4a86-ab16-e71c58dcb01e/images/post_setup.png"
+  },
+  {
+    "category": "thunderbird",
+    "task_id": "3f28fe4f-5d9d-4994-a456-efd78cfae1a3",
+    "status": "present",
+    "source": "OSTutorial/human/thunderbird/3f28fe4f-5d9d-4994-a456-efd78cfae1a3/images/post_setup.png",
+    "post_setup": "OSTutorial/human/thunderbird/3f28fe4f-5d9d-4994-a456-efd78cfae1a3/images/post_setup.png"
+  },
+  {
+    "category": "thunderbird",
+    "task_id": "3f49d2cc-f400-4e7d-90cc-9b18e401cc31",
+    "status": "present",
+    "source": "OSTutorial/human/thunderbird/3f49d2cc-f400-4e7d-90cc-9b18e401cc31/images/post_setup.png",
+    "post_setup": "OSTutorial/human/thunderbird/3f49d2cc-f400-4e7d-90cc-9b18e401cc31/images/post_setup.png"
+  },
+  {
+    "category": "thunderbird",
+    "task_id": "5203d847-2572-4150-912a-03f062254390",
+    "status": "present",
+    "source": "OSTutorial/human/thunderbird/5203d847-2572-4150-912a-03f062254390_create-a-local-folder-called-promotions-and-create-a-filter-to-auto-move-the-inb/images/post_setup.png",
+    "post_setup": "OSTutorial/human/thunderbird/5203d847-2572-4150-912a-03f062254390_create-a-local-folder-called-promotions-and-create-a-filter-to-auto-move-the-inb/images/post_setup.png"
+  },
+  {
+    "category": "thunderbird",
+    "task_id": "5203d847-2572-4150-912a-03f062254390",
+    "status": "present",
+    "source": "OSTutorial/human/thunderbird/dd84e895-72fd-4023-a336-97689ded257c/images/post_setup.png",
+    "post_setup": "OSTutorial/human/thunderbird/dd84e895-72fd-4023-a336-97689ded257c/images/post_setup.png"
+  },
+  {
+    "category": "thunderbird",
+    "task_id": "9b7bc335-06b5-4cd3-9119-1a649c478509",
+    "status": "present",
+    "source": "OSTutorial/human/thunderbird/9b7bc335-06b5-4cd3-9119-1a649c478509/images/post_setup.png",
+    "post_setup": "OSTutorial/human/thunderbird/9b7bc335-06b5-4cd3-9119-1a649c478509/images/post_setup.png"
+  },
+  {
+    "category": "thunderbird",
+    "task_id": "9bc3cc16-074a-45ac-9bdc-b2a362e1daf3",
+    "status": "present",
+    "source": "OSTutorial/human/thunderbird/9bc3cc16-074a-45ac-9bdc-b2a362e1daf3/images/post_setup.png",
+    "post_setup": "OSTutorial/human/thunderbird/9bc3cc16-074a-45ac-9bdc-b2a362e1daf3/images/post_setup.png"
+  },
+  {
+    "category": "thunderbird",
+    "task_id": "a10b69e1-6034-4a2b-93e1-571d45194f75",
+    "status": "present",
+    "source": "OSTutorial/human/thunderbird/a10b69e1-6034-4a2b-93e1-571d45194f75/images/post_setup.png",
+    "post_setup": "OSTutorial/human/thunderbird/a10b69e1-6034-4a2b-93e1-571d45194f75/images/post_setup.png"
+  },
+  {
+    "category": "thunderbird",
+    "task_id": "a1af9f1c-50d5-4bc3-a51e-4d9b425ff638",
+    "status": "present",
+    "source": "OSTutorial/human/thunderbird/a1af9f1c-50d5-4bc3-a51e-4d9b425ff638/images/post_setup.png",
+    "post_setup": "OSTutorial/human/thunderbird/a1af9f1c-50d5-4bc3-a51e-4d9b425ff638/images/post_setup.png"
+  },
+  {
+    "category": "thunderbird",
+    "task_id": "d38192b0-17dc-4e1d-99c3-786d0117de77",
+    "status": "present",
+    "source": "OSTutorial/human/thunderbird/d38192b0-17dc-4e1d-99c3-786d0117de77/images/post_setup.png",
+    "post_setup": "OSTutorial/human/thunderbird/d38192b0-17dc-4e1d-99c3-786d0117de77/images/post_setup.png"
+  },
+  {
+    "category": "thunderbird",
+    "task_id": "dfac9ee8-9bc4-4cdc-b465-4a4bfcd2f397",
+    "status": "present",
+    "source": "OSTutorial/human/thunderbird/dfac9ee8-9bc4-4cdc-b465-4a4bfcd2f397/images/post_setup.png",
+    "post_setup": "OSTutorial/human/thunderbird/dfac9ee8-9bc4-4cdc-b465-4a4bfcd2f397/images/post_setup.png"
+  },
+  {
+    "category": "thunderbird",
+    "task_id": "f201fbc3-44e6-46fc-bcaa-432f9815454c",
+    "status": "present",
+    "source": "OSTutorial/human/thunderbird/f201fbc3-44e6-46fc-bcaa-432f9815454c/images/post_setup.png",
+    "post_setup": "OSTutorial/human/thunderbird/f201fbc3-44e6-46fc-bcaa-432f9815454c/images/post_setup.png"
+  },
+  {
+    "category": "vlc",
+    "task_id": "215dfd39-f493-4bc3-a027-8a97d72c61bf",
+    "status": "present",
+    "source": "OSTutorial/human/vlc/215dfd39-f493-4bc3-a027-8a97d72c61bf/images/post_setup.png",
+    "post_setup": "OSTutorial/human/vlc/215dfd39-f493-4bc3-a027-8a97d72c61bf/images/post_setup.png"
+  },
+  {
+    "category": "vlc",
+    "task_id": "386dbd0e-0241-4a0a-b6a2-6704fba26b1c",
+    "status": "present",
+    "source": "OSTutorial/human/vlc/386dbd0e-0241-4a0a-b6a2-6704fba26b1c/images/post_setup.png",
+    "post_setup": "OSTutorial/human/vlc/386dbd0e-0241-4a0a-b6a2-6704fba26b1c/images/post_setup.png"
+  },
+  {
+    "category": "vlc",
+    "task_id": "59f21cfb-0120-4326-b255-a5b827b38967",
+    "status": "present",
+    "source": "OSTutorial/human/vlc/59f21cfb-0120-4326-b255-a5b827b38967/images/post_setup.png",
+    "post_setup": "OSTutorial/human/vlc/59f21cfb-0120-4326-b255-a5b827b38967/images/post_setup.png"
+  },
+  {
+    "category": "vlc",
+    "task_id": "8ba5ae7a-5ae5-4eab-9fcc-5dd4fe3abf89",
+    "status": "present",
+    "source": "OSTutorial/human/vlc/8ba5ae7a-5ae5-4eab-9fcc-5dd4fe3abf89/images/post_setup.png",
+    "post_setup": "OSTutorial/human/vlc/8ba5ae7a-5ae5-4eab-9fcc-5dd4fe3abf89/images/post_setup.png"
+  },
+  {
+    "category": "vlc",
+    "task_id": "8d9fd4e2-6fdb-46b0-b9b9-02f06495c62f",
+    "status": "present",
+    "source": "OSTutorial/human/vlc/8d9fd4e2-6fdb-46b0-b9b9-02f06495c62f/images/post_setup.png",
+    "post_setup": "OSTutorial/human/vlc/8d9fd4e2-6fdb-46b0-b9b9-02f06495c62f/images/post_setup.png"
+  },
+  {
+    "category": "vlc",
+    "task_id": "8f080098-ddb1-424c-b438-4e96e5e4786e",
+    "status": "present",
+    "source": "OSTutorial/human/vlc/8f080098-ddb1-424c-b438-4e96e5e4786e/images/post_setup.png",
+    "post_setup": "OSTutorial/human/vlc/8f080098-ddb1-424c-b438-4e96e5e4786e/images/post_setup.png"
+  },
+  {
+    "category": "vlc",
+    "task_id": "9195653c-f4aa-453d-aa95-787f6ccfaae9",
+    "status": "present",
+    "source": "OSTutorial/human/vlc/9195653c-f4aa-453d-aa95-787f6ccfaae9/images/post_setup.png",
+    "post_setup": "OSTutorial/human/vlc/9195653c-f4aa-453d-aa95-787f6ccfaae9/images/post_setup.png"
+  },
+  {
+    "category": "vlc",
+    "task_id": "a5bbbcd5-b398-4c91-83d4-55e1e31bbb81",
+    "status": "present",
+    "source": "OSTutorial/human/vlc/a5bbbcd5-b398-4c91-83d4-55e1e31bbb81/images/post_setup.png",
+    "post_setup": "OSTutorial/human/vlc/a5bbbcd5-b398-4c91-83d4-55e1e31bbb81/images/post_setup.png"
+  },
+  {
+    "category": "vlc",
+    "task_id": "aa4b5023-aef6-4ed9-bdc9-705f59ab9ad6",
+    "status": "present",
+    "source": "OSTutorial/human/vlc/aa4b5023-aef6-4ed9-bdc9-705f59ab9ad6/images/post_setup.png",
+    "post_setup": "OSTutorial/human/vlc/aa4b5023-aef6-4ed9-bdc9-705f59ab9ad6/images/post_setup.png"
+  },
+  {
+    "category": "vlc",
+    "task_id": "d06f0d4d-2cd5-4ede-8de9-598629438c6e",
+    "status": "present",
+    "source": "OSTutorial/human/vlc/d06f0d4d-2cd5-4ede-8de9-598629438c6e/images/post_setup.png",
+    "post_setup": "OSTutorial/human/vlc/d06f0d4d-2cd5-4ede-8de9-598629438c6e/images/post_setup.png"
+  },
+  {
+    "category": "vlc",
+    "task_id": "efcf0d81-0835-4880-b2fd-d866e8bc2294",
+    "status": "present",
+    "source": "OSTutorial/human/vlc/efcf0d81-0835-4880-b2fd-d866e8bc2294/images/post_setup.png",
+    "post_setup": "OSTutorial/human/vlc/efcf0d81-0835-4880-b2fd-d866e8bc2294/images/post_setup.png"
+  },
+  {
+    "category": "vlc",
+    "task_id": "f3977615-2b45-4ac5-8bba-80c17dbe2a37",
+    "status": "present",
+    "source": "OSTutorial/human/vlc/f3977615-2b45-4ac5-8bba-80c17dbe2a37/images/post_setup.png",
+    "post_setup": "OSTutorial/human/vlc/f3977615-2b45-4ac5-8bba-80c17dbe2a37/images/post_setup.png"
+  },
+  {
+    "category": "vs_code",
+    "task_id": "0ed39f63-6049-43d4-ba4d-5fa2fe04a951",
+    "status": "present",
+    "source": "OSTutorial/human/vs_code/0ed39f63-6049-43d4-ba4d-5fa2fe04a951/images/post_setup.png",
+    "post_setup": "OSTutorial/human/vs_code/0ed39f63-6049-43d4-ba4d-5fa2fe04a951/images/post_setup.png"
+  },
+  {
+    "category": "vs_code",
+    "task_id": "276cc624-87ea-4f08-ab93-f770e3790175",
+    "status": "present",
+    "source": "OSTutorial/human/vs_code/276cc624-87ea-4f08-ab93-f770e3790175/images/post_setup.png",
+    "post_setup": "OSTutorial/human/vs_code/276cc624-87ea-4f08-ab93-f770e3790175/images/post_setup.png"
+  },
+  {
+    "category": "vs_code",
+    "task_id": "4e60007a-f5be-4bfc-9723-c39affa0a6d3",
+    "status": "present",
+    "source": "OSTutorial/human/vs_code/4e60007a-f5be-4bfc-9723-c39affa0a6d3/images/post_setup.png",
+    "post_setup": "OSTutorial/human/vs_code/4e60007a-f5be-4bfc-9723-c39affa0a6d3/images/post_setup.png"
+  },
+  {
+    "category": "vs_code",
+    "task_id": "53ad5833-3455-407b-bbc6-45b4c79ab8fb",
+    "status": "present",
+    "source": "OSTutorial/human/vs_code/53ad5833-3455-407b-bbc6-45b4c79ab8fb_please-help-me-use-vs-code-to-open-the-project-in-the-user-folder-under-home/images/post_setup.png",
+    "post_setup": "OSTutorial/human/vs_code/53ad5833-3455-407b-bbc6-45b4c79ab8fb_please-help-me-use-vs-code-to-open-the-project-in-the-user-folder-under-home/images/post_setup.png"
+  },
+  {
+    "category": "vs_code",
+    "task_id": "5e2d93d8-8ad0-4435-b150-1692aacaa994",
+    "status": "present",
+    "source": "OSTutorial/human/vs_code/5e2d93d8-8ad0-4435-b150-1692aacaa994/images/post_setup.png",
+    "post_setup": "OSTutorial/human/vs_code/5e2d93d8-8ad0-4435-b150-1692aacaa994/images/post_setup.png"
+  },
+  {
+    "category": "vs_code",
+    "task_id": "5e2d93d8-8ad0-4435-b150-1692aacaa994",
+    "status": "present",
+    "source": "OSTutorial/human/vs_code/5e2d93d8-8ad0-4435-b150-1692aacaa994_please-help-me-save-current-project-as-workspace-project-at-home-user/images/post_setup.png",
+    "post_setup": "OSTutorial/human/vs_code/5e2d93d8-8ad0-4435-b150-1692aacaa994_please-help-me-save-current-project-as-workspace-project-at-home-user/images/post_setup.png"
+  },
+  {
+    "category": "vs_code",
+    "task_id": "70745df8-f2f5-42bd-8074-fbc10334fcc5",
+    "status": "present",
+    "source": "OSTutorial/human/vs_code/70745df8-f2f5-42bd-8074-fbc10334fcc5/images/post_setup.png",
+    "post_setup": "OSTutorial/human/vs_code/70745df8-f2f5-42bd-8074-fbc10334fcc5/images/post_setup.png"
+  },
+  {
+    "category": "vs_code",
+    "task_id": "847a96b6-df94-4927-97e6-8cc9ea66ced7",
+    "status": "present",
+    "source": "OSTutorial/human/vs_code/847a96b6-df94-4927-97e6-8cc9ea66ced7/images/post_setup.png",
+    "post_setup": "OSTutorial/human/vs_code/847a96b6-df94-4927-97e6-8cc9ea66ced7/images/post_setup.png"
+  },
+  {
+    "category": "vs_code",
+    "task_id": "930fdb3b-11a8-46fe-9bac-577332e2640e",
+    "status": "present",
+    "source": "OSTutorial/human/vs_code/930fdb3b-11a8-46fe-9bac-577332e2640e/images/post_setup.png",
+    "post_setup": "OSTutorial/human/vs_code/930fdb3b-11a8-46fe-9bac-577332e2640e/images/post_setup.png"
+  },
+  {
+    "category": "vs_code",
+    "task_id": "9439a27b-18ae-42d8-9778-5f68f891805e",
+    "status": "present",
+    "source": "OSTutorial/human/vs_code/9439a27b-18ae-42d8-9778-5f68f891805e/images/post_setup.png",
+    "post_setup": "OSTutorial/human/vs_code/9439a27b-18ae-42d8-9778-5f68f891805e/images/post_setup.png"
+  },
+  {
+    "category": "vs_code",
+    "task_id": "9d425400-e9b2-4424-9a4b-d4c7abac4140",
+    "status": "present",
+    "source": "OSTutorial/human/vs_code/9d425400-e9b2-4424-9a4b-d4c7abac4140/images/post_setup.png",
+    "post_setup": "OSTutorial/human/vs_code/9d425400-e9b2-4424-9a4b-d4c7abac4140/images/post_setup.png"
+  },
+  {
+    "category": "vs_code",
+    "task_id": "c6bf789c-ba3a-4209-971d-b63abf0ab733",
+    "status": "present",
+    "source": "OSTutorial/human/vs_code/c6bf789c-ba3a-4209-971d-b63abf0ab733/images/post_setup.png",
+    "post_setup": "OSTutorial/human/vs_code/c6bf789c-ba3a-4209-971d-b63abf0ab733/images/post_setup.png"
+  },
+  {
+    "category": "vs_code",
+    "task_id": "ea98c5d7-3cf9-4f9b-8ad3-366b58e0fcae",
+    "status": "present",
+    "source": "OSTutorial/human/vs_code/ea98c5d7-3cf9-4f9b-8ad3-366b58e0fcae/images/post_setup.png",
+    "post_setup": "OSTutorial/human/vs_code/ea98c5d7-3cf9-4f9b-8ad3-366b58e0fcae/images/post_setup.png"
+  },
+  {
+    "category": "vs_code",
+    "task_id": "eabc805a-bfcf-4460-b250-ac92135819f6",
+    "status": "present",
+    "source": "OSTutorial/human/vs_code/eabc805a-bfcf-4460-b250-ac92135819f6/images/post_setup.png",
+    "post_setup": "OSTutorial/human/vs_code/eabc805a-bfcf-4460-b250-ac92135819f6/images/post_setup.png"
+  },
+  {
+    "category": "vs_code",
+    "task_id": "eabc805a-bfcf-4460-b250-ac92135819f6",
+    "status": "present",
+    "source": "OSTutorial/human/vs_code/eabc805a-bfcf-4460-b250-ac92135819f6_please-help-me-install-the-extension-python-in-vs-code/images/post_setup.png",
+    "post_setup": "OSTutorial/human/vs_code/eabc805a-bfcf-4460-b250-ac92135819f6_please-help-me-install-the-extension-python-in-vs-code/images/post_setup.png"
+  },
+  {
+    "category": "vs_code",
+    "task_id": "ec71221e-ac43-46f9-89b8-ee7d80f7e1c5",
+    "status": "present",
+    "source": "OSTutorial/human/vs_code/ec71221e-ac43-46f9-89b8-ee7d80f7e1c5/images/post_setup.png",
+    "post_setup": "OSTutorial/human/vs_code/ec71221e-ac43-46f9-89b8-ee7d80f7e1c5/images/post_setup.png"
+  }
+]

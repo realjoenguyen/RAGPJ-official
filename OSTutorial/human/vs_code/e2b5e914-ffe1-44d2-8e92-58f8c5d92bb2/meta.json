@@ -1,0 +1,26 @@
+{
+  "id": "e2b5e914-ffe1-44d2-8e92-58f8c5d92bb2",
+  "category": "vs_code",
+  "instruction": "Please modify VS Code's settings to disable error reporting for Python missing imports.",
+  "url": "",
+  "fetched_at_unix": 1770841545,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/vs_code/e2b5e914-ffe1-44d2-8e92-58f8c5d92bb2",
+    "article_markdown": "OSTutorial/human/vs_code/e2b5e914-ffe1-44d2-8e92-58f8c5d92bb2/article_markdown.md",
+    "raw_json": "OSTutorial/human/vs_code/e2b5e914-ffe1-44d2-8e92-58f8c5d92bb2/raw.json"
+  },
+  "images": {
+    "extracted_count": 1,
+    "downloaded_count": 0,
+    "failed_count": 1,
+    "reprocessed_at_unix": 1771738861
+  },
+  "source_type": "ai_generated",
+  "urls": [],
+  "task_sha256": "f0ec96f1dcc01b7dfbf167c65173cdf131f7aa029bcde6b33ebaccc5648a072d"
+}

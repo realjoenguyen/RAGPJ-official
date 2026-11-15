@@ -1,0 +1,52 @@
+{
+  "downloaded": [
+    {
+      "url": "https://www.wikihow.com/images/thumb/f/f5/Buy-PC-Games-on-Steam-Step-1-Version-3.jpg/v4-460px-Buy-PC-Games-on-Steam-Step-1-Version-3.jpg",
+      "path": "OSTutorial/human/chrome/121ba48f-9e17-48ce-9bc6-a4fb17a7ebba/images/v4-460px-Buy-PC-Games-on-Steam-Step-1-Version-3_1.jpg"
+    },
+    {
+      "url": "https://www.wikihow.com/images/thumb/e/e4/Buy-PC-Games-on-Steam-Step-2-Version-3.jpg/v4-460px-Buy-PC-Games-on-Steam-Step-2-Version-3.jpg",
+      "path": "OSTutorial/human/chrome/121ba48f-9e17-48ce-9bc6-a4fb17a7ebba/images/v4-460px-Buy-PC-Games-on-Steam-Step-2-Version-3_1.jpg"
+    },
+    {
+      "url": "https://www.wikihow.com/images/thumb/1/1e/Buy-PC-Games-on-Steam-Step-3-Version-3.jpg/v4-460px-Buy-PC-Games-on-Steam-Step-3-Version-3.jpg",
+      "path": "OSTutorial/human/chrome/121ba48f-9e17-48ce-9bc6-a4fb17a7ebba/images/v4-460px-Buy-PC-Games-on-Steam-Step-3-Version-3_1.jpg"
+    },
+    {
+      "url": "https://www.wikihow.com/images/thumb/2/21/Buy-PC-Games-on-Steam-Step-4-Version-3.jpg/v4-460px-Buy-PC-Games-on-Steam-Step-4-Version-3.jpg",
+      "path": "OSTutorial/human/chrome/121ba48f-9e17-48ce-9bc6-a4fb17a7ebba/images/v4-460px-Buy-PC-Games-on-Steam-Step-4-Version-3_1.jpg"
+    },
+    {
+      "url": "https://www.wikihow.com/images/thumb/a/a3/Buy-PC-Games-on-Steam-Step-5-Version-3.jpg/v4-460px-Buy-PC-Games-on-Steam-Step-5-Version-3.jpg",
+      "path": "OSTutorial/human/chrome/121ba48f-9e17-48ce-9bc6-a4fb17a7ebba/images/v4-460px-Buy-PC-Games-on-Steam-Step-5-Version-3_1.jpg"
+    },
+    {
+      "url": "https://www.wikihow.com/images/thumb/b/b5/Buy-PC-Games-on-Steam-Step-6-Version-3.jpg/v4-460px-Buy-PC-Games-on-Steam-Step-6-Version-3.jpg",
+      "path": "OSTutorial/human/chrome/121ba48f-9e17-48ce-9bc6-a4fb17a7ebba/images/v4-460px-Buy-PC-Games-on-Steam-Step-6-Version-3_1.jpg"
+    },
+    {
+      "url": "https://www.wikihow.com/images/thumb/c/c3/Buy-PC-Games-on-Steam-Step-7-Version-3.jpg/v4-460px-Buy-PC-Games-on-Steam-Step-7-Version-3.jpg",
+      "path": "OSTutorial/human/chrome/121ba48f-9e17-48ce-9bc6-a4fb17a7ebba/images/v4-460px-Buy-PC-Games-on-Steam-Step-7-Version-3_1.jpg"
+    },
+    {
+      "url": "https://www.wikihow.com/images/thumb/c/c2/Buy-PC-Games-on-Steam-Step-8-Version-3.jpg/v4-460px-Buy-PC-Games-on-Steam-Step-8-Version-3.jpg",
+      "path": "OSTutorial/human/chrome/121ba48f-9e17-48ce-9bc6-a4fb17a7ebba/images/v4-460px-Buy-PC-Games-on-Steam-Step-8-Version-3_1.jpg"
+    }
+  ],
+  "failed": [
+    "https://www.wikihow.com/images/-crop-100-100-100px-CommunityAvatar1.png",
+    "https://www.wikihow.com/images/-crop-104-104-104px-CommunityAvatar3.png",
+    "https://www.wikihow.com/images/-crop-104-104-104px-CommunityAvatar4.png",
+    "https://www.wikihow.com/images/Sweetorsalty_bottom.jpg",
+    "https://www.wikihow.com/images/image_29.jpg",
+    "https://www.wikihow.com/images/v4-460px-Buy-PC-Games-on-Steam-Step-1-Version-3.jpg",
+    "https://www.wikihow.com/images/v4-460px-Buy-PC-Games-on-Steam-Step-2-Version-3.jpg",
+    "https://www.wikihow.com/images/v4-460px-Buy-PC-Games-on-Steam-Step-3-Version-3.jpg",
+    "https://www.wikihow.com/images/v4-460px-Buy-PC-Games-on-Steam-Step-4-Version-3.jpg",
+    "https://www.wikihow.com/images/v4-460px-Buy-PC-Games-on-Steam-Step-5-Version-3.jpg",
+    "https://www.wikihow.com/images/v4-460px-Buy-PC-Games-on-Steam-Step-6-Version-3.jpg",
+    "https://www.wikihow.com/images/v4-460px-Buy-PC-Games-on-Steam-Step-7-Version-3.jpg",
+    "https://www.wikihow.com/images/v4-460px-Buy-PC-Games-on-Steam-Step-8-Version-3.jpg"
+  ],
+  "extracted_count": 0
+}

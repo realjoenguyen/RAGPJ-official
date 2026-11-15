@@ -1,0 +1,10 @@
+{
+  "id": "a462a795-fdc7-4b23-b689-e8b6df786b78",
+  "category": "os",
+  "source_type": "ai_generated",
+  "fetched_at_unix": 1773190193,
+  "replaced_at_unix": 1785258000,
+  "replacement_note": "2026-08-04: original human snippet answered 'change another user's password' (wrong topic for this switch-user task). Replaced article_markdown.md with the Gemini-generated tutorial from tutorial_osworld_gemini/os/a462a795-fdc7-4b23-b689-e8b6df786b78 (model gemini-3.1-pro-preview), which covers su/Switch User and the infeasible-stop rule.",
+  "task_sha256": "4a71b4b26950b69029864be053e30c9b441076965ede3145c0fe05ee3967c964",
+  "original_url": "https://superuser.com/questions/1193019/change-password-for-other-user-account-in-linux#:~:text=2%20Answers&text=Yes%2C%20it%20is%20possible%2C%20provided,their%20existing%20account%20of%2Dcourse.&text=Where%20otheruser%20is%20the%20name,(twice)%20the%20new%20password."
+}

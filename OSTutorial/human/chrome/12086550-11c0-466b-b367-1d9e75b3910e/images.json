@@ -1,0 +1,36 @@
+{
+  "downloaded": [
+    {
+      "url": "https://lh3.googleusercontent.com/E2q6Vj9j60Dw0Z6NZFEx5vSB9yoZJp7C8suuvQXVA_2weMCXstGD7JEvNrzX3wuQrPtL=h36",
+      "path": "OSTutorial/human/chrome/12086550-11c0-466b-b367-1d9e75b3910e/images/E2q6Vj9j60Dw0Z6NZFEx5vSB9yoZJp7C8suuvQXVA_2weMCXstGD7JEvNrzX3wuQrPtL_h36.jpg"
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/3_l97rr0GvhSP2XV5OoCkV2ZDTIisAOczrSdzNCBxhIKWrjXjHucxNwocghoUa39gw=h36",
+      "path": "OSTutorial/human/chrome/12086550-11c0-466b-b367-1d9e75b3910e/images/3_l97rr0GvhSP2XV5OoCkV2ZDTIisAOczrSdzNCBxhIKWrjXjHucxNwocghoUa39gw_h36.jpg"
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/-q63LFDMzmAHYLHDS8Yb-of9CIlaveZjK73bdiUGFG5UJZaWqwdcEgX0Vo4qHS_wtPU=w36-h36",
+      "path": "OSTutorial/human/chrome/12086550-11c0-466b-b367-1d9e75b3910e/images/-q63LFDMzmAHYLHDS8Yb-of9CIlaveZjK73bdiUGFG5UJZaWqwdcEgX0Vo4qHS_wtPU_w36-h36.jpg"
+    }
+  ],
+  "failed": [
+    "https://www.quora.com/images/image_1.jpg",
+    "https://www.quora.com/images/image_11.jpg",
+    "https://www.quora.com/images/image_12.jpg",
+    "https://www.quora.com/images/image_13.jpg",
+    "https://www.quora.com/images/image_14.jpg",
+    "https://www.quora.com/images/image_16.jpg",
+    "https://www.quora.com/images/image_17.jpg",
+    "https://www.quora.com/images/image_18.jpg",
+    "https://www.quora.com/images/image_19.jpg",
+    "https://www.quora.com/images/image_2.jpg",
+    "https://www.quora.com/images/image_21.jpg",
+    "https://www.quora.com/images/image_22.jpg",
+    "https://www.quora.com/images/image_6.jpg",
+    "https://www.quora.com/images/image_7.jpg",
+    "https://www.quora.com/images/image_8.jpg",
+    "https://www.quora.com/images/image_9.jpg",
+    "https://www.quora.com/images/main-qimg-ad59fa2fc50a35fea29e1028e2f8035b.webp"
+  ],
+  "extracted_count": 0
+}

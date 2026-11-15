@@ -1,0 +1,15 @@
+{
+  "id": "C-06",
+  "category": "texstudio",
+  "instruction": "Modify the formula of the document in TeXstudio till it can be successfully compiled.",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/texstudio/C-06",
+    "article_markdown": "tutorial_scienceboard/texstudio/C-06/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb_human",
+  "fetched_at_unix": 1791575711
+}

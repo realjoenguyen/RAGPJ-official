@@ -1,0 +1,15 @@
+{
+  "id": "D-02",
+  "category": "kalgebra",
+  "instruction": "Find the area of ​​the given figure in KAlgebra and store the value in variable `area`.",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/kalgebra/D-02",
+    "article_markdown": "tutorial_scienceboard/kalgebra/D-02/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb",
+  "fetched_at_unix": 1791390844
+}

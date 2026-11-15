@@ -1,0 +1,50 @@
+{
+  "id": "fe41f596-a71b-4c2f-9b2f-9dcd40b568c3",
+  "category": "os",
+  "instruction": "I want to see the battery percentage. Can you help me display it on my screen?",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189787,
+  "model": "gemini-3.8-flash",
+  "program": "os",
+  "version": "Ubuntu 22.04.3 LTS",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://help.ubuntu.com/lts/ubuntu-help/power-percentage.html.en",
+    "meta_json": "OSTutorial/human/os/fe41f596-a71b-4c2f-9b2f-9dcd40b568c3/meta.json",
+    "task_dir": "OSTutorial/human/os/fe41f596-a71b-4c2f-9b2f-9dcd40b568c3"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "gsettings set org gnome desktop interface show-battery-percentage",
+      "ubuntu help power percentage html en",
+      "ubuntu 22 04 show battery percentage official documentation",
+      "ubuntu 22 04 settings power show battery percentage",
+      "gnome control center power show battery percentage 22 04",
+      "ubuntu 22 04 top bar show battery percentage",
+      "ubuntu show battery percentage gsettings command line",
+      "ubuntu 22 04 battery percentage desktop vs laptop vm"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/os/fe41f596-a71b-4c2f-9b2f-9dcd40b568c3",
+    "article_markdown": "OSTutorial/gemini/os/fe41f596-a71b-4c2f-9b2f-9dcd40b568c3/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/os/fe41f596-a71b-4c2f-9b2f-9dcd40b568c3/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/os/fe41f596-a71b-4c2f-9b2f-9dcd40b568c3/raw.json",
+    "meta_json": "OSTutorial/gemini/os/fe41f596-a71b-4c2f-9b2f-9dcd40b568c3/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/os/fe41f596-a71b-4c2f-9b2f-9dcd40b568c3/images/post_setup.png"
+  },
+  "task_sha256": "1b0d5628a504d32c9ada9d6a89cc88cb49afcdf60af83a8eeafc8a9b3b3a60e5"
+}

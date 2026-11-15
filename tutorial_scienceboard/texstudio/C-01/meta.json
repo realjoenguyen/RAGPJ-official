@@ -1,0 +1,15 @@
+{
+  "id": "C-01",
+  "category": "texstudio",
+  "instruction": "The depiction of one atom (one of C/O/N) counting in the article shown in TeXstudio is erroneous. Replace it with what you find in ChimeraX.",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/texstudio/C-01",
+    "article_markdown": "tutorial_scienceboard/texstudio/C-01/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb_35_v2",
+  "fetched_at_unix": 1791577236
+}

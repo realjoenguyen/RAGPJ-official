@@ -1,0 +1,15 @@
+{
+  "id": "A-07",
+  "category": "celestia",
+  "instruction": "Change star style to 'scaled discs' in Celestia.",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/celestia/A-07",
+    "article_markdown": "tutorial_scienceboard/celestia/A-07/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb",
+  "fetched_at_unix": 1791390434
+}

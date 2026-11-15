@@ -1,0 +1,15 @@
+{
+  "id": "B-11",
+  "category": "celestia",
+  "instruction": "Display a complete view of the sun and its eight planets with their orbits shown in Celestia.",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/celestia/B-11",
+    "article_markdown": "tutorial_scienceboard/celestia/B-11/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb",
+  "fetched_at_unix": 1791389944
+}

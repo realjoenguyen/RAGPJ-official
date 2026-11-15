@@ -1,0 +1,50 @@
+{
+  "id": "b3d4a89c-53f2-4d6b-8b6a-541fb5d205fa",
+  "category": "os",
+  "instruction": "I want to switch on the Bluetooth. Can you help me?",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189783,
+  "model": "gemini-3.8-flash",
+  "program": "os",
+  "version": "Ubuntu 22.04.3 LTS",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://help.ubuntu.com/lts/ubuntu-help/bluetooth-turn-on-off.html.en",
+    "meta_json": "OSTutorial/human/os/b3d4a89c-53f2-4d6b-8b6a-541fb5d205fa/meta.json",
+    "task_dir": "OSTutorial/human/os/b3d4a89c-53f2-4d6b-8b6a-541fb5d205fa"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "turn on bluetooth gnome system menu ubuntu 22 04",
+      "ubuntu 22 04 switch on bluetooth",
+      "ubuntu help bluetooth turn on off html en",
+      "ubuntu 22.04 quick settings bluetooth",
+      "ubuntu 22.04 top bar system menu bluetooth turn on",
+      "ubuntu 22 04 settings bluetooth switch on",
+      "bluetoothctl power on ubuntu",
+      "ubuntu turn on bluetooth command line rfkill"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/os/b3d4a89c-53f2-4d6b-8b6a-541fb5d205fa",
+    "article_markdown": "OSTutorial/gemini/os/b3d4a89c-53f2-4d6b-8b6a-541fb5d205fa/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/os/b3d4a89c-53f2-4d6b-8b6a-541fb5d205fa/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/os/b3d4a89c-53f2-4d6b-8b6a-541fb5d205fa/raw.json",
+    "meta_json": "OSTutorial/gemini/os/b3d4a89c-53f2-4d6b-8b6a-541fb5d205fa/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/os/b3d4a89c-53f2-4d6b-8b6a-541fb5d205fa/images/post_setup.png"
+  },
+  "task_sha256": "b8c744df7fa1f6d1c0d0251fee803c19c1ee4f74b08ab1afc4ebf6b3f23275da"
+}

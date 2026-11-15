@@ -1,0 +1,50 @@
+{
+  "id": "12086550-11c0-466b-b367-1d9e75b3910e",
+  "category": "chrome",
+  "instruction": "Computer, please navigate to the area in my browser settings where my passwords are stored. I want to check my login information for Etsy without revealing it just yet.",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189056,
+  "model": "gemini-3.8-flash",
+  "program": "chrome",
+  "version": "130.0.6723.58",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://support.google.com/chrome/answer/95606?co=GENIE.Platform%3DDesktop#zippy=%2Cshow-edit-delete-or-export-saved-passwords",
+    "meta_json": "OSTutorial/human/chrome/12086550-11c0-466b-b367-1d9e75b3910e/meta.json",
+    "task_dir": "OSTutorial/human/chrome/12086550-11c0-466b-b367-1d9e75b3910e"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "chrome open passwords keyboard shortcut ubuntu linux",
+      "chrome password manager chrome version 130 UI",
+      "chrome view password details without revealing password",
+      "chrome password manager url direct chrome settings",
+      "chrome navigate to password manager menu steps",
+      "chrome settings autofill and passwords passwords path",
+      "chrome password manager view etsy login details",
+      "chrome password manager search for website shortcut"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/chrome/12086550-11c0-466b-b367-1d9e75b3910e",
+    "article_markdown": "OSTutorial/gemini/chrome/12086550-11c0-466b-b367-1d9e75b3910e/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/chrome/12086550-11c0-466b-b367-1d9e75b3910e/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/chrome/12086550-11c0-466b-b367-1d9e75b3910e/raw.json",
+    "meta_json": "OSTutorial/gemini/chrome/12086550-11c0-466b-b367-1d9e75b3910e/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/chrome/12086550-11c0-466b-b367-1d9e75b3910e/images/post_setup.png"
+  },
+  "task_sha256": "5d11c631a535dd9bc8539fc4ca50ff0edce04c9222f9098bfa2a8e798fa98f20"
+}

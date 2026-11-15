@@ -1,0 +1,25 @@
+{
+  "id": "7a4deb26-d57d-4ea9-9a73-630f66a7b568",
+  "category": "gimp",
+  "source_type": "human_with_url",
+  "instruction": "Could you tone down the brightness of my photo?",
+  "url": "https://www.quora.com/How-do-I-edit-a-photo-in-GIMP",
+  "fetched_at_unix": 1770841100,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/gimp/7a4deb26-d57d-4ea9-9a73-630f66a7b568_could-you-tone-down-the-brightness-of-my-photo",
+    "article_markdown": "OSTutorial/human/gimp/7a4deb26-d57d-4ea9-9a73-630f66a7b568_could-you-tone-down-the-brightness-of-my-photo/article_markdown.md",
+    "raw_json": "OSTutorial/human/gimp/7a4deb26-d57d-4ea9-9a73-630f66a7b568_could-you-tone-down-the-brightness-of-my-photo/raw.json"
+  },
+  "images": {
+    "extracted_count": 47,
+    "downloaded_count": 0,
+    "failed_count": 47,
+    "reprocessed_at_unix": 1771738827
+  },
+  "task_sha256": "4c8a17ec49c533395066bcd3c7b2055018de3052702c0b53589a48559f80dfcf"
+}

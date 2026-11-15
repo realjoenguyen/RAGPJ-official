@@ -1,0 +1,4 @@
+-   **Navigate:** Click on **Slide 5** in the Slides pane on the left.
+-   **Select All:** Press `Ctrl + A` to select every object on that slide.
+-   **Set Color:** In the **Properties** sidebar on the right (under the "Character" section), click the **Font Color** icon.
+-   **Pick Yellow:** Choose the standard **Yellow** from the palette.

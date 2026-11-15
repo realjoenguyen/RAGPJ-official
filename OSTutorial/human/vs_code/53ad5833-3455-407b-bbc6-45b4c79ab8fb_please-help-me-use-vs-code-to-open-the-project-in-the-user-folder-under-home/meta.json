@@ -1,0 +1,25 @@
+{
+  "id": "53ad5833-3455-407b-bbc6-45b4c79ab8fb",
+  "category": "vs_code",
+  "source_type": "human_with_url",
+  "instruction": "Please help me use VS Code to open the \"project\" in the \"user\" folder under \"home\".",
+  "url": "https://code.visualstudio.com/docs/getstarted/getting-started",
+  "fetched_at_unix": 1770862139,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_batch_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/vs_code/53ad5833-3455-407b-bbc6-45b4c79ab8fb_please-help-me-use-vs-code-to-open-the-project-in-the-user-folder-under-home",
+    "article_markdown": "OSTutorial/human/vs_code/53ad5833-3455-407b-bbc6-45b4c79ab8fb_please-help-me-use-vs-code-to-open-the-project-in-the-user-folder-under-home/article_markdown.md",
+    "raw_json": "OSTutorial/human/vs_code/53ad5833-3455-407b-bbc6-45b4c79ab8fb_please-help-me-use-vs-code-to-open-the-project-in-the-user-folder-under-home/raw.json"
+  },
+  "images": {
+    "extracted_count": 35,
+    "downloaded_count": 0,
+    "failed_count": 35,
+    "reprocessed_at_unix": 1771738862
+  },
+  "task_sha256": "e75b0c6aa71a72b710d1dc1675c469d259c621f9013f5eb8787ae68f51266d18"
+}

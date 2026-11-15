@@ -1,0 +1,50 @@
+{
+  "id": "3f28fe4f-5d9d-4994-a456-efd78cfae1a3",
+  "category": "thunderbird",
+  "instruction": "Set up a plain text signature for my email account in Thunderbird. The first line is my name \"Anonym\" and the second line is my affiliation \"XYZ Lab\".",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189795,
+  "model": "gemini-3.8-flash",
+  "program": "thunderbird",
+  "version": "115.6.0",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://www.adsigner.com/user-manual/signatures/setup-email-client-thunderbird/#:~:text=is%20probably%20hidden.-,Right%20click%20on%20the%20empty%20space%20at%20the%20top%20of,signature%20from%20a%20file%20instead.",
+    "meta_json": "OSTutorial/human/thunderbird/3f28fe4f-5d9d-4994-a456-efd78cfae1a3/meta.json",
+    "task_dir": "OSTutorial/human/thunderbird/3f28fe4f-5d9d-4994-a456-efd78cfae1a3"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "thunderbird open account settings keyboard shortcut",
+      "thunderbird signatures official documentation mozilla",
+      "thunderbird 115 signatures account settings",
+      "thunderbird plain text signature signature text",
+      "thunderbird 115 account settings signature text box",
+      "thunderbird signature use html checkbox plain text",
+      "thunderbird right click account settings menu",
+      "thunderbird 115 supernova account settings signature"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/thunderbird/3f28fe4f-5d9d-4994-a456-efd78cfae1a3",
+    "article_markdown": "OSTutorial/gemini/thunderbird/3f28fe4f-5d9d-4994-a456-efd78cfae1a3/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/thunderbird/3f28fe4f-5d9d-4994-a456-efd78cfae1a3/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/thunderbird/3f28fe4f-5d9d-4994-a456-efd78cfae1a3/raw.json",
+    "meta_json": "OSTutorial/gemini/thunderbird/3f28fe4f-5d9d-4994-a456-efd78cfae1a3/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/thunderbird/3f28fe4f-5d9d-4994-a456-efd78cfae1a3/images/post_setup.png"
+  },
+  "task_sha256": "ac84beba357dda872935aadbe42500dc246d896b02d2c1c8956b9eeec7c64aa5"
+}

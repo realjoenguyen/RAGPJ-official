@@ -1,0 +1,25 @@
+{
+  "id": "5203d847-2572-4150-912a-03f062254390",
+  "category": "thunderbird",
+  "instruction": "Create Promotions folder and filter to auto-move emails with discount subject",
+  "url": "",
+  "fetched_at_unix": 1770841445,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/thunderbird/5203d847-2572-4150-912a-03f062254390",
+    "article_markdown": "OSTutorial/human/thunderbird/5203d847-2572-4150-912a-03f062254390/article_markdown.md",
+    "raw_json": "OSTutorial/human/thunderbird/5203d847-2572-4150-912a-03f062254390/raw.json"
+  },
+  "images": {
+    "extracted_count": 6,
+    "downloaded_count": 0,
+    "failed_count": 6,
+    "reprocessed_at_unix": 1771738820
+  },
+  "source_type": "ai_generated",
+  "urls": []
+}

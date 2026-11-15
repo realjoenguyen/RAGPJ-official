@@ -1,0 +1,26 @@
+{
+  "id": "2a729ded-3296-423d-aec4-7dd55ed5fbb3",
+  "category": "gimp",
+  "instruction": "Could you make the background of this image transparent for me?",
+  "url": "",
+  "fetched_at_unix": 1771737303,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_batch_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/gimp/2a729ded-3296-423d-aec4-7dd55ed5fbb3",
+    "article_markdown": "OSTutorial/human/gimp/2a729ded-3296-423d-aec4-7dd55ed5fbb3/article_markdown.md",
+    "raw_json": "OSTutorial/human/gimp/2a729ded-3296-423d-aec4-7dd55ed5fbb3/raw.json"
+  },
+  "images": {
+    "extracted_count": 28,
+    "downloaded_count": 0,
+    "failed_count": 28,
+    "reprocessed_at_unix": 1771738518
+  },
+  "source_type": "ai_generated",
+  "urls": [],
+  "task_sha256": "22bc032da03aff6ead809fc7a9c4792322c29a7578f6e407a04c8cc051ca9c23"
+}

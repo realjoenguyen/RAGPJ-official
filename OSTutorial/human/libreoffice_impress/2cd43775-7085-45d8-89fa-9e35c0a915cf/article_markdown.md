@@ -1,0 +1,7 @@
+-   Open LibreOffice Impress.
+-   Go to the top menu and select **Tools** > **Options** (on Mac, go to **LibreOffice** > **Preferences**).
+-   In the left-hand pane, click the expand icon (+) next to **Load/Save** and select **General**.
+-   Under the "Save" section on the right, check the box for **Save AutoRecovery information every**.
+-   Change the time to **3** minutes.
+-   _Optional:_ Check **Always create a backup copy** for extra safety.
+-   Click **Apply** and then **OK**.

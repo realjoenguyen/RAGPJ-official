@@ -1,0 +1,25 @@
+{
+  "id": "ec4e3f68-9ea4-4c18-a5c9-69f89d1178b3",
+  "category": "os",
+  "instruction": "Can you remove vim from favorite app in 'favorites'?",
+  "url": "https://help.ubuntu.com/stable/ubuntu-help/shell-apps-favorites.html.en",
+  "fetched_at_unix": 1770862102,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_batch_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/os/ec4e3f68-9ea4-4c18-a5c9-69f89d1178b3",
+    "article_markdown": "OSTutorial/human/os/ec4e3f68-9ea4-4c18-a5c9-69f89d1178b3/article_markdown.md",
+    "raw_json": "OSTutorial/human/os/ec4e3f68-9ea4-4c18-a5c9-69f89d1178b3/raw.json"
+  },
+  "images": {
+    "extracted_count": 0,
+    "downloaded_count": 0,
+    "failed_count": 0,
+    "reprocessed_at_unix": 1771738828
+  },
+  "source_type": "human_with_url",
+  "task_sha256": "626d623ca44466ed3223d63fad5c08848396eca92610743d0e710971a8a31059"
+}

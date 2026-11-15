@@ -1,0 +1,15 @@
+{
+  "id": "D-07",
+  "category": "lean",
+  "instruction": "theorem MT_4 [MeasureSpace Ω] [IsProbabilityMeasure (ℙ : Measure Ω)] (X : Ω → ℝ) {p : ℕ} {X : Ω → ℝ} (h₁ : p > 0) (h₂ : Integrable X) (h₃ : ∃ M : ℝ, 𝔼[fun ω => |X ω| ^ p] = M) : Tendsto (fun (x : ℝ) => (x ^ p) * (ℙ {ω : Ω | |X ω| > x}).toReal) atTop (𝓝 0) := by sorry",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/lean/D-07",
+    "article_markdown": "tutorial_scienceboard/lean/D-07/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb6",
+  "fetched_at_unix": 1791400092
+}

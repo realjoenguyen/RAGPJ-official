@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ component }} prompts: {{ task_id }}</title>
+    <style>
+        :root {
+            color-scheme: light;
+            --border: #d6dbe3;
+            --muted: #667085;
+            --bg: #f6f8fb;
+            --panel: #ffffff;
+            --code: #101828;
+        }
+
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            background: var(--bg);
+            color: #1f2937;
+        }
+
+        .container {
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 24px;
+        }
+
+        .topbar {
+            display: flex;
+            justify-content: space-between;
+            gap: 16px;
+            align-items: center;
+            margin-bottom: 18px;
+        }
+
+        .topbar a {
+            color: #175cd3;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        h1 {
+            margin: 0 0 6px;
+            font-size: 26px;
+            letter-spacing: 0;
+        }
+
+        .meta {
+            color: var(--muted);
+            font-size: 14px;
+            margin-bottom: 22px;
+        }
+
+        .prompt-section {
+            background: var(--panel);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            margin: 18px 0;
+            overflow: hidden;
+        }
+
+        .prompt-section h2 {
+            margin: 0;
+            padding: 12px 16px;
+            font-size: 15px;
+            background: #eef2f7;
+            border-bottom: 1px solid var(--border);
+            font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+            letter-spacing: 0;
+        }
+
+        .prompt-body {
+            padding: 16px;
+        }
+
+        pre {
+            margin: 0;
+            color: var(--code);
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+            font-size: 13px;
+            line-height: 1.45;
+        }
+
+        figure.prompt-screenshot {
+            margin: 14px 0;
+            padding: 12px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            background: #fbfcfe;
+        }
+
+        figure.prompt-screenshot img {
+            display: block;
+            max-width: 100%;
+            max-height: 760px;
+            border: 1px solid #c9d1dc;
+            border-radius: 6px;
+            background: #fff;
+        }
+
+        figcaption {
+            margin-top: 8px;
+            color: var(--muted);
+            font-size: 12px;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+            overflow-wrap: anywhere;
+        }
+
+        .raw-link {
+            color: #175cd3;
+            text-decoration: none;
+            font-weight: 600;
+            margin-left: 6px;
+        }
+
+        .raw-link:hover {
+            text-decoration: underline;
+        }
+
+        .missing-screenshot {
+            padding: 12px;
+            border: 1px dashed #b8c0cc;
+            border-radius: 6px;
+            color: var(--muted);
+            font-size: 13px;
+            background: #fff;
+        }
+
+        .prompt-response {
+            margin-top: 16px;
+            padding: 14px;
+            border: 1px solid #b7d5c4;
+            border-radius: 8px;
+            background: #f4fbf6;
+        }
+
+        .prompt-response-title {
+            margin-bottom: 8px;
+            color: #166534;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="topbar">
+            <a href="{{ task_detail_url }}">Back to task</a>
+            <a href="{{ raw_url }}">Raw text</a>
+        </div>
+        <h1>{{ component }} prompts</h1>
+        <div class="meta">
+            Task {{ task_type }}/{{ task_id }} | Source {{ prompt_bundle.path }} | {{ prompt_bundle.section_count }} section(s)
+        </div>
+
+        {% for section in prompt_view.sections %}
+        <section class="prompt-section">
+            <h2>{{ section.header }}</h2>
+            <div class="prompt-body">
+                {% for part in section.parts %}
+                {% if part.kind == 'text' %}
+                <pre>{{ part.text }}</pre>
+                {% elif part.kind == 'image' %}
+                <figure class="prompt-screenshot">
+                    {% if part.source == 'tutorial' and part.exists and part.tutorial_filename %}
+                    <img src="{{ url_for('task_tutorial_image', task_type=task_type, task_id=task_id, filename=part.tutorial_filename) }}"
+                        alt="{{ part.label }}" loading="lazy" decoding="async">
+                    <figcaption>{{ part.label }}</figcaption>
+                    {% elif part.path and part.exists %}
+                    <img src="{{ url_for('task_screenshot', task_type=task_type, task_id=task_id, filename=part.path, action_space=action_space, observation_type=observation_type, model_name=model_name, run_id=run_id, max_pixels=part.get('max_pixels'), resize_factor=part.get('resize_factor')) }}"
+                        alt="{{ part.label }}" loading="lazy" decoding="async">
+                    <figcaption>{{ part.label }} | {{ part.path }}{% if part.get('max_pixels') %} | model input: resized to ≤{{ part.max_pixels }} px
+                        <a class="raw-link" href="{{ url_for('task_screenshot', task_type=task_type, task_id=task_id, filename=part.path, action_space=action_space, observation_type=observation_type, model_name=model_name, run_id=run_id) }}" target="_blank" rel="noopener">[view raw]</a>
+                        {% endif %}</figcaption>
+                    {% elif part.path %}
+                    <div class="missing-screenshot">{{ part.label }} not found: {{ part.path }}</div>
+                    {% else %}
+                    <div class="missing-screenshot">{{ part.label }} unavailable for this prompt placeholder.</div>
+                    {% endif %}
+                </figure>
+                {% endif %}
+                {% endfor %}
+                {% if section.response %}
+                <div class="prompt-response">
+                    <div class="prompt-response-title">{{ section.response.title }}</div>
+                    <pre>{{ section.response.text }}</pre>
+                </div>
+                {% endif %}
+            </div>
+        </section>
+        {% endfor %}
+    </div>
+</body>
+
+</html>

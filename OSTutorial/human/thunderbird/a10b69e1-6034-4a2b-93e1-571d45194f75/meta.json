@@ -1,0 +1,25 @@
+{
+  "id": "a10b69e1-6034-4a2b-93e1-571d45194f75",
+  "category": "thunderbird",
+  "instruction": "Create two local folders in Thunderbird for me: COMPANY and UNIVERSITY.",
+  "url": "https://support.mozilla.org/bm/questions/1027435",
+  "fetched_at_unix": 1770841467,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/thunderbird/a10b69e1-6034-4a2b-93e1-571d45194f75",
+    "article_markdown": "OSTutorial/human/thunderbird/a10b69e1-6034-4a2b-93e1-571d45194f75/article_markdown.md",
+    "raw_json": "OSTutorial/human/thunderbird/a10b69e1-6034-4a2b-93e1-571d45194f75/raw.json"
+  },
+  "images": {
+    "extracted_count": 2,
+    "downloaded_count": 0,
+    "failed_count": 2,
+    "reprocessed_at_unix": 1771738820
+  },
+  "source_type": "human_with_url",
+  "task_sha256": "446b37e85d05d45e1263fbc226cb3d06cb3e70d77d1b52faba2dd97d37ae5f02"
+}

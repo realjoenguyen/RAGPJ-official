@@ -1,0 +1,14 @@
+{
+  "downloaded": [
+    {
+      "url": "https://code.visualstudio.com/assets/docs/editing/workspaces/multi-root-workspaces/add-root-folder.png",
+      "path": "OSTutorial/human/vs_code/6ed0a554-cbee-4b44-84ea-fd6c042f4fe1/images/add-root-folder.png"
+    },
+    {
+      "url": "https://code.visualstudio.com/assets/docs/editing/workspaces/multi-root-workspaces/explorer-context.png",
+      "path": "OSTutorial/human/vs_code/6ed0a554-cbee-4b44-84ea-fd6c042f4fe1/images/explorer-context.png"
+    }
+  ],
+  "failed": [],
+  "extracted_count": 2
+}

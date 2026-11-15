@@ -1,0 +1,50 @@
+{
+  "id": "72b810ef-4156-4d09-8f08-a0cf57e7cefe",
+  "category": "libreoffice_writer",
+  "instruction": "I am peer-reviewing my friend's course outline. I think the last paragraph is redundant so I want to add strike-through on words in the last paragraph. Can you do this for me?",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189071,
+  "model": "gemini-3.8-flash",
+  "program": "libreoffice_writer",
+  "version": "7.3.7.2",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://superuser.com/questions/657792/libreoffice-writer-how-to-apply-strikethrough-text-formatting",
+    "meta_json": "OSTutorial/human/libreoffice_writer/72b810ef-4156-4d09-8f08-a0cf57e7cefe/meta.json",
+    "task_dir": "OSTutorial/human/libreoffice_writer/72b810ef-4156-4d09-8f08-a0cf57e7cefe"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "libreoffice writer strikethrough shortcut key ubuntu",
+      "libreoffice writer select paragraph shortcut",
+      "libreoffice writer strikethrough menu format text",
+      "libreoffice writer strikethrough shortcut",
+      "libreoffice writer strikethrough toolbar button",
+      "libreoffice writer format text strikethrough",
+      "libreoffice 7.3 strikethrough keyboard shortcut linux",
+      "libreoffice writer character dialog strikethrough"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/libreoffice_writer/72b810ef-4156-4d09-8f08-a0cf57e7cefe",
+    "article_markdown": "OSTutorial/gemini/libreoffice_writer/72b810ef-4156-4d09-8f08-a0cf57e7cefe/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/libreoffice_writer/72b810ef-4156-4d09-8f08-a0cf57e7cefe/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/libreoffice_writer/72b810ef-4156-4d09-8f08-a0cf57e7cefe/raw.json",
+    "meta_json": "OSTutorial/gemini/libreoffice_writer/72b810ef-4156-4d09-8f08-a0cf57e7cefe/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/libreoffice_writer/72b810ef-4156-4d09-8f08-a0cf57e7cefe/images/post_setup.png"
+  },
+  "task_sha256": "7fb0223e5b3ed3e516dcd1ec4ea820b0f2fcfdd5ef17f5c37096a9c9965c0efe"
+}

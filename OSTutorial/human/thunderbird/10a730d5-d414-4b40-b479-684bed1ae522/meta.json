@@ -1,0 +1,28 @@
+{
+  "id": "10a730d5-d414-4b40-b479-684bed1ae522",
+  "category": "thunderbird",
+  "instruction": "Considering I work late into the night and use Thunderbird frequently, I find that a full dark mode would be easier on my eyes during those hours. Can you help me enable a complete dark mode in Thunderbird?",
+  "url": "https://superuser.com/questions/1757333/how-can-i-view-thunderbird-in-full-dark-mode",
+  "fetched_at_unix": 1770841457,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/thunderbird/10a730d5-d414-4b40-b479-684bed1ae522",
+    "article_markdown": "OSTutorial/human/thunderbird/10a730d5-d414-4b40-b479-684bed1ae522/article_markdown.md",
+    "raw_json": "OSTutorial/human/thunderbird/10a730d5-d414-4b40-b479-684bed1ae522/raw.json"
+  },
+  "images": {
+    "extracted_count": 1,
+    "downloaded_count": 0,
+    "failed_count": 1,
+    "reprocessed_at_unix": 1771738819
+  },
+  "source_type": "human_with_url",
+  "urls": [
+    "https://superuser.com/questions/1757333/how-can-i-view-thunderbird-in-full-dark-mode"
+  ],
+  "task_sha256": "8ce653e4f6411a2eb4c1f8e5e56d6d0f1a7a0d757cc88bd7314fb7e0d552c28d"
+}

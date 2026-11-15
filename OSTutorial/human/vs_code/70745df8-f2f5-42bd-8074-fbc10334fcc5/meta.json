@@ -1,0 +1,25 @@
+{
+  "id": "70745df8-f2f5-42bd-8074-fbc10334fcc5",
+  "category": "vs_code",
+  "instruction": "Please help me open the autosave feature of VS Code and delay AutoSave operations for 500 milliseconds in the VS Code setting.",
+  "url": "https://code.visualstudio.com/docs/editing/codebasics",
+  "fetched_at_unix": 1770862136,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_batch_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/vs_code/70745df8-f2f5-42bd-8074-fbc10334fcc5",
+    "article_markdown": "OSTutorial/human/vs_code/70745df8-f2f5-42bd-8074-fbc10334fcc5/article_markdown.md",
+    "raw_json": "OSTutorial/human/vs_code/70745df8-f2f5-42bd-8074-fbc10334fcc5/raw.json"
+  },
+  "images": {
+    "extracted_count": 26,
+    "downloaded_count": 0,
+    "failed_count": 26,
+    "reprocessed_at_unix": 1771738865
+  },
+  "source_type": "human_with_url",
+  "task_sha256": "09a375329d5a4825b88422220fb20e936f727ad6b2d12ddc7b1653302440fd3b"
+}

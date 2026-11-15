@@ -1,0 +1,50 @@
+{
+  "id": "455d3c66-7dc6-4537-a39a-36d3e9119df7",
+  "category": "libreoffice_impress",
+  "instruction": "Could you help me export an Impress file to a .png image file and save it as res.png on the Desktop? Follow the default export setting is fine.",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189731,
+  "model": "gemini-3.8-flash",
+  "program": "libreoffice_impress",
+  "version": "7.3.7.2",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://books.libreoffice.org/en/IG76/IG7610-SlideShowsPrintEmailExport.html#toc31",
+    "meta_json": "OSTutorial/human/libreoffice_impress/455d3c66-7dc6-4537-a39a-36d3e9119df7/meta.json",
+    "task_dir": "OSTutorial/human/libreoffice_impress/455d3c66-7dc6-4537-a39a-36d3e9119df7"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "libreoffice impress export png dialog box ok save",
+      "libreoffice impress export as image ubuntu",
+      "libreoffice impress export to png steps documentation",
+      "\"libreoffice impress\" export slide to png",
+      "\"libreoffice impress\" file export dialog png options",
+      "libreoffice impress export shortcut key",
+      "libreoffice impress export menu path",
+      "libreoffice impress export options dialog png default settings"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/libreoffice_impress/455d3c66-7dc6-4537-a39a-36d3e9119df7",
+    "article_markdown": "OSTutorial/gemini/libreoffice_impress/455d3c66-7dc6-4537-a39a-36d3e9119df7/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/libreoffice_impress/455d3c66-7dc6-4537-a39a-36d3e9119df7/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/libreoffice_impress/455d3c66-7dc6-4537-a39a-36d3e9119df7/raw.json",
+    "meta_json": "OSTutorial/gemini/libreoffice_impress/455d3c66-7dc6-4537-a39a-36d3e9119df7/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/libreoffice_impress/455d3c66-7dc6-4537-a39a-36d3e9119df7/images/post_setup.png"
+  },
+  "task_sha256": "e0045518ac6c12f7f4558cfb9a706105e642f7bc5efbcf0174e8142bda2abb67"
+}

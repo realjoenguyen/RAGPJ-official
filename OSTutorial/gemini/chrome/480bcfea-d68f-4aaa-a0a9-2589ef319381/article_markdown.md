@@ -1,0 +1,1 @@
+Infeasible. In Google Chrome version 130.0.6723.58, the experimental flags (including "Chrome Refresh 2023" and "Chrome WebUI Refresh 2023") and command-line switches that previously allowed reverting to the classic interface have been permanently removed from Chromium. The 2023 UI refresh is permanently integrated and cannot be disabled within this version.

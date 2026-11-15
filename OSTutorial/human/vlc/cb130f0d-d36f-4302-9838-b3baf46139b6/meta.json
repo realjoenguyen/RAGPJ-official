@@ -1,0 +1,26 @@
+{
+  "id": "cb130f0d-d36f-4302-9838-b3baf46139b6",
+  "category": "vlc",
+  "instruction": "Automatically adjust the brightness and contrast of this video to match my room's lighting.",
+  "url": "",
+  "fetched_at_unix": 1770841493,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/vlc/cb130f0d-d36f-4302-9838-b3baf46139b6",
+    "article_markdown": "OSTutorial/human/vlc/cb130f0d-d36f-4302-9838-b3baf46139b6/article_markdown.md",
+    "raw_json": "OSTutorial/human/vlc/cb130f0d-d36f-4302-9838-b3baf46139b6/raw.json"
+  },
+  "images": {
+    "extracted_count": 17,
+    "downloaded_count": 0,
+    "failed_count": 17,
+    "reprocessed_at_unix": 1771738825
+  },
+  "source_type": "ai_generated",
+  "urls": [],
+  "task_sha256": "6052bb5a054929deb1cd21df2b271cc082f4b30d4098c6276443054118ea3f31"
+}

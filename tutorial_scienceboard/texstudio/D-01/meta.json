@@ -1,0 +1,15 @@
+{
+  "id": "D-01",
+  "category": "texstudio",
+  "instruction": "Read the document and submit your answer: the value of BB(4).",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/texstudio/D-01",
+    "article_markdown": "tutorial_scienceboard/texstudio/D-01/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb_35_v2",
+  "fetched_at_unix": 1791577285
+}

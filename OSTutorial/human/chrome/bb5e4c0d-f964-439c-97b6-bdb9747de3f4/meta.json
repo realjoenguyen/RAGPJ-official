@@ -1,0 +1,25 @@
+{
+  "id": "bb5e4c0d-f964-439c-97b6-bdb9747de3f4",
+  "category": "chrome",
+  "instruction": "Can you make Bing the main search engine when I look stuff up on the internet?",
+  "url": "https://support.google.com/chrome/answer/95426?sjid=16867045591165135686-AP",
+  "fetched_at_unix": 1770841082,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/chrome/bb5e4c0d-f964-439c-97b6-bdb9747de3f4",
+    "article_markdown": "OSTutorial/human/chrome/bb5e4c0d-f964-439c-97b6-bdb9747de3f4/article_markdown.md",
+    "raw_json": "OSTutorial/human/chrome/bb5e4c0d-f964-439c-97b6-bdb9747de3f4/raw.json"
+  },
+  "images": {
+    "extracted_count": 12,
+    "downloaded_count": 0,
+    "failed_count": 12,
+    "reprocessed_at_unix": 1771738840
+  },
+  "source_type": "human_with_url",
+  "task_sha256": "e4e249a61488f662db9d95166e28ff0b7ca52028c73cd2298f78c2782764e395"
+}

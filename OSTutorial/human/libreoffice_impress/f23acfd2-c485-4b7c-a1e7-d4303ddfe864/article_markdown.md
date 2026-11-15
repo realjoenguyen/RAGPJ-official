@@ -1,0 +1,1 @@
+Click in the text box where you want your bulleted list. In the menu click `Format > Lists > Bulleted List`, there are more options in the sidebar under Properties > List.

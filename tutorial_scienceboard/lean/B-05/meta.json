@@ -1,0 +1,15 @@
+{
+  "id": "B-05",
+  "category": "lean",
+  "instruction": "theorem AA_1 [Group G] [IsCyclic G] (N : Subgroup G) [Pow (G ⧸ N) ℤ] : IsCyclic (G ⧸ N) := by sorry",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/lean/B-05",
+    "article_markdown": "tutorial_scienceboard/lean/B-05/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb_human",
+  "fetched_at_unix": 1791575601
+}

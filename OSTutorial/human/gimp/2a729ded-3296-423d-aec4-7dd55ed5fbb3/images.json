@@ -1,0 +1,71 @@
+{
+  "downloaded": [
+    {
+      "url": "https://i.sstatic.net/9VdOM.jpg",
+      "path": "OSTutorial/human/gimp/2a729ded-3296-423d-aec4-7dd55ed5fbb3/images/9VdOM.jpg"
+    },
+    {
+      "url": "https://i.sstatic.net/j7ByG.png",
+      "path": "OSTutorial/human/gimp/2a729ded-3296-423d-aec4-7dd55ed5fbb3/images/j7ByG.png"
+    },
+    {
+      "url": "https://i.sstatic.net/rWBMX.png",
+      "path": "OSTutorial/human/gimp/2a729ded-3296-423d-aec4-7dd55ed5fbb3/images/rWBMX.png"
+    },
+    {
+      "url": "https://i.sstatic.net/CC2xJ.png",
+      "path": "OSTutorial/human/gimp/2a729ded-3296-423d-aec4-7dd55ed5fbb3/images/CC2xJ.png"
+    },
+    {
+      "url": "https://i.sstatic.net/hQhAG.png",
+      "path": "OSTutorial/human/gimp/2a729ded-3296-423d-aec4-7dd55ed5fbb3/images/hQhAG.png"
+    },
+    {
+      "url": "https://i.sstatic.net/I8ili.png",
+      "path": "OSTutorial/human/gimp/2a729ded-3296-423d-aec4-7dd55ed5fbb3/images/I8ili.png"
+    },
+    {
+      "url": "https://i.sstatic.net/b3wu7.png",
+      "path": "OSTutorial/human/gimp/2a729ded-3296-423d-aec4-7dd55ed5fbb3/images/b3wu7.png"
+    },
+    {
+      "url": "https://i.sstatic.net/FQSoi.png",
+      "path": "OSTutorial/human/gimp/2a729ded-3296-423d-aec4-7dd55ed5fbb3/images/FQSoi.png"
+    },
+    {
+      "url": "https://i.sstatic.net/UKUAx.png",
+      "path": "OSTutorial/human/gimp/2a729ded-3296-423d-aec4-7dd55ed5fbb3/images/UKUAx.png"
+    }
+  ],
+  "failed": [
+    "https://www.wikihow.com/images/-crop-100-100-100px-CommunityAvatar4.png",
+    "https://www.wikihow.com/images/-crop-100-100-100px-Jack-Lloyd.png",
+    "https://www.wikihow.com/images/-crop-104-104-104px-CommunityAvatar2.png",
+    "https://www.wikihow.com/images/Android7expandmore.png",
+    "https://www.wikihow.com/images/image_45.jpg",
+    "https://www.wikihow.com/images/v4-459px-Make-a-Transparent-Image-Using-Gimp-Step-11-Version-2.jpg",
+    "https://www.wikihow.com/images/v4-459px-Make-a-Transparent-Image-Using-Gimp-Step-23.jpg",
+    "https://www.wikihow.com/images/v4-460px-Make-a-Transparent-Image-Using-Gimp-Step-1-Version-5.jpg",
+    "https://www.wikihow.com/images/v4-460px-Make-a-Transparent-Image-Using-Gimp-Step-10-Version-2.jpg",
+    "https://www.wikihow.com/images/v4-460px-Make-a-Transparent-Image-Using-Gimp-Step-12.jpg",
+    "https://www.wikihow.com/images/v4-460px-Make-a-Transparent-Image-Using-Gimp-Step-13.jpg",
+    "https://www.wikihow.com/images/v4-460px-Make-a-Transparent-Image-Using-Gimp-Step-14.jpg",
+    "https://www.wikihow.com/images/v4-460px-Make-a-Transparent-Image-Using-Gimp-Step-15.jpg",
+    "https://www.wikihow.com/images/v4-460px-Make-a-Transparent-Image-Using-Gimp-Step-16.jpg",
+    "https://www.wikihow.com/images/v4-460px-Make-a-Transparent-Image-Using-Gimp-Step-17.jpg",
+    "https://www.wikihow.com/images/v4-460px-Make-a-Transparent-Image-Using-Gimp-Step-18.jpg",
+    "https://www.wikihow.com/images/v4-460px-Make-a-Transparent-Image-Using-Gimp-Step-19.jpg",
+    "https://www.wikihow.com/images/v4-460px-Make-a-Transparent-Image-Using-Gimp-Step-2-Version-5.jpg",
+    "https://www.wikihow.com/images/v4-460px-Make-a-Transparent-Image-Using-Gimp-Step-20.jpg",
+    "https://www.wikihow.com/images/v4-460px-Make-a-Transparent-Image-Using-Gimp-Step-21.jpg",
+    "https://www.wikihow.com/images/v4-460px-Make-a-Transparent-Image-Using-Gimp-Step-22.jpg",
+    "https://www.wikihow.com/images/v4-460px-Make-a-Transparent-Image-Using-Gimp-Step-3-Version-5.jpg",
+    "https://www.wikihow.com/images/v4-460px-Make-a-Transparent-Image-Using-Gimp-Step-4-Version-5.jpg",
+    "https://www.wikihow.com/images/v4-460px-Make-a-Transparent-Image-Using-Gimp-Step-5-Version-5.jpg",
+    "https://www.wikihow.com/images/v4-460px-Make-a-Transparent-Image-Using-Gimp-Step-6-Version-4.jpg",
+    "https://www.wikihow.com/images/v4-460px-Make-a-Transparent-Image-Using-Gimp-Step-7-Version-4.jpg",
+    "https://www.wikihow.com/images/v4-460px-Make-a-Transparent-Image-Using-Gimp-Step-8-Version-4.jpg",
+    "https://www.wikihow.com/images/v4-460px-Make-a-Transparent-Image-Using-Gimp-Step-9-Version-2.jpg"
+  ],
+  "extracted_count": 0
+}

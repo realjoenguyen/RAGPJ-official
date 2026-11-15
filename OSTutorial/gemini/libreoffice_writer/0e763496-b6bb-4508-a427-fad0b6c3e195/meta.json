@@ -1,0 +1,50 @@
+{
+  "id": "0e763496-b6bb-4508-a427-fad0b6c3e195",
+  "category": "libreoffice_writer",
+  "instruction": "Change the font to \"Times New Roman\" throughout the text.",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189067,
+  "model": "gemini-3.8-flash",
+  "program": "libreoffice_writer",
+  "version": "7.3.7.2",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://ask.libreoffice.org/t/how-do-i-change-the-font-for-the-whole-document-in-writer/9220/2",
+    "meta_json": "OSTutorial/human/libreoffice_writer/0e763496-b6bb-4508-a427-fad0b6c3e195/meta.json",
+    "task_dir": "OSTutorial/human/libreoffice_writer/0e763496-b6bb-4508-a427-fad0b6c3e195"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "LibreOffice Writer Character dialog font change",
+      "LibreOffice Writer change basic fonts Western document",
+      "LibreOffice Writer select all text keyboard shortcut",
+      "LibreOffice Writer change font throughout document",
+      "LibreOffice Writer font name box toolbar",
+      "LibreOffice Writer Tools Options LibreOffice Writer Basic Fonts",
+      "LibreOffice Writer change default font style paragraph style",
+      "LibreOffice Writer select all Edit menu"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/libreoffice_writer/0e763496-b6bb-4508-a427-fad0b6c3e195",
+    "article_markdown": "OSTutorial/gemini/libreoffice_writer/0e763496-b6bb-4508-a427-fad0b6c3e195/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/libreoffice_writer/0e763496-b6bb-4508-a427-fad0b6c3e195/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/libreoffice_writer/0e763496-b6bb-4508-a427-fad0b6c3e195/raw.json",
+    "meta_json": "OSTutorial/gemini/libreoffice_writer/0e763496-b6bb-4508-a427-fad0b6c3e195/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/libreoffice_writer/0e763496-b6bb-4508-a427-fad0b6c3e195/images/post_setup.png"
+  },
+  "task_sha256": "0df78fe78f4fdf122da63f1ec8e0b173f5b881824443995e5e112b2e530fe67e"
+}

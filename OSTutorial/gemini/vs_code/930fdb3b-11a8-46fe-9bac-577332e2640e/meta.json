@@ -1,0 +1,50 @@
+{
+  "id": "930fdb3b-11a8-46fe-9bac-577332e2640e",
+  "category": "vs_code",
+  "instruction": "Please help me create a shortcut \"ctrl+j\" to move cursor focus from terminal to editor in VS Code.",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189823,
+  "model": "gemini-3.8-flash",
+  "program": "vs_code",
+  "version": "1.85.1",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://superuser.com/questions/1270103/how-to-switch-the-cursor-between-terminal-and-code-in-vscode",
+    "meta_json": "OSTutorial/human/vs_code/930fdb3b-11a8-46fe-9bac-577332e2640e/meta.json",
+    "task_dir": "OSTutorial/human/vs_code/930fdb3b-11a8-46fe-9bac-577332e2640e"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "vscode terminal.focus when clause terminalFocus",
+      "vscode command focus first editor group keybindings json",
+      "vscode switch focus between terminal and editor superuser 1270103",
+      "vscode workbench action focusActiveEditorGroup terminal.focus",
+      "vscode focus editor from terminal shortcut",
+      "vscode open keyboard shortcuts json command palette",
+      "vscode default shortcut ctrl j toggle panel",
+      "vscode keybindings json terminal focus editor ctrl j"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/vs_code/930fdb3b-11a8-46fe-9bac-577332e2640e",
+    "article_markdown": "OSTutorial/gemini/vs_code/930fdb3b-11a8-46fe-9bac-577332e2640e/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/vs_code/930fdb3b-11a8-46fe-9bac-577332e2640e/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/vs_code/930fdb3b-11a8-46fe-9bac-577332e2640e/raw.json",
+    "meta_json": "OSTutorial/gemini/vs_code/930fdb3b-11a8-46fe-9bac-577332e2640e/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/vs_code/930fdb3b-11a8-46fe-9bac-577332e2640e/images/post_setup.png"
+  },
+  "task_sha256": "3e85edfd13475bb2abba7f66e9114436591ba8a6c9281148c6d94e132744bea6"
+}

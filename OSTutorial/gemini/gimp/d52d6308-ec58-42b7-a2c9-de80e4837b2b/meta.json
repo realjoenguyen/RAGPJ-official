@@ -1,0 +1,66 @@
+{
+  "id": "d52d6308-ec58-42b7-a2c9-de80e4837b2b",
+  "category": "gimp",
+  "instruction": "Could you help me remove the dock on the left side of the screen in the GIMP?",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189067,
+  "model": "gemini-3.8-flash",
+  "program": "gimp",
+  "version": "2.10.30",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://askubuntu.com/questions/604047/gimp-i-cant-find-any-of-the-controls-or-toolbars-that-i-used-to-be-able-to-see#:~:text=1%20Answer&text=Open%20GIMP%20and%20the%20from",
+    "meta_json": "OSTutorial/human/gimp/d52d6308-ec58-42b7-a2c9-de80e4837b2b/meta.json",
+    "task_dir": "OSTutorial/human/gimp/d52d6308-ec58-42b7-a2c9-de80e4837b2b"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 24,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "gimp close toolbox dock single window mode",
+      "gimp remove dock on left side",
+      "\"https://superuser.com/questions/1447106/how-to-get-rid-of-the-gimp-tool-options-box\"",
+      "superuser 1447106 how to get rid of the gimp tool options box",
+      "gimp \"windows\" menu close dock",
+      "gimp hide docks shortcut tab",
+      "gimp remove left dock toolbox tool options",
+      "gimp 2.10 close dockable dialog tab tool options",
+      "gimp close dock left side toolbox",
+      "\"remove the dock on the left side\" gimp",
+      "\"1447106\" \"tool options\"",
+      "\"It is always on top and hides the Gimp file menu among others\"",
+      "osworld \"remove the dock on the left side of the screen in the GIMP\"",
+      "\"Could you help me remove the dock on the left side of the screen in the GIMP?\" test",
+      "\"d52d6308-ec58-42b7-a2c9-de80e4837b2b\"",
+      "\"Could you help me remove the dock on the left side of the screen in the GIMP?\" evaluation",
+      "\"d52d6308-ec58-42b7-a2c9-de80e4837b2b\" evaluation_examples",
+      "\"d52d6308-ec58-42b7-a2c9-de80e4837b2b.json\"",
+      "\"d52d6308-ec58-42b7-a2c9-de80e4837b2b\" github",
+      "site:github.com/xlang-ai/OSWorld \"d52d6308-ec58-42b7-a2c9-de80e4837b2b\"",
+      "site:github.com \"d52d6308-ec58-42b7-a2c9-de80e4837b2b\"",
+      "\"d52d6308-ec58-42b7-a2c9-de80e4837b2b\" \"evaluator\"",
+      "\"d52d6308-ec58-42b7-a2c9-de80e4837b2b\" \"action\"",
+      "\"d52d6308-ec58-42b7-a2c9-de80e4837b2b\" \"Windows\""
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/gimp/d52d6308-ec58-42b7-a2c9-de80e4837b2b",
+    "article_markdown": "OSTutorial/gemini/gimp/d52d6308-ec58-42b7-a2c9-de80e4837b2b/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/gimp/d52d6308-ec58-42b7-a2c9-de80e4837b2b/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/gimp/d52d6308-ec58-42b7-a2c9-de80e4837b2b/raw.json",
+    "meta_json": "OSTutorial/gemini/gimp/d52d6308-ec58-42b7-a2c9-de80e4837b2b/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/gimp/d52d6308-ec58-42b7-a2c9-de80e4837b2b/images/post_setup.png"
+  },
+  "task_sha256": "3cce3173f4443f97cbd8757eb466b76288f91f0ca476ee1c101622da93a58304"
+}

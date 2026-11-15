@@ -1,0 +1,50 @@
+{
+  "id": "10a730d5-d414-4b40-b479-684bed1ae522",
+  "category": "thunderbird",
+  "instruction": "Considering I work late into the night and use Thunderbird frequently, I find that a full dark mode would be easier on my eyes during those hours. Can you help me enable a complete dark mode in Thunderbird?",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189792,
+  "model": "gemini-3.8-flash",
+  "program": "thunderbird",
+  "version": "115.6.0",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://superuser.com/questions/1757333/how-can-i-view-thunderbird-in-full-dark-mode",
+    "meta_json": "OSTutorial/human/thunderbird/10a730d5-d414-4b40-b479-684bed1ae522/meta.json",
+    "task_dir": "OSTutorial/human/thunderbird/10a730d5-d414-4b40-b479-684bed1ae522"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "thunderbird 115 enable dark mode theme",
+      "superuser 1757333 how can i view thunderbird in full dark mode",
+      "thunderbird full dark mode email body superuser",
+      "thunderbird 115 dark theme settings addons themes",
+      "thunderbird Tools Add-ons and Themes",
+      "thunderbird 115 settings Add-ons and Themes",
+      "thunderbird 115 dark mode AppMenu Tools Add-ons and Themes",
+      "thunderbird change theme dark mode step by step"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/thunderbird/10a730d5-d414-4b40-b479-684bed1ae522",
+    "article_markdown": "OSTutorial/gemini/thunderbird/10a730d5-d414-4b40-b479-684bed1ae522/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/thunderbird/10a730d5-d414-4b40-b479-684bed1ae522/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/thunderbird/10a730d5-d414-4b40-b479-684bed1ae522/raw.json",
+    "meta_json": "OSTutorial/gemini/thunderbird/10a730d5-d414-4b40-b479-684bed1ae522/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/thunderbird/10a730d5-d414-4b40-b479-684bed1ae522/images/post_setup.png"
+  },
+  "task_sha256": "8ce653e4f6411a2eb4c1f8e5e56d6d0f1a7a0d757cc88bd7314fb7e0d552c28d"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "D-06",
+  "category": "lean",
+  "instruction": "theorem MT_3 {a b : ℝ} {μ : Measure <| Icc a b} (f_ : ℕ → Icc a b → ℝ) (f : Icc a b → ℝ) (g : ℝ → ℝ) (h₁ : TendstoInMeasure μ f_ atTop f) (h₂ : ∃ M : ℝ, ∀ x : Icc a b, |f x| < M) (h₃ : ContinuousOn g univ) : TendstoInMeasure μ (fun n => g ∘ (f_ n)) atTop (g ∘ f) := by sorry",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/lean/D-06",
+    "article_markdown": "tutorial_scienceboard/lean/D-06/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb4",
+  "fetched_at_unix": 1791398795
+}

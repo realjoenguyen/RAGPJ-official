@@ -1,0 +1,11 @@
+{
+  "id": "48d05431-6cd5-4e76-82eb-12b60d823f7d",
+  "category": "multi_apps",
+  "urls": [
+    "https://www.anaconda.com/docs/getting-started/miniconda/install.md"
+  ],
+  "url": "https://www.anaconda.com/docs/getting-started/miniconda/install.md",
+  "source_type": "human_with_url",
+  "fetched_at_unix": 1773535248,
+  "task_sha256": "3175a7f9b573ee0c1190577338234643f6d6773060fe7472c43a82ac232b97b0"
+}

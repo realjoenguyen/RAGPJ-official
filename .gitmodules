@@ -1,0 +1,9 @@
+[submodule "benchmarks/OSWorld_OG"]
+	path = benchmarks/OSWorld_OG
+	url = https://github.com/xlang-ai/OSWorld.git
+[submodule "benchmarks/ScienceBoard_OG"]
+	path = benchmarks/ScienceBoard_OG
+	url = https://github.com/OS-Copilot/ScienceBoard.git
+[submodule "benchmarks/WebDreamer_OG"]
+	path = benchmarks/WebDreamer_OG
+	url = https://github.com/OSU-NLP-Group/WebDreamer.git

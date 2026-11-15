@@ -1,0 +1,5 @@
+Change the alignment of default text area in relation to its position on a master slide or the alignment between a default text area and other objects on a master slide using one of the following methods. See Chapter 5, Managing Graphic Objects for more information on changing alignment of default text areas.
+-   Go to Format > Align on the Menu bar and select the type of alignment from the options available in the context menu.
+-   Right-click on the object and select Align from the context menu, then select the type of alignment from the options available in the context menu.
+-   Click on the downward triangle ▼ to the right of Align on the Line and Filling toolbar and select the type of alignment from the options available.
+-   Select the required alignment tool in the Position and Size section on the Properties deck on the Sidebar ([Figure 12](https://books.libreoffice.org/en/IG70/IG7002-SlideMastersStylesTemplates.html#seqrefFigure11)).

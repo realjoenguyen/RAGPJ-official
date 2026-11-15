@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>OSWorld Monitor</title>
+    <link rel="icon" href="{{ url_for('static', filename='favicon.png', v=asset_version) }}" type="image/x-icon">
+    <link rel="shortcut icon" href="{{ url_for('static', filename='favicon.png', v=asset_version) }}" type="image/x-icon">
+    <link rel="apple-touch-icon" href="{{ url_for('static', filename='favicon.png', v=asset_version) }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"></noscript>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css', v=asset_version) }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css', v=asset_version) }}">
+</head>
+
+<body>
+    <div class="layout-container">
+        <!-- Floating Config Button and Sidebar -->
+        <div class="config-sidebar" id="config-sidebar">
+            <div class="config-sidebar-resize-handle" id="sidebar-resize-handle"></div>
+            <div class="config-toggle-btn">
+                <i class="fas fa-cogs"></i>
+            </div>
+            <div class="config-panel">
+                <div class="config-header">
+                    <i class="fas fa-cogs"></i>
+                    <span>Configuration</span>
+                </div>
+                <div class="config-content">
+                    <div class="config-selector">
+                        <div class="selector-item" style="margin-bottom: 10px;">
+                            <label>Jump to Run:</label>
+                            <div style="display: flex; gap: 4px;">
+                                <input id="run-search-input" type="text" placeholder="run_id (e.g. 2026_03_29@...)" style="flex: 1; padding: 6px 8px; background: #1e1e1e; color: #eee; border: 1px solid #444; border-radius: 4px; font-size: 0.85em; font-family: monospace;">
+                                <button id="run-search-btn" class="btn" style="padding: 6px 10px; font-size: 0.85em; white-space: nowrap;">Go</button>
+                            </div>
+                            <div id="run-search-status" style="margin-top: 4px; font-size: 0.8em; color: #888; display: none;"></div>
+                        </div>
+                        <div class="selector-item" style="margin-bottom: 10px;">
+                            <label>Active Runs:</label>
+                            <div id="active-run-list" class="run-list active-run-list">
+                                <div class="run-list-empty">Loading active runs...</div>
+                            </div>
+                        </div>
+                        <div class="selector-item" style="margin-bottom: 10px;">
+                            <label>Select dataset:</label>
+                            <div id="dataset-selector-list" class="run-list dataset-selector-list">
+                                <div class="run-list-item dataset-list-item" data-dataset="OSWorld">OSWorld</div>
+                                <div class="run-list-item dataset-list-item" data-dataset="ScienceBoard">ScienceBoard</div>
+                            </div>
+                        </div>
+                        <div class="selector-item">
+                            <label>Select Configuration:</label>
+                            <div id="config-selector-list" class="run-list config-selector-list">
+                                <div class="run-list-empty">Loading configurations...</div>
+                            </div>
+                        </div>
+                        <div class="selector-item" style="margin-top: 10px;">
+                            <label>Filter by Flag:</label>
+                            <div id="flag-filter-list" class="run-list" style="max-height: 200px; font-size: 0.85em;">
+                                <div class="run-list-empty">Loading...</div>
+                            </div>
+                            <button id="delete-flag-filter-btn" class="btn btn-danger" style="margin-top: 6px; width: 100%; opacity: 0.7;">
+                                <i class="fas fa-trash-alt"></i> Delete This Filter
+                            </button>
+                        </div>
+                        <div class="selector-item" style="margin-top: 10px;">
+                            <label>Filter by Arg:</label>
+                            <div id="arg-filter-controls" style="display: flex; flex-direction: column; gap: 4px; margin-bottom: 4px;">
+                                <div class="run-list-empty">Loading...</div>
+                            </div>
+                        </div>
+                        <div class="selector-item" style="margin-top: 10px;">
+                            <label>Select Run:</label>
+                            <div id="run-list" class="run-list">
+                                <div class="run-list-empty">Select a configuration first...</div>
+                            </div>
+                            <button id="delete-config-btn" class="btn btn-danger" style="margin-top: 10px; width: 100%; opacity: 0.7;">
+                                <i class="fas fa-trash-alt"></i> Delete This Config
+                            </button>
+                            <button id="delete-run-btn" class="btn btn-danger" style="margin-top: 6px; width: 100%;">
+                                <i class="fas fa-trash-alt"></i> Delete This Run
+                            </button>
+                            <div id="flag-filter-stats" style="margin-top: 10px; padding: 8px 10px; background: rgba(255,255,255,0.05); border-radius: 4px; font-size: 0.85em; color: #8cf; display: none;"></div>
+                            <div id="sidebar-llm-inspect" style="display: none; margin-top: 12px; font-size: 0.85em; line-height: 1.6;">
+                                <div id="sidebar-llm-inspect-header" style="font-weight: bold; color: #ccc; margin-bottom: 4px;"></div>
+                                <div id="sidebar-llm-inspect-lines" style="color: #aaa;"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="config-list">
+                        <div class="config-item">
+                            <span class="config-label">Running:</span>
+                            <span class="config-value" id="config-running">—</span>
+                        </div>
+                        <div class="config-item">
+                            <span class="config-label">Server:</span>
+                            <span class="config-value" id="config-server">—</span>
+                        </div>
+                        <div class="config-item">
+                            <span class="config-label">Action Space:</span>
+                            <span class="config-value" id="action-space">Loading...</span>
+                        </div>
+                        <div class="config-item">
+                            <span class="config-label">Observation:</span>
+                            <span class="config-value" id="observation-type">Loading...</span>
+                        </div>
+                        <div class="config-item">
+                            <span class="config-label">Model:</span>
+                            <span class="config-value" id="model-name">Loading...</span>
+                        </div>
+                        <div class="config-item">
+                            <span class="config-label">Max Steps:</span>
+                            <span class="config-value" id="max-steps">Loading...</span>
+                        </div>
+                        <div class="config-item">
+                            <span class="config-label">Instance Type:</span>
+                            <span class="config-value" id="aws-instance-type">Loading...</span>
+                        </div>
+                        <div class="config-item">
+                            <span class="config-label">--rag_policy:</span>
+                            <span class="config-value" id="config-rag-policy">—</span>
+                        </div>
+                        <div class="config-item">
+                            <span class="config-label">--rag_judge:</span>
+                            <span class="config-value" id="config-rag-judge">—</span>
+                        </div>
+                        <div class="config-item">
+                            <span class="config-label">--policy_only:</span>
+                            <span class="config-value" id="config-policy-only">—</span>
+                        </div>
+                        <div class="config-item">
+                            <span class="config-label">--policy_judge:</span>
+                            <span class="config-value" id="config-policy-judge">—</span>
+                        </div>
+                        <div class="config-item">
+                            <span class="config-label">--rwom:</span>
+                            <span class="config-value" id="config-rwom">—</span>
+                        </div>
+                        <div class="config-item">
+                            <span class="config-label">--add_fail_done:</span>
+                            <span class="config-value" id="config-add-fail-done">—</span>
+                        </div>
+                        <div class="config-item">
+                            <span class="config-label">--gt_rollout:</span>
+                            <span class="config-value" id="config-gt-rollout">—</span>
+                        </div>
+                        <div id="vllm-server-commands" style="display: none;">
+                            <!-- vLLM server command lines will be populated here -->
+                        </div>
+                        <div id="model-args" style="display: none;">
+                            <!-- Model args from args.json will be populated here -->
+                        </div>
+                        <div class="config-item" style="margin-top: 12px;">
+                            <label class="tutorial-only-checkbox-label">
+                                <input type="checkbox" id="no-googledrive-checkbox" checked title="Hide Google Drive tasks (adds ?no_googledrive=1 to URL)">
+                                <span>No Google Drive</span>
+                            </label>
+                        </div>
+                    </div>
+                    <div class="config-actions">
+                        <button id="clear-cache-btn" class="btn btn-warning" onclick="clearCacheAndRefresh()">
+                            <i class="fas fa-broom"></i> Clear Cache
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Score Display Banner -->
+            <div class="score-banner">
+                <div class="score-content">
+                    <i class="fas fa-star"></i>
+                    <span class="score-label">Score:</span>
+                    <span id="score-display" class="score-value">Loading...</span>
+                </div>
+                <div class="running-time-content" style="margin-top: 8px; font-size: 0.9em; color: #666;">
+                    <i class="fas fa-clock"></i>
+                    <span class="running-time-label">Running Time:</span>
+                    <span id="running-time-display" style="font-weight: 600; color: #2196F3;">Loading...</span>
+                    <span id="start-time-display" style="margin-left: 15px; font-size: 0.85em; color: #888;"></span>
+                    <div id="run-id-display" style="margin-top: 4px; font-size: 0.85em; color: #888;"></div>
+                    <div id="switch-config-hint" style="margin-top: 6px; display: none;">
+                        <span id="switch-config-message" style="font-size: 0.85em; color: #e65100;"></span>
+                        <button type="button" id="switch-config-btn" class="btn btn-primary" style="margin-left: 8px; padding: 4px 10px; font-size: 0.85em;">Switch to this config</button>
+                    </div>
+                    <div id="agg-time-container" style="margin-top: 4px; font-size: 0.86em; color: #555;">
+                        <span id="agg-wall-time" style="display: none;"></span>
+                        <span id="agg-llm-time" style="display: none;"></span>
+                        <span id="agg-avg-proposed-actions" style="margin-right: 16px;"></span>
+                        <span id="agg-total-tokens" style="margin-right: 16px;"></span>
+                        <span id="agg-avg-guest-mem-used" style="margin-right: 16px;"></span>
+                        <span id="agg-max-guest-mem-used"></span>
+                    </div>
+                    <div id="agg-phase-container" style="margin-top: 4px; font-size: 0.86em; color: #555;">
+                        <span id="agg-avg-setup-time" style="margin-right: 16px;"></span>
+                        <span id="agg-avg-post-task-time" style="margin-right: 16px;"></span>
+                        <span id="agg-avg-rollout-time-per-step" style="margin-right: 16px; display: none;"></span>
+                        <span id="agg-avg-settle-time-per-step" style="margin-right: 16px; display: none;"></span>
+                    </div>
+                    <div id="agg-snapshot-gate-container" style="margin-top: 4px; font-size: 0.86em; color: #555; display: none;">
+                        <span id="agg-avg-snapshot-gate-wait" style="margin-right: 16px; display: none;"></span>
+                    </div>
+                    <div id="agg-extra-container" style="margin-top: 4px; font-size: 0.86em; color: #555;">
+                        <div style="margin-bottom: 2px;">
+                            <span id="agg-avg-policy-time-per-step" style="margin-right: 16px;"></span>
+                            <span id="agg-avg-judge-time-per-step" style="margin-right: 16px;"></span>
+                            <span id="agg-avg-grounding-time-per-step" style="margin-right: 16px;"></span>
+                            <span id="agg-avg-retry-time-per-step" style="margin-right: 16px;"></span>
+                            <span id="agg-avg-ranker-time-per-step" style="margin-right: 16px; display: none;"></span>
+                            <span id="agg-avg-llm-time-per-step" style="margin-right: 16px;"></span>
+                            <span id="agg-avg-wall-per-task" style="margin-right: 16px;"></span>
+                            <span id="agg-remaining-tasks" style="margin-right: 16px;"></span>
+                        </div>
+                        <div id="agg-eta-line" style="margin-bottom: 2px;">
+                            <span id="agg-eta-remaining" style="color: #0f766e; font-weight: 600;"></span>
+                        </div>
+                        <div>
+                            <span id="agg-avg-retry-requests-per-task"></span>
+                            <button id="since-resume-toggle" title="Filter stats to only tasks completed after the latest session start (resume point)" style="margin-left: 12px; font-size: 0.8em; padding: 1px 8px; cursor: pointer; border: 1px solid #aaa; border-radius: 3px; background: #f5f5f5; display: none;">Since resume</button>
+                            <span id="since-resume-label" style="margin-left: 6px; font-size: 0.8em; color: #888; display: none;"></span>
+                        </div>
+                        <div style="margin-top: 2px;">
+                            <span id="agg-llm-inspected-tasks" style="display:none;"></span>
+                            <span id="agg-llm-error-counts" style="display:none;"></span>
+                        </div>
+                    </div>
+                    <div id="agg-aws-container" style="display: none;">
+                        <span id="agg-current-aws-instances"></span>
+                    </div>
+                    <div id="agg-config-flags" style="margin-top: 4px; font-size: 0.86em; color: #555;">
+                        <div id="agg-flag-row"></div>
+                        <div id="agg-host-info"></div>
+                        <div id="agg-num-envs"></div>
+                        <div id="agg-vllm-rows"></div>
+                    </div>
+                    <div id="agg-debug-links" style="margin-top: 4px; font-size: 0.86em; color: #555;">
+                        <div><span id="agg-gt-rollout-mismatch-states" style="display:none;"></span></div>
+                        <span id="agg-prompt-log-link" style="display:none;">📋 Worker 0 Prompts: <span id="agg-prompt-components"></span></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dashboard-stats">
+                <div class="stat-card" title="When viewing a run: only tasks currently running on workers (≤ num_envs). Otherwise: tasks in progress (Running/Preparing/Initializing/Evaluating).">
+                    <i class="fas fa-running"></i>
+                    <span id="active-tasks">Loading...</span>
+                    <div class="stat-label">Active</div>
+                </div>
+                <div class="stat-card stat-card-completed" id="completed-stat-card">
+                    <i class="fas fa-check-circle"></i>
+                    <span id="completed-tasks">Loading...</span>
+                    <div class="stat-label">Completed</div>
+                    <div class="completed-filter-buttons">
+                        <button type="button" class="btn-filter-completed" id="btn-completed-success"
+                            title="Task score &gt; 0.9">Success (&gt; 0.9)</button>
+                        <button type="button" class="btn-filter-completed" id="btn-completed-fail"
+                            title="Task score = 0">Fail (= 0)</button>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-exclamation-circle"></i>
+                    <span id="error-tasks">Loading...</span>
+                    <div class="stat-label">Error</div>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-tasks"></i>
+                    <span id="total-tasks">Loading...</span>
+                    <div class="stat-label">Total Tasks</div>
+                </div>
+                <div class="stat-card stat-card-wrong-data" id="wrong-data-stat-card"
+                    data-default-label="Wrong data"
+                    data-default-title="Tasks with LLM root cause category: 'evaluation script is not correct' or 'tutorial is not correct / not conditioned on the first observation'."
+                    data-mismatch-label="MISMATCH"
+                    data-mismatch-title="GT-rollout tasks with recorded State0 or State1 mismatch diagnostics."
+                    title="Tasks with LLM root cause category: 'evaluation script is not correct' or 'tutorial is not correct / not conditioned on the first observation'.">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <span id="wrong-data-tasks">Loading...</span>
+                    <div class="stat-label" id="wrong-data-stat-label">Wrong data</div>
+                    <div class="wrong-data-filter-buttons" id="wrong-data-filter-buttons">
+                        <button type="button" class="btn-filter-wrong-data" id="btn-wrong-data-tutorial"
+                            title="Filter tasks where LLM root cause is tutorial data issue">Tutorial</button>
+                        <button type="button" class="btn-filter-wrong-data" id="btn-wrong-data-evaluation"
+                            title="Filter tasks where LLM root cause is evaluation data issue">Evaluation</button>
+                    </div>
+                </div>
+            </div>
+            <div id="task-container">
+                <div class="loading-spinner">
+                    <div class="spinner"></div>
+                    <div>Loading task data...</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='index_helpers.js', v=asset_version) }}"></script>
+    <script src="{{ url_for('static', filename='index_config.js', v=asset_version) }}"></script>
+    <script src="{{ url_for('static', filename='index_runs.js', v=asset_version) }}"></script>
+    <script src="{{ url_for('static', filename='index_run_filters.js', v=asset_version) }}"></script>
+    <script src="{{ url_for('static', filename='index_run_selection.js', v=asset_version) }}"></script>
+    <script src="{{ url_for('static', filename='index_timing.js', v=asset_version) }}"></script>
+    <script src="{{ url_for('static', filename='index_runtime_status.js', v=asset_version) }}"></script>
+    <script src="{{ url_for('static', filename='index_tasks.js', v=asset_version) }}"></script>
+    <script src="{{ url_for('static', filename='index_config_ui.js', v=asset_version) }}"></script>
+    <script src="{{ url_for('static', filename='index_vllm.js', v=asset_version) }}"></script>
+    <script src="{{ url_for('static', filename='index.js', v=asset_version) }}"></script>
+</body>
+
+</html>

@@ -1,0 +1,50 @@
+{
+  "id": "70745df8-f2f5-42bd-8074-fbc10334fcc5",
+  "category": "vs_code",
+  "instruction": "Please help me open the autosave feature of VS Code and delay AutoSave operations for 500 milliseconds in the VS Code setting.",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189819,
+  "model": "gemini-3.8-flash",
+  "program": "vs_code",
+  "version": "1.85.1",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://code.visualstudio.com/docs/editing/codebasics",
+    "meta_json": "OSTutorial/human/vs_code/70745df8-f2f5-42bd-8074-fbc10334fcc5/meta.json",
+    "task_dir": "OSTutorial/human/vs_code/70745df8-f2f5-42bd-8074-fbc10334fcc5"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "vscode auto save delay milliseconds setting name",
+      "vscode open settings shortcut linux ubuntu",
+      "vscode files autoSaveDelay setting",
+      "vscode autosave settings documentation",
+      "vscode files autoSave afterDelay",
+      "vscode settings json path ubuntu linux",
+      "vscode settings ui files auto save delay",
+      "vscode toggle auto save menu file"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/vs_code/70745df8-f2f5-42bd-8074-fbc10334fcc5",
+    "article_markdown": "OSTutorial/gemini/vs_code/70745df8-f2f5-42bd-8074-fbc10334fcc5/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/vs_code/70745df8-f2f5-42bd-8074-fbc10334fcc5/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/vs_code/70745df8-f2f5-42bd-8074-fbc10334fcc5/raw.json",
+    "meta_json": "OSTutorial/gemini/vs_code/70745df8-f2f5-42bd-8074-fbc10334fcc5/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/vs_code/70745df8-f2f5-42bd-8074-fbc10334fcc5/images/post_setup.png"
+  },
+  "task_sha256": "09a375329d5a4825b88422220fb20e936f727ad6b2d12ddc7b1653302440fd3b"
+}

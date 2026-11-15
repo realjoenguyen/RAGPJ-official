@@ -1,0 +1,15 @@
+{
+  "id": "C-05",
+  "category": "kalgebra",
+  "instruction": "Load script from ~/script.kal where vector a are defined. Let b = (√3, 2); calculate their inner product in KAlgebra and store the result in variable `p`.",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/kalgebra/C-05",
+    "article_markdown": "tutorial_scienceboard/kalgebra/C-05/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb",
+  "fetched_at_unix": 1791390792
+}

@@ -1,0 +1,3 @@
+Infeasible. The theorem is mathematically false and therefore cannot be proven in Lean. The statement lacks the hypothesis that the set $S$ is convex (or an interval). 
+
+For a counterexample, consider the set of isolated points $S = \{1/n \mid n \in \mathbb{Z}^+\}$, the function $f : \mathbb{R} \to \mathbb{R}$ defined by $f(1/n) = (-1)^n$, and $f'(x) = 0$. Because every point $x \in S$ is isolated in $S$, the filter $\mathcal{N}_S(x)$ is the principal filter on $\{x\}$, making `HasDerivWithinAt f (f' x) S x` hold trivially for all $x \in S$ with derivative bounded by $M = 0$. However, $f$ is not uniformly continuous on $S$ since $|1/n - 1/(n+1)| \to 0$ while $|f(1/n) - f(1/(n+1))| = 2$. Because the proposition is false, it cannot be proven in Lean.

@@ -1,0 +1,25 @@
+{
+  "id": "8ba5ae7a-5ae5-4eab-9fcc-5dd4fe3abf89",
+  "category": "vlc",
+  "instruction": "Help me modify the folder used to store my recordings to Desktop",
+  "url": "https://docs.videolan.me/vlc-user/desktop/3.0/en/basic/recording/playing.html#choose-your-recordings-folder",
+  "fetched_at_unix": 1770841510,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/vlc/8ba5ae7a-5ae5-4eab-9fcc-5dd4fe3abf89",
+    "article_markdown": "OSTutorial/human/vlc/8ba5ae7a-5ae5-4eab-9fcc-5dd4fe3abf89/article_markdown.md",
+    "raw_json": "OSTutorial/human/vlc/8ba5ae7a-5ae5-4eab-9fcc-5dd4fe3abf89/raw.json"
+  },
+  "images": {
+    "extracted_count": 8,
+    "downloaded_count": 0,
+    "failed_count": 8,
+    "reprocessed_at_unix": 1771738828
+  },
+  "source_type": "human_with_url",
+  "task_sha256": "d30d2908c954b3ac8dcad85d9640af2950e11fb8a739507ebb6b47ccfa083141"
+}

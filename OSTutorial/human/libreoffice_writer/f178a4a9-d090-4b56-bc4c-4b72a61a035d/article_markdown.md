@@ -1,0 +1,1 @@
+In Writer you can click **Tools > Options > LibreOffice Writer > Basic Fonts (Western)** and change Liberation Serif to Times New Roman for each instance Default and it will change the others except Heading which you will also have to change. The change will alter the default template for new documents

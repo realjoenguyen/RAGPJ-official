@@ -1,0 +1,15 @@
+{
+  "id": "C-04",
+  "category": "lean",
+  "instruction": "theorem TP_4 [𝒯₁ : TopologicalSpace X] [𝒯₂ : TopologicalSpace X] (h : ∀ x : Set X, 𝒯₁.IsOpen x → 𝒯₂.IsOpen x) : (@T0Space X 𝒯₁ → @T0Space X 𝒯₂) ∧ (@T1Space X 𝒯₁ → @T1Space X 𝒯₂) := by sorry",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/lean/C-04",
+    "article_markdown": "tutorial_scienceboard/lean/C-04/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb4",
+  "fetched_at_unix": 1791398971
+}

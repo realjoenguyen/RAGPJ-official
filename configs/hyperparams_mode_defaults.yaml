@@ -1,0 +1,149 @@
+version: 1
+
+defaults:
+  max_steps: null
+  sampling_profile: auto
+  n_proposed_actions: 3
+  planner_single_call_k: true
+  adaptive_policy: false
+  planner_jitter_seconds: 0
+  thought_in_history: true
+  include_old_thought: false
+  num_recent_thoughts: 5
+  judge_full_history: false
+  max_image_history_length: 5
+  history_fold_size: 4
+  max_image_history_pixels: 1000000
+  adaptive_history_pixels: false
+  # null = half of the resolved max_image_history_pixels (see MessageBuilder /
+  # gta1_agent.py), so it scales with that cap instead of a fixed constant.
+  max_image_history_pixels_static: null
+  dedup_screenshots: true
+  obs_caption: false
+  add_fail_done: false
+  preground_candidates: false
+  judge_seperate_vllm: false
+  parallel_rollout: false
+  parallel_rollout_max_ram: false
+  rollout_horizon: null
+  fast_screenshot: true
+  adaptive_settle_per_step: true
+  adaptive_settle_setup: true
+  adaptive_settle_post_task: true
+  retrieved_context_max_images: 32
+
+# Case-insensitive substrings matched against policy/planner and judge models.
+# Policy match takes precedence when policy and judge use different families.
+policy_judge_model_defaults: {}
+
+modes:
+  policy_only:
+    force:
+      policy_only: true
+      policy_judge: false
+      n_proposed_actions: 1
+      planner_single_call_k: false
+      adaptive_policy: false
+      add_fail_done: false
+      judge_seperate_vllm: false
+    defaults:
+      include_old_thought: false
+      judge_full_history: false
+      max_image_history_length: 5
+
+  policy_judge:
+    defaults:
+      n_proposed_actions: 3
+      planner_single_call_k: true
+      adaptive_policy: false
+      include_old_thought: false
+      judge_full_history: false
+      max_image_history_length: 5
+      add_fail_done: false
+      judge_seperate_vllm: false
+
+  rag_policy:
+    implies_when_alone:
+      policy_only: true
+
+  rag_judge:
+    implies:
+      policy_judge: true
+
+  vanilla_policy_judge:
+    force:
+      rag_policy: false
+      rag_judge: false
+      policy_judge: true
+      policy_only: false
+
+  rwom:
+    force:
+      rag_judge: true
+      policy_judge: false
+      policy_only: false
+    defaults:
+      n_proposed_actions: 3
+      planner_single_call_k: true
+      adaptive_policy: false
+      include_old_thought: false
+      judge_full_history: false
+      max_image_history_length: 5
+      # Pinned to the policy+judge history (fairness baseline).
+      history_fold_size: 4
+      max_image_history_pixels: 1000000
+      rollout_horizon:
+        env: RWoM_ROLLOUT_STEPS
+        default: 3
+        type: int
+
+  webdreamer:
+    # Tutorial-free baseline: GTA-1 policy candidates, WebDreamer selection.
+    force:
+      rag_policy: false
+      rag_judge: false
+      policy_judge: true
+      policy_only: false
+    defaults:
+      n_proposed_actions: 3
+      planner_single_call_k: true
+      adaptive_policy: false
+      include_old_thought: false
+      judge_full_history: false
+      max_image_history_length: 5
+      # Pinned to the policy+judge history (fairness baseline).
+      history_fold_size: 4
+      max_image_history_pixels: 1000000
+      rollout_horizon: 1
+
+  gt_rollout:
+    force:
+      rag_policy: true
+      rag_judge: true
+      policy_judge: true
+      policy_only: false
+    defaults:
+      gt_rollout_save_init_state: false
+      gt_rollout_qmp_snapshots: true
+      gt_rollout_auto_stagger_seconds: 0
+      n_proposed_actions: 3
+      planner_single_call_k: true
+      adaptive_policy: false
+      include_old_thought: false
+      judge_full_history: false
+      max_image_history_length: 5
+      rollout_horizon: 1
+
+  parallel_rollout:
+    # Every rollout VM gets an isolated external vmstate qcow2. Even serialized
+    # snapshot-loads against one shared file can mutate a previously restored
+    # candidate's state; the runtime fails closed if a copy path is missing.
+    defaults:
+      gt_rollout_warm_pool: true
+      gt_rollout_vmstate_copies: per_candidate
+      # vmstate + overlays in /dev/shm — required for parallel rollout;
+      # run_gta.sh's memory preflight fails the launch if they don't fit
+      # (reduce the local env count rather than falling back to disk).
+      gt_rollout_qmp_vmstate_shm: true
+      gt_rollout_qmp_snapshot_vmstate_device: osworld-vmstate
+      singularity_local_overlay_base: /dev/shm/osworld-singularity

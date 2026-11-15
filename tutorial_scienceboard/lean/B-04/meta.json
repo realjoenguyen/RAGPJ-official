@@ -1,0 +1,15 @@
+{
+  "id": "B-04",
+  "category": "lean",
+  "instruction": "theorem DM_4 [Primcodable α] [Primcodable β] [Primcodable γ] [Primcodable δ] {p : α → Prop} {q : β → Prop} {r : γ → Prop} {s : δ → Prop} (h₁ : ManyOneEquiv p r) (h₂ : ManyOneEquiv q s) : ManyOneEquiv (Sum.elim p q) (Sum.elim r s) := by sorry",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/lean/B-04",
+    "article_markdown": "tutorial_scienceboard/lean/B-04/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb2",
+  "fetched_at_unix": 1791391211
+}

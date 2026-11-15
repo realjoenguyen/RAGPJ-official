@@ -1,0 +1,15 @@
+{
+  "id": "C-02",
+  "category": "grassgis",
+  "instruction": "What is the provincial administrative region corresponding to 35.319°N? Answer the question in local language.",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/grassgis/C-02",
+    "article_markdown": "tutorial_scienceboard/grassgis/C-02/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb_human",
+  "fetched_at_unix": 1791575529
+}

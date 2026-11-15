@@ -1,0 +1,15 @@
+{
+  "id": "B-05",
+  "category": "grassgis",
+  "instruction": "Load the major roads of Piemonte and change their color to pure white in Grass GIS.",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/grassgis/B-05",
+    "article_markdown": "tutorial_scienceboard/grassgis/B-05/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb4",
+  "fetched_at_unix": 1791397815
+}

@@ -1,0 +1,76 @@
+# URLs known to fight bot detection (Akamai / Cloudflare / Google reCAPTCHA).
+# Used to validate that all sensitive URLs
+# render correctly through our Chrome launch pipeline.
+#
+# Format: <status>  <url>  # <task_id> <comment>
+#   status: OK | BLOCKED | CHALLENGE | GEO | UNKNOWN | FLAKY
+#
+# Status verified 2026-04-07
+#
+# ROUTING (since 2026-07-11 fix): Chrome routing is governed by a PAC file
+# served over HTTP on 127.0.0.1:18889 (file:// PAC URLs are silently ignored
+# by Chrome on Linux). It is enforced two ways: a managed policy
+# (ProxySettings/ProxyMode=pac_script) written to /etc/opt/chrome/policies,
+# and a --proxy-pac-url launch flag. Ordinary proxy tasks get the cost-saving
+# PAC (DEFAULT DIRECT via campus NAT; only tripadvisor/tacdn/akstat, scholar +
+# www.gstatic.com, and store.nba.com go through tinyproxy → DataImpulse).
+# Tasks in CHROME_FULL_PROXY_TASK_IDS (setup.py) get FULL_PROXY_PAC_CONTENT
+# (everything external through the residential proxy).
+#
+# HISTORY: before 2026-07-11 the managed policy JSON was mangled by shell
+# quoting (double quotes stripped), Chrome silently rejected it, and every
+# proxy task fell back to the --proxy-server launch flag = ~all traffic
+# through DataImpulse (the July 2026 proxy cost blowout: aclanthology PDFs,
+# jwpsrv video CDN, flightaware, mbta, licdn all billed).
+# tinyproxy still runs in the VM for consumers of the ~/.bashrc http_proxy
+# env vars (interactive terminal wget/curl).
+
+# --- OK: page rendered fully (some with cookie/GDPR consent dialogs) ---
+OK         https://www.babycenter.com/child            # 59155008  babycenter
+OK         https://www.budget.com/                     # 47543840  budget rentals — DataImpulse proxy verified 2026-05-19
+OK         https://www.apple.com/                      # 58565672  apple (multi-app)
+OK         https://scholar.google.com/                 # 58565672  google scholar — routed via PROXY in PAC (DIRECT hits reCAPTCHA on gpub-2 multi-VM; PROXY verified 30/30 2026-04-23)
+OK         https://shopping.google.com/                # 7f52cab9  google shopping (redirects to www.google.com/shopping)
+OK         https://www.lonelyplanet.com                # 06fe7178  lonely planet
+OK         https://www.airbnb.com                      # 06fe7178  airbnb
+OK         https://www.tripadvisor.com                 # 06fe7178  tripadvisor multi-tab
+FLAKY      https://www.tripadvisor.com/                # b7895e80  tripadvisor — 06fe task loaded, hotel-search task blocked through proxy 2026-05-19
+OK         https://www.delta.com/                      # 6c4c23a1, fc6d8143  delta
+OK         https://www.qatarairways.com/               # 82bc8d6a  qatar airways (cookie consent)
+OK         https://www.ryanair.com/                    # f79439ad  ryanair (cookie consent)
+OK         https://www.united.com/                     # c1fa57f3  united
+OK         https://www.rentalcars.com/                 # 1704f00f  rentalcars — DataImpulse proxy verified 2026-05-19
+OK         https://www.amazon.com/                     # 7b6c7e24  amazon
+OK         https://www.linkedin.com/                   # e135df7c  linkedin
+OK         https://x.com/                              # 22a4636f, 46407397, 4e9f0faf, b52b40a5  x.com
+OK         https://www.nba.com/                        # 9f3f70fc  nba (DIRECT verified 30/30 2026-04-23)
+OK         https://storyteller-assets.nba.com/         # 9f3f70fc  nba assets CDN (DIRECT verified 30/30 2026-04-23)
+FLAKY      https://store.nba.com/                      # 9f3f70fc  nba store — Akamai: warm load 3/3 ok, but 0/30 under stress. Keep proxied.
+
+# --- Ad-CDN bypasses (proxy bill cost reduction, verified 2026-04-24) ---
+OK         https://cdn.flashtalking.com/               # ads  Flashtalking display CDN — 10/10 DIRECT OK
+OK         https://s-static.innovid.com/               # ads  Innovid video ad CDN — 10/10 DIRECT OK
+OK         https://r1---sn-a5mekn6r.c.2mdn.net/        # ads  Google video-ad CDN sub — 10/10 DIRECT (404 page, reachable)
+OK         https://www.nfl.com/                        # f0b971a1  nfl
+OK         https://www.imdb.com/                       # 3e3fc409  imdb
+OK         https://www.flightaware.com/                # a96b564e  flightaware
+OK         https://www.drugs.com/                      # 0d8b7de3, b070486d  drugs.com (GDPR consent)
+OK         https://www.accuweather.com/                # 368d9ba4  accuweather
+OK         https://www.deepl.com/                      # 22a4636f, 897e3b53, b52b40a5  deepl
+OK         https://www.coursera.org/                   # 897e3b53  coursera
+OK         https://www.mbta.com/                       # da46d875  mbta
+OK         https://www.speedtest.net/                  # 26660ad1  speedtest
+
+# --- Status updated 2026-04-10: campus IPs now blocked, DataImpulse needed ---
+OK         https://www.macys.com/                      # 2888b4e6  macys — DataImpulse proxy verified 2026-05-19
+FLAKY      https://www.kohls.com/                      # cabb3bae  kohls — selective full proxy loaded on retry after one Access Denied exit; 2026-05-19
+OK         https://www.cars.com/                       # 82279c77  cars.com — needs Chrome 147 + DataImpulse proxy (Chrome 130 gets Cloudflare CHALLENGE; campus IPs also blocked DIRECT)
+OK         https://www.recreation.gov/                 # b4f95342  recreation.gov (was chrome-error when routed via DataImpulse)
+OK         https://www.dmv.virginia.gov/               # a728a36e  virginia dmv (was chrome-error when routed via DataImpulse)
+OK         https://www.justice.gov/                    # 9f935cce  justice.gov (was chrome-error when routed via DataImpulse)
+
+# --- Previously FLAKY (pool-dependent), now consistently OK via DIRECT NAT ---
+OK         https://www.google.com/search?q=mbta+charlie+service+center  # flaky  google search (no reCAPTCHA from campus IP)
+OK         https://www.google.com/search?q=black+drip+coffee+maker       # google search (no reCAPTCHA from campus IP)
+OK         https://premier.ticketek.com.au/            # f3b19d1e  ticketek (verified --in-vm DIRECT 2026-04-13: 5/5 ok; prod failures are transient)
+OK         https://www.zhihu.com/                      # 897e3b53  zhihu (loads signin page; geo/login, not bot detection)

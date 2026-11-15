@@ -1,0 +1,19 @@
+{
+  "downloaded": [
+    {
+      "url": "https://assets-prod.sumo.prod.webservices.mozgcp.net/media/uploads/gallery/images/2023-08-16-19-48-31-c4ca42.png",
+      "path": "OSTutorial/human/thunderbird/15c3b339-88f7-4a86-ab16-e71c58dcb01e/images/2023-08-16-19-48-31-c4ca42.png"
+    }
+  ],
+  "failed": [
+    "https://www.wikihow.com/images/image_24.jpg",
+    "https://www.wikihow.com/images/v4-460px-Access-Gmail-With-Mozilla-Thunderbird-Step-1.jpg",
+    "https://www.wikihow.com/images/v4-460px-Access-Gmail-With-Mozilla-Thunderbird-Step-2.jpg",
+    "https://www.wikihow.com/images/v4-460px-Access-Gmail-With-Mozilla-Thunderbird-Step-3.jpg",
+    "https://www.wikihow.com/images/v4-460px-Access-Gmail-With-Mozilla-Thunderbird-Step-4.jpg",
+    "https://www.wikihow.com/images/v4-460px-Access-Gmail-With-Mozilla-Thunderbird-Step-5.jpg",
+    "https://www.wikihow.com/images/v4-460px-Access-Gmail-With-Mozilla-Thunderbird-Step-6.jpg",
+    "https://www.wikihow.com/images/v4-460px-Access-Gmail-With-Mozilla-Thunderbird-Step-7.jpg"
+  ],
+  "extracted_count": 0
+}

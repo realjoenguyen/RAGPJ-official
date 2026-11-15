@@ -1,0 +1,25 @@
+{
+  "id": "a746add2-cab0-4740-ac36-c3769d9bfb46",
+  "category": "gimp",
+  "instruction": "Help me open up the Vignette filter window.",
+  "url": "https://docs.gimp.org/2.10/en/gimp-filter-vignette.html",
+  "fetched_at_unix": 1770862115,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_batch_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/gimp/a746add2-cab0-4740-ac36-c3769d9bfb46",
+    "article_markdown": "OSTutorial/human/gimp/a746add2-cab0-4740-ac36-c3769d9bfb46/article_markdown.md",
+    "raw_json": "OSTutorial/human/gimp/a746add2-cab0-4740-ac36-c3769d9bfb46/raw.json"
+  },
+  "images": {
+    "extracted_count": 8,
+    "downloaded_count": 0,
+    "failed_count": 8,
+    "reprocessed_at_unix": 1771738832
+  },
+  "source_type": "human_with_url",
+  "task_sha256": "111830cf202d1d752e9e1e3f56860d95b82a472217b1afa05a2fd478bc9fe8d4"
+}

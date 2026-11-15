@@ -1,0 +1,50 @@
+{
+  "id": "72f83cdc-bf76-4531-9a1b-eb893a13f8aa",
+  "category": "gimp",
+  "instruction": "Please rotate my figure to mirror it horizontally.",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189721,
+  "model": "gemini-3.8-flash",
+  "program": "gimp",
+  "version": "2.10.30",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://docs.gimp.org/2.10/sl/gimp-image-flip-horizontal.html",
+    "meta_json": "OSTutorial/human/gimp/72f83cdc-bf76-4531-9a1b-eb893a13f8aa/meta.json",
+    "task_dir": "OSTutorial/human/gimp/72f83cdc-bf76-4531-9a1b-eb893a13f8aa"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "gimp transform flip tool shortcut",
+      "gimp flip horizontally image menu",
+      "gimp mirror horizontally menu location",
+      "gimp flip horizontally layer menu",
+      "gimp 2 10 docs flip horizontally",
+      "gimp flip image horizontally vs layer",
+      "gimp flip horizontally shortcut key",
+      "gimp flip tool options horizontal"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/gimp/72f83cdc-bf76-4531-9a1b-eb893a13f8aa",
+    "article_markdown": "OSTutorial/gemini/gimp/72f83cdc-bf76-4531-9a1b-eb893a13f8aa/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/gimp/72f83cdc-bf76-4531-9a1b-eb893a13f8aa/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/gimp/72f83cdc-bf76-4531-9a1b-eb893a13f8aa/raw.json",
+    "meta_json": "OSTutorial/gemini/gimp/72f83cdc-bf76-4531-9a1b-eb893a13f8aa/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/gimp/72f83cdc-bf76-4531-9a1b-eb893a13f8aa/images/post_setup.png"
+  },
+  "task_sha256": "3a5498e5d260d51f8d2a3702f090fb1e78fa4f8301703a3fa80bb2a5114a1506"
+}

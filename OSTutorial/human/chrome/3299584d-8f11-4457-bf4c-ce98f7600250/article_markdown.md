@@ -1,0 +1,1 @@
+Three dots in the top right, go down to settings. Click the tab on the left that says "On Startup" and change the menu choice to either "Open the New Tab Page" or change which website opens with "Open a specific page or set of pages". Hope that helps.

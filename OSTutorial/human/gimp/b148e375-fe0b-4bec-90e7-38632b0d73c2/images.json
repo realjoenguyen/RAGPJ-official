@@ -1,0 +1,45 @@
+{
+  "downloaded": [
+    {
+      "url": "https://qph.cf2.quoracdn.net/main-qimg-383dfdd74e058f6aecd50f593146fa21",
+      "path": "OSTutorial/human/gimp/b148e375-fe0b-4bec-90e7-38632b0d73c2/images/main-qimg-383dfdd74e058f6aecd50f593146fa21.jpg"
+    },
+    {
+      "url": "https://qph.cf2.quoracdn.net/main-qimg-1349999ed6484fe111c2f66ce14876c9",
+      "path": "OSTutorial/human/gimp/b148e375-fe0b-4bec-90e7-38632b0d73c2/images/main-qimg-1349999ed6484fe111c2f66ce14876c9.jpg"
+    },
+    {
+      "url": "https://qph.cf2.quoracdn.net/main-qimg-af2e0686004eb04085b08959c5bee230",
+      "path": "OSTutorial/human/gimp/b148e375-fe0b-4bec-90e7-38632b0d73c2/images/main-qimg-af2e0686004eb04085b08959c5bee230.jpg"
+    },
+    {
+      "url": "https://qph.cf2.quoracdn.net/main-qimg-b30f42571e36046e26f0f45a7cc6949b",
+      "path": "OSTutorial/human/gimp/b148e375-fe0b-4bec-90e7-38632b0d73c2/images/main-qimg-b30f42571e36046e26f0f45a7cc6949b.jpg"
+    }
+  ],
+  "failed": [
+    "https://www.quora.com/images/image_1.jpg",
+    "https://www.quora.com/images/image_10.jpg",
+    "https://www.quora.com/images/image_13.jpg",
+    "https://www.quora.com/images/image_14.jpg",
+    "https://www.quora.com/images/image_15.jpg",
+    "https://www.quora.com/images/image_16.jpg",
+    "https://www.quora.com/images/image_17.jpg",
+    "https://www.quora.com/images/image_18.jpg",
+    "https://www.quora.com/images/image_19.jpg",
+    "https://www.quora.com/images/image_2.jpg",
+    "https://www.quora.com/images/image_21.jpg",
+    "https://www.quora.com/images/image_22.jpg",
+    "https://www.quora.com/images/image_23.jpg",
+    "https://www.quora.com/images/image_24.jpg",
+    "https://www.quora.com/images/image_27.jpg",
+    "https://www.quora.com/images/image_3.jpg",
+    "https://www.quora.com/images/image_4.jpg",
+    "https://www.quora.com/images/image_5.jpg",
+    "https://www.quora.com/images/image_6.jpg",
+    "https://www.quora.com/images/image_7.jpg",
+    "https://www.quora.com/images/image_8.jpg",
+    "https://www.quora.com/images/image_9.jpg"
+  ],
+  "extracted_count": 0
+}

@@ -1,0 +1,25 @@
+{
+  "id": "5203d847-2572-4150-912a-03f062254390",
+  "category": "thunderbird",
+  "source_type": "human_with_url",
+  "instruction": "Create a local folder called \"Promotions\" and create a filter to auto move the inbox emails whose subject contains “discount” to the new folder",
+  "url": "https://support.mozilla.org/en-US/kb/organize-your-messages-using-filters",
+  "fetched_at_unix": 1770841466,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/thunderbird/5203d847-2572-4150-912a-03f062254390_create-a-local-folder-called-promotions-and-create-a-filter-to-auto-move-the-inb",
+    "article_markdown": "OSTutorial/human/thunderbird/5203d847-2572-4150-912a-03f062254390_create-a-local-folder-called-promotions-and-create-a-filter-to-auto-move-the-inb/article_markdown.md",
+    "raw_json": "OSTutorial/human/thunderbird/5203d847-2572-4150-912a-03f062254390_create-a-local-folder-called-promotions-and-create-a-filter-to-auto-move-the-inb/raw.json"
+  },
+  "images": {
+    "extracted_count": 6,
+    "downloaded_count": 0,
+    "failed_count": 6,
+    "reprocessed_at_unix": 1771738821
+  },
+  "task_sha256": "cccb61e25f432d6a5fd9fe497edd70e1ce783f39ed2b8d313a1e7949ee992b65"
+}

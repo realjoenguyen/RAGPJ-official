@@ -1,0 +1,26 @@
+{
+  "id": "a1af9f1c-50d5-4bc3-a51e-4d9b425ff638",
+  "category": "thunderbird",
+  "instruction": "Due to certain security considerations and the nature of my work, I prefer not to configure an incoming email service in Thunderbird. However, I still need to send emails. Can you help me set up Thunderbird to send emails from anonym-x2024@outlook.com without configuring its incoming email service?",
+  "url": "",
+  "urls": [],
+  "fetched_at_unix": 1770841471,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/thunderbird/a1af9f1c-50d5-4bc3-a51e-4d9b425ff638",
+    "article_markdown": "OSTutorial/human/thunderbird/a1af9f1c-50d5-4bc3-a51e-4d9b425ff638/article_markdown.md",
+    "raw_json": "OSTutorial/human/thunderbird/a1af9f1c-50d5-4bc3-a51e-4d9b425ff638/raw.json"
+  },
+  "images": {
+    "extracted_count": 0,
+    "downloaded_count": 0,
+    "failed_count": 0,
+    "reprocessed_at_unix": 1771738818
+  },
+  "source_type": "ai_generated",
+  "task_sha256": "272430f1acec38b3cb9d5f70cfb91bfbd82de0ab1bb4ffe8e79e21c93e8c0450"
+}

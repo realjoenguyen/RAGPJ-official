@@ -1,0 +1,25 @@
+{
+  "id": "dd84e895-72fd-4023-a336-97689ded257c",
+  "category": "thunderbird",
+  "instruction": "Add a star to every email in local Bills folder",
+  "url": "https://support.mozilla.org/en-US/questions/1298000#:~:text=star%20is%20removed.-",
+  "fetched_at_unix": 1770841445,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/thunderbird/dd84e895-72fd-4023-a336-97689ded257c",
+    "article_markdown": "OSTutorial/human/thunderbird/dd84e895-72fd-4023-a336-97689ded257c/article_markdown.md",
+    "raw_json": "OSTutorial/human/thunderbird/dd84e895-72fd-4023-a336-97689ded257c/raw.json"
+  },
+  "images": {
+    "extracted_count": 6,
+    "downloaded_count": 0,
+    "failed_count": 6,
+    "reprocessed_at_unix": 1771738820
+  },
+  "source_type": "human_with_url",
+  "task_sha256": "0067d31df05dfe8686f288387ab4e2c14bb9f2fac86bdc80fa658fd6a2243909"
+}

@@ -1,0 +1,1757 @@
+{% set dataset_query = '&dataset=' ~ (dataset|default('OSWorld')) %}
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Task Detail: {{ task_id }}</title>
+    <link rel="icon" href="/static/favicon.png" type="image/x-icon">
+    <link rel="shortcut icon" href="/static/favicon.png" type="image/x-icon">
+    <link rel="apple-touch-icon" href="/static/favicon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"></noscript>
+    <link rel="stylesheet" href="/static/task_detail.css">
+    {% if prev_task_url %}<link rel="prefetch" href="{{ prev_task_url }}" as="document">{% endif %}
+    {% if next_task_url %}<link rel="prefetch" href="{{ next_task_url }}" as="document">{% endif %}
+</head>
+
+<body>
+    {% macro render_gt_rollout_toggle(step, candidate_idx, action_str, gt_state0, gt_rollout_item, gt_grounded, gt_actions, gt_thoughts, gf) -%}
+    {% set state_paths = gt_rollout_item|as_list %}
+    {% set grounded_items = gt_grounded|as_list %}
+    {% set action_items = gt_actions|as_list %}
+    {% if action_items|length == 0 and action_str %}
+    {% set action_items = [action_str] %}
+    {% endif %}
+    {% set thought_items = gt_thoughts|as_list %}
+    {% set rollout_timings = step.rollout_sub_timings if step.rollout_sub_timings is defined and step.rollout_sub_timings else {} %}
+    {% set per_candidate_settle_steps = rollout_timings.per_candidate_settle_steps_s if rollout_timings.per_candidate_settle_steps_s is defined else [] %}
+    {% set settle_steps = per_candidate_settle_steps[candidate_idx] if per_candidate_settle_steps and candidate_idx < per_candidate_settle_steps|length and per_candidate_settle_steps[candidate_idx] else [] %}
+    {% set settle_items = settle_steps|as_list %}
+    {% set per_candidate_rollout = rollout_timings.per_candidate_rollout_s if rollout_timings.per_candidate_rollout_s is defined else [] %}
+    {% set rollout_total_s = per_candidate_rollout[candidate_idx] if per_candidate_rollout and candidate_idx < per_candidate_rollout|length else none %}
+    {% if rollout_total_s is none %}
+    {% set per_candidate_action_exec = rollout_timings.per_candidate_action_exec_s if rollout_timings.per_candidate_action_exec_s is defined else [] %}
+    {% set action_exec_s = per_candidate_action_exec[candidate_idx] if per_candidate_action_exec and candidate_idx < per_candidate_action_exec|length else none %}
+    {% set per_candidate_settle = rollout_timings.per_candidate_settle_s if rollout_timings.per_candidate_settle_s is defined else [] %}
+    {% set settle_s = per_candidate_settle[candidate_idx] if per_candidate_settle and candidate_idx < per_candidate_settle|length else none %}
+    {% if action_exec_s is not none or settle_s is not none %}
+    {% set rollout_total_s = (action_exec_s or 0) + (settle_s or 0) %}
+    {% endif %}
+    {% endif %}
+    <div class="proposed-action-rollout-toggle" aria-hidden="true">
+        <strong>GT rollout:</strong>
+        {% if gf %}<div class="gt-rollout-grounding-failed" style="color:#d33;font-weight:bold;">⚠ grounding failed (showing pre-action screenshot)</div>{% endif %}
+        <div class="gt-rollout-state">
+            <div class="gt-rollout-label">State 0:</div>
+            {% if gt_state0 %}
+            <img data-src="/task/{{ task_type }}/{{ task_id }}/screenshot/{{ gt_state0 }}?action_space={{ action_space }}&observation_type={{ observation_type }}&model_name={{ model_name }}{% if run_id %}&run_id={{ run_id }}{% endif %}{{ dataset_query }}"
+                 alt="GT rollout candidate {{ candidate_idx }} state 0"
+                 class="deferred-rollout-image"
+                 loading="lazy">
+            {% endif %}
+            <div class="gt-rollout-state-meta">
+                {% if grounded_items|length > 0 and grounded_items[0]|string|trim|length > 0 %}
+                <div class="gt-rollout-meta-row"><span class="gt-rollout-meta-label">Grounded action</span><pre class="proposed-action-rollout-text">{{ grounded_items[0] }}</pre></div>
+                {% endif %}
+            </div>
+        </div>
+        {% for state_path in state_paths %}
+        {% set state_idx = loop.index %}
+        <div class="gt-rollout-state">
+            <div class="gt-rollout-label">State {{ state_idx }}:</div>
+            {% if state_path %}
+            <img data-src="/task/{{ task_type }}/{{ task_id }}/screenshot/{{ state_path }}?action_space={{ action_space }}&observation_type={{ observation_type }}&model_name={{ model_name }}{% if run_id %}&run_id={{ run_id }}{% endif %}{{ dataset_query }}"
+                 alt="GT rollout candidate {{ candidate_idx }} state {{ state_idx }}"
+                 class="deferred-rollout-image"
+                 loading="lazy">
+            {% endif %}
+            {% set settle_idx = state_idx - 1 %}
+            {% if settle_idx < settle_items|length and settle_items[settle_idx] is not none %}
+            <div class="gt-rollout-settle-time">Settle: <strong>{{ '%.2f' % settle_items[settle_idx] }} s</strong></div>
+            {% endif %}
+            <div class="gt-rollout-state-meta">
+                {% if settle_idx < thought_items|length and thought_items[settle_idx]|string|trim|length > 0 %}
+                <div class="gt-rollout-meta-row"><span class="gt-rollout-meta-label">Thought</span><pre class="proposed-action-rollout-text">{{ thought_items[settle_idx] }}</pre></div>
+                {% endif %}
+                {% if settle_idx < action_items|length and action_items[settle_idx]|string|trim|length > 0 %}
+                <div class="gt-rollout-meta-row"><span class="gt-rollout-meta-label">Action</span><pre class="proposed-action-rollout-text">{{ action_items[settle_idx] }}</pre></div>
+                {% endif %}
+                {% if settle_idx < grounded_items|length and grounded_items[settle_idx]|string|trim|length > 0 %}
+                <div class="gt-rollout-meta-row"><span class="gt-rollout-meta-label">Grounded action</span><pre class="proposed-action-rollout-text">{{ grounded_items[settle_idx] }}</pre></div>
+                {% endif %}
+            </div>
+        </div>
+        {% endfor %}
+        {% if rollout_total_s is not none %}
+        <div class="gt-rollout-total-time">Rollout time for this action: <strong>{{ '%.2f' % rollout_total_s }} s</strong></div>
+        {% endif %}
+    </div>
+    {%- endmacro %}
+    {% macro render_state1_mismatch_reports(step, reports) -%}
+    {% for report in reports %}
+    <div class="step-section state0-mismatch-prominent state1-mismatch-report">
+        <h3 class="state0-mismatch-heading"><i class="fas fa-not-equal"></i> STATE1 MISMATCH — Step {{ report.committed_step_num | default(step.step_num) }} post-action diverged before Step {{ report.detection_step_num | default(step.step_num) }}</h3>
+        <div class="state1-mismatch-meta">
+            <span>Action step <strong>{{ report.committed_step_num | default(step.step_num) }}</strong></span>
+            <span>Detected at step <strong>{{ report.detection_step_num | default(step.step_num) }}</strong></span>
+            <span>Candidate <strong>{{ report.selected_idx | default('?') }}</strong></span>
+            {% if report.dhash_distance is defined and report.dhash_distance is not none %}<span>dhash <strong>{{ report.dhash_distance }}</strong></span>{% endif %}
+            {% if report.changed_ratio is defined and report.changed_ratio is not none %}<span>changed <strong>{{ '%.1f' % (report.changed_ratio * 100) }}%</strong></span>{% endif %}
+            {% if report.mean_diff is defined and report.mean_diff is not none %}<span>mean_diff <strong>{{ '%.2f' % report.mean_diff }}</strong></span>{% endif %}
+        </div>
+        {% if report.policy_action or report.grounded_action %}
+        <div class="state1-mismatch-actions">
+            <div class="state1-mismatch-actions-title">Committed step {{ report.committed_step_num | default(step.step_num) }} action (reference cand {{ report.selected_idx | default('?') }}):</div>
+            {% if report.policy_action %}
+            <div class="state1-mismatch-action-row"><span class="state1-mismatch-action-label">Policy</span><pre class="state1-mismatch-action-pre">{{ report.policy_action }}</pre></div>
+            {% endif %}
+            {% if report.grounded_action %}
+            <div class="state1-mismatch-action-row"><span class="state1-mismatch-action-label">Grounded</span><pre class="state1-mismatch-action-pre">{{ report.grounded_action }}</pre></div>
+            {% endif %}
+        </div>
+        {% endif %}
+        <div class="state0-mismatch-screenshots state1-mismatch-screenshots-stacked">
+            {% if report.rollout_capture_file %}
+            <div class="state0-mismatch-screenshot-panel">
+                <div class="state0-mismatch-label">Expected (Step {{ report.committed_step_num | default(step.step_num) }} rollout post-action){% if report.rollout_hash %} <span class="state0-hash">#{{ report.rollout_hash }}</span>{% endif %}</div>
+                {% if report.ref_settle_s is defined and report.ref_settle_s is not none %}
+                <div class="state1-mismatch-settle">Settle time: <strong>{{ '%.2f' % report.ref_settle_s }} s</strong>{% if report.ref_settle_is_summed %} <span class="state1-mismatch-settle-note">(fallback total — first rollout settle not recorded)</span>{% endif %}</div>
+                {% endif %}
+                <img src="/task/{{ task_type }}/{{ task_id }}/screenshot/{{ report.rollout_capture_file }}?action_space={{ action_space }}&observation_type={{ observation_type }}&model_name={{ model_name }}{% if run_id %}&run_id={{ run_id }}{% endif %}{{ dataset_query }}"
+                     alt="GT rollout state1 expected screenshot"
+                     class="step-image" loading="lazy" decoding="async">
+            </div>
+            {% endif %}
+            {% if report.live_capture_file %}
+            <div class="state0-mismatch-screenshot-panel">
+                <div class="state0-mismatch-label">Actual ({{ report.actual_label | default('live capture') }}){% if report.live_hash %} <span class="state0-hash">#{{ report.live_hash }}</span>{% endif %}</div>
+                {% if report.live_settle_s is defined and report.live_settle_s is not none %}
+                <div class="state1-mismatch-settle">Settle time: <strong>{{ '%.2f' % report.live_settle_s }} s</strong>{% if report.live_recheck_s %} <span class="state1-mismatch-settle-note">(includes {{ '%.2f' % report.live_recheck_s }} s recheck)</span>{% elif report.live_settle_is_summed %} <span class="state1-mismatch-settle-note">(fallback total — first rollout settle not recorded)</span>{% endif %}</div>
+                {% endif %}
+                <img src="/task/{{ task_type }}/{{ task_id }}/screenshot/{{ report.live_capture_file }}?action_space={{ action_space }}&observation_type={{ observation_type }}&model_name={{ model_name }}{% if run_id %}&run_id={{ run_id }}{% endif %}{{ dataset_query }}"
+                     alt="GT rollout state1 actual screenshot"
+                     class="step-image" loading="lazy" decoding="async">
+            </div>
+            {% endif %}
+        </div>
+    </div>
+    {% endfor %}
+    {%- endmacro %}
+    {% macro render_planner_retry_actions(step) -%}
+    {% if step.Error and step.single_call_k_retry_actions is defined and step.single_call_k_retry_actions and step.single_call_k_retry_actions|length > 0 %}
+    <div class="step-section">
+        <strong>Planner retry actions (attempts):</strong>
+        <div class="proposed-actions-container">
+            {% for attempt in step.single_call_k_retry_actions %}
+            <div class="proposed-action-option">
+                <div class="proposed-action-index">Retry {{ loop.index0 }}:</div>
+                {% if attempt and attempt|length > 0 %}
+                <pre>{{ attempt | join('\n') }}</pre>
+                {% else %}
+                <pre>(no action extracted)</pre>
+                {% endif %}
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+    {% endif %}
+    {%- endmacro %}
+    {% macro render_step_execution_attempts(step) -%}
+    {% if step.is_failed_step and step.step_execution_attempt_actions is defined and step.step_execution_attempt_actions and step.step_execution_attempt_actions|length > 0 %}
+    <div class="step-section">
+        <strong>Grounding retry actions (each attempted description):</strong>
+        <div class="proposed-actions-container">
+            {% for attempt_action in step.step_execution_attempt_actions %}
+            <div class="proposed-action-option">
+                <div class="proposed-action-index">Attempt {{ loop.index }}:</div>
+                <pre>{{ attempt_action if attempt_action else '(none)' }}</pre>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+    {% endif %}
+    {%- endmacro %}
+    {% macro render_proposed_actions(step) -%}
+    {% if step.proposed_actions is defined and step.proposed_actions is not none and step.proposed_actions|length > 0 %}
+    <div class="step-section">
+        {% set is_legacy_grounding_retry_proposal = step.is_failed_step and step.proposed_actions|length == 1 and step.step_execution_attempt_actions is defined and step.step_execution_attempt_actions and step.step_execution_attempt_actions|length > 1 %}
+        <strong>{% if is_legacy_grounding_retry_proposal %}Final grounding-retry proposal (original candidates unavailable in this legacy record):{% else %}Proposed Actions (before selection):{% endif %}</strong>
+        <div class="proposed-actions-container">
+            {% for proposed_action in step.proposed_actions %}
+            {% set action_str = proposed_action.action | default(proposed_action) %}
+            {% set rationale_str = proposed_action.rationale | default('') %}
+            {% set has_rationale = rationale_str|trim|length > 0 %}
+            {% set is_selected = step.action_code and action_str|string|trim in step.action_code|string|trim %}
+            {% set gt_state0_list = step.gt_rollouts_state0 if step.gt_rollouts_state0 is defined else [] %}
+            {% set gt_state0 = gt_state0_list[loop.index0] if gt_state0_list and loop.index0 < gt_state0_list|length else None %}
+            {% set gt_state1_list = step.gt_rollouts if step.gt_rollouts is defined else [] %}
+            {% set gt_state1 = gt_state1_list[loop.index0] if gt_state1_list and loop.index0 < gt_state1_list|length else None %}
+            {% set gt_grounded_list = step.gt_rollouts_grounded if step.gt_rollouts_grounded is defined else [] %}
+            {% set gt_grounded = gt_grounded_list[loop.index0] if gt_grounded_list and loop.index0 < gt_grounded_list|length else [] %}
+            {% set gt_actions_list = step.gt_rollouts_actions if step.gt_rollouts_actions is defined else [] %}
+            {% set gt_actions = gt_actions_list[loop.index0] if gt_actions_list and loop.index0 < gt_actions_list|length else [] %}
+            {% set gt_thoughts_list = step.gt_rollouts_thoughts if step.gt_rollouts_thoughts is defined else [] %}
+            {% set gt_thoughts = gt_thoughts_list[loop.index0] if gt_thoughts_list and loop.index0 < gt_thoughts_list|length else [] %}
+            {% set has_gt_rollout = gt_state0 or gt_state1 or gt_grounded or gt_actions or gt_thoughts %}
+            {% set has_rwom_rollout = step.rwom_rollouts is defined and step.rwom_rollouts and step.rwom_rollouts[loop.index0] %}
+            <div class="proposed-action-option{% if is_selected %} proposed-action-selected{% endif %}{% if has_rationale %} has-rationale{% endif %}{% if has_rwom_rollout or has_gt_rollout %} has-rollout{% endif %}"{% if has_rationale %} title="Click to show rationale"{% elif has_gt_rollout %} title="Click to show GT rollout"{% elif has_rwom_rollout %} title="Click to show R-WoM rollout"{% endif %}>
+                <div class="proposed-action-index">Index {{ loop.index0 }}:</div>
+                <pre>{{ action_str }}</pre>
+                {% if has_rationale %}
+                <div class="proposed-action-rationale-toggle" aria-hidden="true">
+                    <strong>Rationale:</strong>
+                    <div class="proposed-action-rationale-text">{{ rationale_str }}</div>
+                </div>
+                {% endif %}
+                {% if has_gt_rollout %}
+                {% set gf_list = step.gt_rollouts_grounding_failed if step.gt_rollouts_grounding_failed is defined else [] %}
+                {% set gf = gf_list[loop.index0] if gf_list and loop.index0 < gf_list|length else False %}
+                {{ render_gt_rollout_toggle(step, loop.index0, action_str, gt_state0, gt_state1, gt_grounded, gt_actions, gt_thoughts, gf) }}
+                {% elif has_rwom_rollout %}
+                <div class="proposed-action-rollout-toggle" aria-hidden="true">
+                    <strong>R-WoM rollout:</strong>
+                    <pre class="proposed-action-rollout-text">{{ step.rwom_rollouts[loop.index0] }}</pre>
+                </div>
+                {% endif %}
+            </div>
+            {% endfor %}
+        </div>
+        {% if step.select_decision is defined and step.select_decision is not none and step.select_decision|string|trim|length > 0 %}
+        <div class="selection-decision-box">
+            <strong>Selection Decision:</strong>
+            <div class="selection-decision-text">
+                {%- for paragraph in step.select_decision|selection_decision_paragraphs %}
+                <p>{{ paragraph }}</p>
+                {%- endfor %}
+            </div>
+        </div>
+        {% endif %}
+    </div>
+    {% endif %}
+    {%- endmacro %}
+    <div class="container">
+        <div class="nav-links-row">
+            <a href="/?action_space={{ action_space }}&observation_type={{ observation_type }}&model_name={{ model_name }}{% if run_id %}&run_id={{ run_id }}{% endif %}{{ dataset_query }}" class="back-link"><i class="fas fa-arrow-left"></i> Back to Home</a>
+            <span class="task-nav-buttons">
+                <a id="prev-task-link" href="{{ prev_task_url or '#' }}" class="task-nav-link task-nav-prev" style="{% if prev_task_url %}display: inline-flex;{% else %}display: none;{% endif %}" title="Previous task (Shift+P)"><i class="fas fa-chevron-left"></i> Previous Task <span class="shortcut">Shift+P</span></a>
+                <a id="next-task-link" href="{{ next_task_url or '#' }}" class="task-nav-link task-nav-next" style="{% if next_task_url %}display: inline-flex;{% else %}display: none;{% endif %}" title="Next task (Shift+N)">Next Task <i class="fas fa-chevron-right"></i> <span class="shortcut">Shift+N</span></a>
+            </span>
+        </div>
+        <h1>Task Detail <span class="task-id">{{ task_id }}</span></h1>
+        <form class="task-id-jump-form" method="get" action="{{ url_for('task_jump', task_type=task_type) }}">
+            <label for="task-id-jump-input">Jump to Task ID <span class="shortcut">/</span></label>
+            <div class="task-id-jump-controls">
+                <input
+                    id="task-id-jump-input"
+                    name="target_task_id"
+                    type="text"
+                    placeholder="Enter task id (or task_type/task_id)"
+                    autocomplete="off"
+                    spellcheck="false"
+                    required>
+                <button type="submit" class="task-id-jump-btn">Go</button>
+            </div>
+            <input type="hidden" name="dataset" value="{{ dataset|default('OSWorld') }}">
+            <input type="hidden" name="action_space" value="{{ action_space }}">
+            <input type="hidden" name="observation_type" value="{{ observation_type }}">
+            <input type="hidden" name="model_name" value="{{ model_name }}">
+            {% if run_id %}
+            <input type="hidden" name="run_id" value="{{ run_id }}">
+            {% endif %}
+            {% if task_filter and task_filter != 'all' %}
+            <input type="hidden" name="filter" value="{{ task_filter }}">
+            {% endif %}
+        </form>
+        <div class="task-info">
+            <h2><i class="fas fa-info-circle"></i> Basic Information</h2>
+            <dl>
+                <dt>Task ID</dt>
+                <dd>{{ task_id }}</dd>
+                <dt>Task Type</dt>
+                <dd>{{ task_type }}</dd>
+                <dt>Tutorial</dt>
+                <dd>
+                    {% if tutorial_url %}
+                    <a id="tutorial-view-link" href="{{ tutorial_url }}" target="_blank" rel="noopener noreferrer">View tutorial</a>
+                    <a id="tutorial-link" href="{{ tutorial_edit_url }}" target="_blank" rel="noopener noreferrer">Edit markdown <span class="shortcut">T</span></a>
+                    {% else %}
+                    <a id="tutorial-link" href="{{ tutorial_edit_url }}" target="_blank" rel="noopener noreferrer">Create tutorial <span class="shortcut">T</span></a>
+                    {% endif %}
+                </dd>
+                <dt>Run Log</dt>
+                <dd>
+                    <a id="runtime-log-link" href="/task/{{ task_type }}/{{ task_id }}/runtime_log?action_space={{ action_space }}&observation_type={{ observation_type }}&model_name={{ model_name }}{% if run_id %}&run_id={{ run_id }}{% endif %}{{ dataset_query }}" target="_blank" rel="noopener noreferrer">View runtime.log <span class="shortcut">L</span></a>
+                </dd>
+                <dt>Task Prompts</dt>
+                <dd>
+                    {% if task_prompt_components %}
+                    {% for component in task_prompt_components %}
+                    <a href="{{ url_for('task_prompt_log', task_type=task_type, task_id=task_id, action_space=action_space, observation_type=observation_type, model_name=model_name, run_id=run_id, component=component.name, dataset=dataset|default('OSWorld')) }}" target="_blank" rel="noopener noreferrer" title="First {{ component.count }} step(s) captured for this task">{{ component.label }}</a>{% if not loop.last %} {% endif %}
+                    {% endfor %}
+                    <span class="muted">(first 10 steps)</span>
+                    {% else %}
+                    N/A
+                    {% endif %}
+                </dd>
+                <dt>Status</dt>
+                <dd
+                    class="status status-{{ task_status.status|lower|replace(' ', '-')|replace('(', '')|replace(')', '') }}">
+                    {{ task_status.status }}
+                    {% if task_status.status == 'Error' %}
+                    <span class="tooltip">
+                        <i class="fas fa-question-circle"></i>
+                        <span class="tooltip-text">Error occurred during task execution</span>
+                    </span>
+                    {% elif task_status.status == 'Done (Message Exit)' %}
+                    <span class="tooltip">
+                        <i class="fas fa-question-circle"></i>
+                        <span class="tooltip-text">Task completed with a message exit condition</span>
+                    </span>
+                    {% elif task_status.status == 'Done (Max Steps)' %}
+                    <span class="tooltip">
+                        <i class="fas fa-question-circle"></i>
+                        <span class="tooltip-text">Maximum steps reached, task completed</span>
+                    </span>
+                    {% elif task_status.status == 'Done (Thought Exit)' %}
+                    <span class="tooltip">
+                        <i class="fas fa-question-circle"></i>
+                        <span class="tooltip-text">Task completed with a thought exit condition</span>
+                    </span>
+                    {% endif %}
+                </dd>
+                <dt>Current Step</dt>
+                <dd>{{ task_status.progress }}</dd>
+                <dt>Last Update</dt>
+                <dd>{{ task_status.last_update or 'None' }}</dd>
+                <dt>VM Host</dt>
+                <dd>{{ task_status.vm_host or 'N/A' }}</dd>
+                <dt>VNC URL</dt>
+                <dd>
+                    {% if task_status.vnc_url %}
+                    <a href="{{ task_status.vnc_url }}" target="_blank" rel="noopener noreferrer">{{ task_status.vnc_url }}</a>
+                    {% else %}
+                    N/A
+                    {% endif %}
+                </dd>
+                <dt>Task Wall Time</dt>
+                <dd>{{ task_status.task_wall_time or 'N/A' }}</dd>
+                <dt>LLM Time</dt>
+                <dd>
+                    {{ task_status.llm_time or 'N/A' }}
+                    {% if not task_status.llm_time %}
+                    <span class="tooltip">
+                        <i class="fas fa-question-circle"></i>
+                        <span class="tooltip-text">LLM time is recorded only for runs after the llm_runtime_s
+                            instrumentation was added.</span>
+                    </span>
+                    {% endif %}
+                </dd>
+                <dt>Avg LLM Time per Step</dt>
+                <dd>
+                    {{ task_status.llm_time_per_step or 'N/A' }}
+                </dd>
+                <dt>Avg Planner→Judge Time per Step</dt>
+                <dd>
+                    {{ task_status.policy_to_judge_per_step or task_status.planner_to_judge_per_step or 'N/A' }}
+                </dd>
+                <dt>Setup Time</dt>
+                <dd>
+                    {{ task_status.setup_time or 'N/A' }}
+                    {% if not task_status.setup_time %}
+                    <span class="tooltip">
+                        <i class="fas fa-question-circle"></i>
+                        <span class="tooltip-text">Time from task start to the first LLM call. Only available for runs
+                            after setup_time_s instrumentation was added.</span>
+                    </span>
+                    {% endif %}
+                </dd>
+                <dt>Avg Proposed Actions</dt>
+                <dd>
+                    {{ task_status.avg_proposed_actions or 'N/A' }}
+                    {% if not task_status.avg_proposed_actions %}
+                    <span class="tooltip">
+                        <i class="fas fa-question-circle"></i>
+                        <span class="tooltip-text">Average number of proposed actions before judge selection. Only
+                            available for GTA1 runs.</span>
+                    </span>
+                    {% endif %}
+                </dd>
+                <dt>Total LLM Tokens</dt>
+                <dd>
+                    {% if task_status.total_llm_tokens is defined and task_status.total_llm_tokens is not none %}
+                    {{ "{:,}".format(task_status.total_llm_tokens) }}
+                    {% if task_status.planner_percent_str or task_status.grounding_percent_str or
+                    task_status.select_percent_str or task_status.deduplication_percent_str %}
+                    <span style="margin-left: 10px; font-size: 0.9em; color: #666;">
+                        (Planner: {{ task_status.planner_percent_str or "N/A" }}%, Grounding: {{
+                        task_status.grounding_percent_str or "N/A" }}%, Select: {{ task_status.select_percent_str or
+                        "N/A" }}%, Deduplication: {{ task_status.deduplication_percent_str or "N/A" }}%)
+                    </span>
+                    {% endif %}
+                    {% else %}
+                    N/A
+                    <span class="tooltip">
+                        <i class="fas fa-question-circle"></i>
+                        <span class="tooltip-text">Total number of tokens used in LLM calls. Only available for runs
+                            where token usage is recorded in trajectory files.</span>
+                    </span>
+                    {% endif %}
+                </dd>
+                {% if task_status.log_data and task_status.log_data.exit_condition %}
+                <dt>Exit Condition</dt>
+                <dd class="exit-condition">
+                    {{ task_status.log_data.exit_condition }}
+                </dd>
+                {% endif %}
+                {% if task_status.status == 'Done (Message Exit)' and task_status.log_data and
+                task_status.log_data.last_message %}
+                <dt>Exit Message</dt>
+                <dd class="exit-message">
+                    {{ task_status.log_data.last_message }}
+                </dd>
+                {% endif %}
+                <dt>Result</dt>
+                <dd>{{ task_status.result }}</dd>
+                <dt>LLM Diagnosis</dt>
+                <dd>
+                    {% if task_status.llm_diagnosis %}
+                    <div class="llm-diagnosis-inline-meta">
+                        <span><strong>{{ task_status.llm_diagnosis.analysis_model or 'Saved diagnosis' }}</strong></span>
+                        {% if task_status.llm_diagnosis.generated_at %}
+                        <span class="muted">generated {{ task_status.llm_diagnosis.generated_at }}</span>
+                        {% endif %}
+                    </div>
+                    <div class="llm-diagnosis-links">
+                        {% if task_status.llm_diagnosis.analysis_json_exists %}
+                        <a href="/task/{{ task_type }}/{{ task_id }}/analysis_artifact/{{ task_status.llm_diagnosis.json_filename }}?action_space={{ action_space }}&observation_type={{ observation_type }}&model_name={{ model_name }}{% if run_id %}&run_id={{ run_id }}{% endif %}{{ dataset_query }}" target="_blank" rel="noopener noreferrer">JSON</a>
+                        {% endif %}
+                        {% if task_status.llm_diagnosis.analysis_md_exists %}
+                        <a href="/task/{{ task_type }}/{{ task_id }}/analysis_artifact/{{ task_status.llm_diagnosis.markdown_filename }}?action_space={{ action_space }}&observation_type={{ observation_type }}&model_name={{ model_name }}{% if run_id %}&run_id={{ run_id }}{% endif %}{{ dataset_query }}" target="_blank" rel="noopener noreferrer">Markdown</a>
+                        {% endif %}
+                        {% if task_status.llm_diagnosis.bundle_json_exists %}
+                        <a href="/task/{{ task_type }}/{{ task_id }}/analysis_artifact/{{ task_status.llm_diagnosis.bundle_json_filename }}?action_space={{ action_space }}&observation_type={{ observation_type }}&model_name={{ model_name }}{% if run_id %}&run_id={{ run_id }}{% endif %}{{ dataset_query }}" target="_blank" rel="noopener noreferrer">Bundle JSON</a>
+                        {% endif %}
+                        {% if task_status.llm_diagnosis.bundle_md_exists %}
+                        <a href="/task/{{ task_type }}/{{ task_id }}/analysis_artifact/{{ task_status.llm_diagnosis.bundle_md_filename }}?action_space={{ action_space }}&observation_type={{ observation_type }}&model_name={{ model_name }}{% if run_id %}&run_id={{ run_id }}{% endif %}{{ dataset_query }}" target="_blank" rel="noopener noreferrer">Bundle Markdown</a>
+                        {% endif %}
+                    </div>
+                    {% else %}
+                    N/A
+                    {% endif %}
+                </dd>
+
+                {% if task_status.status.startswith('Done') or task_status.status == 'Error' %}
+                <dt>Recording{% if task_status.status == 'Error' %} <span class="muted">(includes setup from start)</span>{% endif %}</dt>
+                <dd id="recording-container" data-recording-unavailable-reason="{{ (task_status.get('recording_unavailable_reason') or '') | e }}">
+                    <div class="video-player">
+                        <video id="task-recording" data-video-source="recording" controls playsinline webkit-playsinline preload="none"
+                            width="100%" controlslist="nodownload">
+                            <source
+                                src="/task/{{ task_type }}/{{ task_id }}/recording?action_space={{ action_space }}&observation_type={{ observation_type }}&model_name={{ model_name }}{% if run_id %}&run_id={{ run_id }}{% endif %}{{ dataset_query }}"
+                                type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <div id="video-status" class="video-status">Loading raw recording… (streaming)</div>
+                        <button id="generate-replay-btn" style="margin-top: 0.4em; font-size: 0.85em; cursor: pointer;" onclick="generateReplay()">Generate replay</button>
+                        <button id="toggle-video-btn" style="margin-top: 0.4em; margin-left: 0.5em; font-size: 0.85em; cursor: pointer;" onclick="toggleVideoPlayback()" disabled>Show replay</button>
+                        <p id="recording-unavailable-reason" class="muted" style="display: none; margin-top: 0.5em;"></p>
+                    </div>
+                </dd>
+                {% endif %}
+
+                {% if task_status.get('setup_failure_recording') or (task_status.result_score is defined and task_status.result_score is not none and task_status.result_score <= 0.1 and task_status.status != 'Error') %}
+                <dt>Setup {% if task_status.get('setup_failure_recording') %}failure {% endif %}recording</dt>
+                <dd id="setup-failure-recording-container">
+                    {% if task_status.get('setup_failure_recording') %}
+                    <p class="muted">Recording of the desktop when setup failed (before the task ran).</p>
+                    <div class="video-player">
+                        <video controls playsinline webkit-playsinline preload="none" width="100%" controlslist="nodownload">
+                            <source
+                                src="/task/{{ task_type }}/{{ task_id }}/setup_failure_recording?action_space={{ action_space }}&observation_type={{ observation_type }}&model_name={{ model_name }}{% if run_id %}&run_id={{ run_id }}{% endif %}{{ dataset_query }}"
+                                type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                    {% else %}
+                    <p class="muted">Setup done at timestep <strong>{{ task_status.setup_done_timestep | default(0) }}</strong>. The <strong>Recording</strong> above includes the setup phase—watch from the start to see setup.</p>
+                    {% endif %}
+                </dd>
+                {% endif %}
+            </dl>
+        </div>
+        <div id="nav-instruction" class="screenshot-nav-target screenshot-nav-instruction" data-screenshot-label="Instruction">
+            <div class="instruction-header-row">
+                <h2><i class="fas fa-tasks"></i> Instruction</h2>
+                {% if task_status.llm_wrong_data and run_id %}
+                <button
+                    type="button"
+                    id="wrong-data-eval-fix-btn"
+                    class="wrong-data-eval-fix-btn {% if wrong_data_evaluation_fixed %}is-fixed{% else %}is-not-fixed{% endif %}"
+                    data-fixed="{% if wrong_data_evaluation_fixed %}1{% else %}0{% endif %}"
+                    title="Toggle whether this wrong evaluation data issue has already been fixed">
+                    {% if wrong_data_evaluation_fixed %}FIXED{% else %}NOT FIXED{% endif %}
+                </button>
+                {% endif %}
+            </div>
+            {% if task_status.llm_wrong_data and run_id %}
+            <div id="wrong-data-eval-fix-meta" class="wrong-data-eval-fix-meta">
+                {% if wrong_data_evaluation_updated_at %}Saved: {{ wrong_data_evaluation_updated_at }}{% endif %}
+            </div>
+            {% endif %}
+            <p class="instruction-text">{{ task_info.instruction }}</p>
+        </div>
+        <div class="screenshot-nav-target screenshot-nav-explanation" data-screenshot-label="Explanation">
+            <div class="instruction-header-row">
+                <h2{% if task_status.result_score is defined and task_status.result_score is not none and task_status.result_score == 0 %} class="explanation-zero-score"{% endif %}><i class="fas fa-question-circle"></i> Explanation</h2>
+                {% if task_status.status == 'Error' and run_id %}
+                <div style="display:flex;flex-direction:column;gap:4px;">
+                    <button type="button" id="mark-agent-fail-btn" class="mark-failed-btn mark-agent-fail" title="Write agent.fail() — agent gave up / CAPTCHA">Agent.fail()</button>
+                    <button type="button" id="mark-failed-btn" class="mark-failed-btn" title="Write 0.0 — task was attempted but failed">FAILED (score=0)</button>
+                </div>
+                {% endif %}
+            </div>
+            {% if task_status.explanation %}
+            <div class="step-section {% if task_status.result_score is not none and task_status.result_score > 0 %}step-section-success{% else %}step-section-error{% endif %}">
+                <strong class="{% if task_status.result_score is not none and task_status.result_score > 0 %}explanation-label-success{% else %}explanation-label-failed{% endif %}">{% if task_status.result_score is not none and task_status.result_score > 0 %}Why it succeeded:{% else %}Why it failed:{% endif %}</strong>
+                <pre class="evaluation-details-text">{{ task_status.explanation }}</pre>
+            </div>
+            {% else %}
+            <p class="explanation-no-failure">{% if task_status.result_score is not none and task_status.result_score == 0 %}No evaluation details.{% else %}No failure.{% endif %}</p>
+            {% endif %}
+        </div>
+        {% if task_status.llm_diagnosis %}
+        <div id="nav-llm-diagnosis" class="screenshot-nav-target screenshot-nav-diagnosis" data-screenshot-label="LLM Diagnosis">
+            <h2><i class="fas fa-robot"></i> LLM Diagnosis</h2>
+            <div class="llm-diagnosis-meta">
+                <span><strong>Model:</strong> {{ task_status.llm_diagnosis.analysis_model or 'Unknown' }}</span>
+                {% if task_status.llm_diagnosis.generated_at %}
+                <span><strong>Generated:</strong> {{ task_status.llm_diagnosis.generated_at }}</span>
+                {% endif %}
+                {% if task_status.llm_diagnosis.confidence %}
+                <span><strong>Confidence:</strong> {{ task_status.llm_diagnosis.confidence }}</span>
+                {% endif %}
+                {% if task_status.llm_diagnosis.first_divergence_step is not none %}
+                <span><strong>First divergence:</strong> Step {{ task_status.llm_diagnosis.first_divergence_step }}</span>
+                {% endif %}
+            </div>
+            {% if task_status.llm_diagnosis.summary %}
+            <div class="step-section step-section-error">
+                <strong>Summary:</strong>
+                <div class="step-content">{{ task_status.llm_diagnosis.summary }}</div>
+            </div>
+            {% endif %}
+            {% if task_status.llm_diagnosis.suggestion %}
+            <div class="step-section llm-diagnosis-suggestion-box">
+                <strong>Suggestion:</strong>
+                <div class="step-content">{{ task_status.llm_diagnosis.suggestion }}</div>
+            </div>
+            {% endif %}
+            {% if task_status.llm_diagnosis.root_causes %}
+            <div class="step-section">
+                <strong>Root causes (most important to least important):</strong>
+                <div class="llm-diagnosis-cause-list">
+                    {% for cause in task_status.llm_diagnosis.root_causes %}
+                    {% set _evidence_step = cause.error_step if cause.error_step is not none else (cause.evidence_steps[0] if cause.evidence_steps else none) %}
+                    <div class="llm-diagnosis-cause{% if _evidence_step is not none %} llm-diagnosis-cause-jump{% endif %}"{% if _evidence_step is not none %} data-step-num="{{ _evidence_step }}"{% endif %}>
+                        <div class="llm-diagnosis-cause-title">
+                            {{ cause.category or cause.title }}
+                            {% if cause.confidence is not none %}
+                            <span class="llm-diagnosis-cause-meta">(confidence={{ "%.2f"|format(cause.confidence) }})</span>
+                            {% endif %}
+                        </div>
+                        <div class="llm-diagnosis-cause-evidence">
+                            <strong>Evidence step:</strong>
+                            {% if _evidence_step is not none %}
+                            {{ _evidence_step }}
+                            {% else %}
+                            unknown
+                            {% endif %}
+                        </div>
+                        {% if cause.details %}
+                        <div class="step-content">{{ cause.details }}</div>
+                        {% endif %}
+                        {% if cause.suggested_fix %}
+                        <div class="llm-diagnosis-fix"><strong>Suggested fix:</strong> {{ cause.suggested_fix }}</div>
+                        {% endif %}
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+            {% endif %}
+            {% if task_status.llm_diagnosis.prompt_issues %}
+            <div class="step-section">
+                <strong>Prompt issues:</strong>
+                <ul class="llm-diagnosis-bullets">
+                    {% for item in task_status.llm_diagnosis.prompt_issues %}
+                    <li>{{ item }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+            {% endif %}
+            {% if task_status.llm_diagnosis.recommended_changes %}
+            <div class="step-section">
+                <strong>Recommended changes:</strong>
+                <ul class="llm-diagnosis-bullets">
+                    {% for item in task_status.llm_diagnosis.recommended_changes %}
+                    <li>{{ item }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+            {% endif %}
+            {% if task_status.llm_diagnosis.trajectory_observations %}
+            <div class="step-section">
+                <strong>Trajectory observations:</strong>
+                <ul class="llm-diagnosis-bullets">
+                    {% for item in task_status.llm_diagnosis.trajectory_observations %}
+                    <li>{{ item }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+            {% endif %}
+            {% if task_status.llm_diagnosis.report_html %}
+            <div class="step-section step-section-collapsible">
+                <div class="step-section-header" tabindex="0" role="button" aria-expanded="false"><span class="step-section-chevron" aria-hidden="true"></span><strong>Full report</strong></div>
+                <div class="step-section-body">
+                    <div class="llm-diagnosis-report">{{ task_status.llm_diagnosis.report_html | safe }}</div>
+                </div>
+            </div>
+            {% endif %}
+        </div>
+        {% endif %}
+        {% set _ns = namespace(error_step=none) %}
+        {% if task_status.steps %}
+        {% for _s in task_status.steps %}
+          {% if _s.Error %}
+            {% set _ns.error_step = _s %}
+          {% endif %}
+        {% endfor %}
+        {% endif %}
+        {% if _ns.error_step %}
+        {% set _step = _ns.error_step %}
+        <div class="task-error-step-pinned">
+            <h2><i class="fas fa-exclamation-circle"></i> Error Step (Step {{ _step.step_num }})</h2>
+            <div class="step-card step-card-error">
+                <div class="step-header">
+                    <div class="step-title"><i class="fas fa-exclamation-circle"></i> Step {{ _step.step_num }} (Error)</div>
+                    <div class="step-time"><i class="far fa-clock"></i> {{ _step.action_timestamp | default('—') }}</div>
+                </div>
+                {% if _step.observation %}
+                <div class="step-section step-section-collapsible">
+                    <div class="step-section-header" tabindex="0" role="button" aria-expanded="false"><span
+                            class="step-section-chevron" aria-hidden="true"></span><strong>Observation:</strong>
+                    </div>
+                    <div class="step-section-body">
+                        <div class="step-content">{{ _step.observation }}</div>
+                    </div>
+                </div>
+                {% endif %}
+                {% if _step.reflection is defined and _step.reflection and _step.reflection|string|trim|length > 0 %}
+                <div class="step-section step-section-collapsible">
+                    <div class="step-section-header" tabindex="0" role="button" aria-expanded="false"><span
+                            class="step-section-chevron" aria-hidden="true"></span><strong>Reflection:</strong>
+                    </div>
+                    <div class="step-section-body">
+                        <div class="step-content">{{ _step.reflection }}</div>
+                    </div>
+                </div>
+                {% endif %}
+                {% if _step.thought %}
+                <div class="step-section step-section-collapsible">
+                    <div class="step-section-header" tabindex="0" role="button" aria-expanded="false"><span
+                            class="step-section-chevron" aria-hidden="true"></span><strong>{% if _step.thought_source == 'selection_decision' %}Selection Thought:{% else %}Thought:{% endif %}</strong></div>
+                    <div class="step-section-body">
+                        <div class="step-content">{{ _step.thought }}</div>
+                    </div>
+                </div>
+                {% endif %}
+                {% if _step.screenshot_file %}
+                <div class="step-screenshot-wrapper screenshot-nav-target" data-screenshot-label="Step {{ _step.step_num }} (Error)">
+                    <img src="/task/{{ task_type }}/{{ task_id }}/screenshot/{{ _step.screenshot_file }}?action_space={{ action_space }}&observation_type={{ observation_type }}&model_name={{ model_name }}{% if run_id %}&run_id={{ run_id }}{% endif %}{{ dataset_query }}"
+                        alt="Step {{ _step.step_num }} Screenshot" class="step-image" loading="lazy" decoding="async">
+                    {% if _step.grounding_coords is defined and _step.grounding_coords %}
+                    {% set _sw = _step.screenshot_width | default(screen_width) %}
+                    {% set _sh = _step.screenshot_height | default(screen_height) %}
+                    {% set _screenshot_url = '/task/' ~ task_type ~ '/' ~ task_id ~ '/screenshot/' ~ _step.screenshot_file ~ '?action_space=' ~ action_space ~ '&observation_type=' ~ observation_type ~ '&model_name=' ~ model_name ~ (('&run_id=' ~ run_id) if run_id else '') ~ dataset_query %}
+                    <div class="step-screenshot-grounding-overlay" aria-hidden="true">
+                        {% if _step.grounding_coords|length == 2 and _step.grounding_coords[0].type == 'drag_start' and _step.grounding_coords[1].type == 'drag_end' %}
+                        <svg class="grounding-drag-line" viewBox="0 0 100 100" preserveAspectRatio="none">
+                            <defs><marker id="drag-arrow-err-{{ _step.step_num }}" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="rgba(30, 136, 229, 0.8)"/></marker></defs>
+                            <line x1="{{ (_step.grounding_coords[0].x / _sw) * 100 }}" y1="{{ (_step.grounding_coords[0].y / _sh) * 100 }}" x2="{{ (_step.grounding_coords[1].x / _sw) * 100 }}" y2="{{ (_step.grounding_coords[1].y / _sh) * 100 }}" stroke="rgba(30, 136, 229, 0.6)" stroke-width="0.5" stroke-dasharray="2,2" marker-end="url(#drag-arrow-err-{{ _step.step_num }})"/>
+                        </svg>
+                        {% endif %}
+                        {% for pt in _step.grounding_coords %}
+                        <div class="step-screenshot-grounding-anchor grounding-type-{{ pt.type }}" style="left: {{ (pt.x / _sw) * 100 }}%; top: {{ (pt.y / _sh) * 100 }}%;" aria-hidden="true"><div class="step-screenshot-grounding-circle"></div><div class="step-screenshot-grounding-dot"></div></div>
+                        {# For drag paths, show only one zoom inset (Start) to avoid overlapping Start/End popups. #}
+                        {% if not (_step.grounding_coords|length == 2 and pt.type == 'drag_end') %}
+                        <div class="step-screenshot-zoom-inset grounding-type-{{ pt.type }}" title="{{ pt.type }} ({{ pt.x }}, {{ pt.y }})"
+                            style="left: {{ (pt.x / _sw) * 100 }}%; top: {{ (pt.y / _sh) * 100 }}%; transform: translate({% if _step.grounding_coords|length == 2 and loop.index0 == 1 %}{% if pt.x * 2 >= _sw %}-200{% else %}200{% endif %}{% else %}{% if pt.x * 2 < _sw %}200{% else %}-200{% endif %}{% endif %}px, {% if pt.y < (_sh * 0.25)|int %}0%{% elif pt.y > (_sh * 0.75)|int %}-100%{% else %}-50%{% endif %}); background-image: url('{{ _screenshot_url }}'); background-size: {{ _sw }}px {{ _sh }}px; background-position: {{ (60 - pt.x) | int }}px {{ (60 - pt.y) | int }}px;">{% if _step.grounding_coords|length == 2 and pt.type == 'drag_start' %}<span class="grounding-drag-label">Start</span>{% elif _step.grounding_coords|length == 2 and pt.type == 'drag_end' %}<span class="grounding-drag-label">End</span>{% endif %}</div>
+                        {% endif %}
+                        {% endfor %}
+                    </div>
+                    {% endif %}
+                    {% if _step.action_code or (_step.proposed_actions is defined and _step.proposed_actions is not none and _step.proposed_actions|length > 0) %}
+                    <div class="step-screenshot-chosen-action">
+                        {% if _step.action_code %}
+                        <pre class="step-screenshot-chosen-pre{% if _step.grounded_action %} step-grounded-action-trigger{% endif %}"{% if _step.grounded_action %} tabindex="0" role="button" aria-expanded="false" title="Click to show grounded action"{% endif %}><span class="step-action-step-prefix">Step {{ _step.step_num }}:</span> {{ _step.action_code }}</pre>
+                        {% elif _step.proposed_actions is defined and _step.proposed_actions is not none and _step.proposed_actions|length > 0 %}
+                        {% set _pa0 = _step.proposed_actions[0] %}
+                        <pre class="step-screenshot-chosen-pre{% if _step.grounded_action %} step-grounded-action-trigger{% endif %}"{% if _step.grounded_action %} tabindex="0" role="button" aria-expanded="false" title="Click to show grounded action"{% endif %}><span class="step-action-step-prefix">Step {{ _step.step_num }}:</span> {{ _pa0.action | default(_pa0) }}</pre>
+                        {% endif %}
+                        {% if _step.grounded_action %}
+                        <div class="step-grounded-action-popup" aria-hidden="true">
+                            <pre class="step-screenshot-chosen-pre step-screenshot-grounded-pre"><span class="step-action-grounded-prefix">Grounded Action:</span> {{ _step.grounded_action }}</pre>
+                        </div>
+                        {% endif %}
+                    </div>
+                    {% endif %}
+                </div>
+                {% endif %}
+                {% if _step.action_code and not (_step.proposed_actions is defined and _step.proposed_actions is not none and _step.proposed_actions|length > 0) %}
+                <div class="step-section" style="padding: 6px 10px; margin: 0 !important;">
+                    <strong
+                        style="margin: 0 0 4px 0 !important; padding: 0; display: block; line-height: 1.2;">Action:</strong>
+                    <div style="margin: 4px 0 0 0 !important; padding: 0; line-height: 1;">
+                        <pre
+                            style="margin: 0 !important; padding: 4px 8px; background: #f3f6fa; border-radius: 4px; font-size: 0.85em; border-left: 2px solid rgba(0, 123, 255, 0.3); white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word; line-height: 1.3; display: block;">{{ _step.action_code }}</pre>
+                    </div>
+                </div>
+                {% endif %}
+                {% if _step.gt_state0_mismatch_obs_capture_file or _step.gt_state0_mismatch_live_capture_file %}
+                <div class="step-section state0-mismatch-prominent">
+                    <h3 class="state0-mismatch-heading"><i class="fas fa-not-equal"></i> STATE0 MISMATCH — Visual Comparison</h3>
+                    <div class="state0-mismatch-screenshots">
+                        {% if _step.gt_state0_mismatch_obs_capture_file %}
+                        <div class="state0-mismatch-screenshot-panel">
+                            <div class="state0-mismatch-label">Expected (Obs capture){% if _step.gt_state0_mismatch_obs_hash %} <span class="state0-hash">#{{ _step.gt_state0_mismatch_obs_hash }}</span>{% endif %}</div>
+                            {% if _step.gt_state0_expected_restore_s is defined and _step.gt_state0_expected_restore_s is not none %}
+                            <div class="state1-mismatch-settle">Settle/restore time: <strong>{{ '%.2f' % _step.gt_state0_expected_restore_s }} s</strong>{% if _step.gt_state0_expected_restore_note %} <span class="state1-mismatch-settle-note">({{ _step.gt_state0_expected_restore_note }})</span>{% endif %}</div>
+                            {% endif %}
+                            <img src="/task/{{ task_type }}/{{ task_id }}/screenshot/{{ _step.gt_state0_mismatch_obs_capture_file }}?action_space={{ action_space }}&observation_type={{ observation_type }}&model_name={{ model_name }}{% if run_id %}&run_id={{ run_id }}{% endif %}{{ dataset_query }}"
+                                 alt="GT rollout obs capture mismatch screenshot"
+                                 class="step-image" loading="lazy" decoding="async">
+                        </div>
+                        {% endif %}
+                        {% if _step.gt_state0_mismatch_live_capture_file %}
+                        <div class="state0-mismatch-screenshot-panel">
+                            <div class="state0-mismatch-label">Actual ({{ _step.gt_state0_mismatch_live_capture_label | default('Pre-action after loadvm') }}){% if _step.gt_state0_mismatch_live_hash %} <span class="state0-hash">#{{ _step.gt_state0_mismatch_live_hash }}</span>{% endif %}</div>
+                            {% if _step.gt_state0_actual_restore_s is defined and _step.gt_state0_actual_restore_s is not none %}
+                            <div class="state1-mismatch-settle">Settle/restore time: <strong>{{ '%.2f' % _step.gt_state0_actual_restore_s }} s</strong>{% if _step.gt_state0_actual_restore_note %} <span class="state1-mismatch-settle-note">({{ _step.gt_state0_actual_restore_note }})</span>{% endif %}</div>
+                            {% endif %}
+                            <img src="/task/{{ task_type }}/{{ task_id }}/screenshot/{{ _step.gt_state0_mismatch_live_capture_file }}?action_space={{ action_space }}&observation_type={{ observation_type }}&model_name={{ model_name }}{% if run_id %}&run_id={{ run_id }}{% endif %}{{ dataset_query }}"
+                                 alt="GT rollout live mismatch screenshot"
+                                 class="step-image" loading="lazy" decoding="async">
+                        </div>
+                        {% endif %}
+                    </div>
+                    {% if _step.gt_state0_mismatch_context %}
+                    <div class="state0-mismatch-context">Context: {{ _step.gt_state0_mismatch_context }} | Candidate: {{ _step.gt_state0_mismatch_candidate_idx | default('?') }}</div>
+                    {% endif %}
+                </div>
+                {% endif %}
+                {% if _step.state1_mismatch_displays is defined and _step.state1_mismatch_displays %}
+                {{ render_state1_mismatch_reports(_step, _step.state1_mismatch_displays) }}
+                {% endif %}
+                {% if (_step.gt_state1_mismatch_rollout_capture_file or _step.gt_state1_mismatch_live_capture_file) and not (_step.state1_mismatch_displays is defined and _step.state1_mismatch_displays) and not _step.get('_state1_mismatch_shifted_to_committed_step') %}
+                <div class="step-section state0-mismatch-prominent state1-mismatch-report">
+                    {% set _mm = _step.state1_mismatch_detail if _step.state1_mismatch_detail is defined else none %}
+                    <h3 class="state0-mismatch-heading"><i class="fas fa-not-equal"></i> STATE1 MISMATCH — Next-step observation diverged from rollout prediction</h3>
+                    <div class="state1-mismatch-meta">
+                        <span>Step <strong>{{ _step.step_num }}</strong></span>
+                        <span>Candidate <strong>{{ _step.gt_state1_mismatch_selected_idx | default('?') }}</strong></span>
+                        {% if _mm and _mm.dhash_distance is not none %}<span>dhash <strong>{{ _mm.dhash_distance }}</strong></span>{% endif %}
+                        {% if _mm and _mm.changed_ratio is not none %}<span>changed <strong>{{ '%.1f' % (_mm.changed_ratio * 100) }}%</strong></span>{% endif %}
+                        {% if _mm and _mm.mean_diff is not none %}<span>mean_diff <strong>{{ '%.2f' % _mm.mean_diff }}</strong></span>{% endif %}
+                    </div>
+                    {% if _mm and (_mm.policy_action or _mm.grounded_action) %}
+                    <div class="state1-mismatch-actions">
+                        <div class="state1-mismatch-actions-title">Committed step {{ _step.step_num - 1 }} action (reference cand {{ _step.gt_state1_mismatch_selected_idx | default('?') }}):</div>
+                        {% if _mm.policy_action %}
+                        <div class="state1-mismatch-action-row"><span class="state1-mismatch-action-label">Policy</span><pre class="state1-mismatch-action-pre">{{ _mm.policy_action }}</pre></div>
+                        {% endif %}
+                        {% if _mm.grounded_action %}
+                        <div class="state1-mismatch-action-row"><span class="state1-mismatch-action-label">Grounded</span><pre class="state1-mismatch-action-pre">{{ _mm.grounded_action }}</pre></div>
+                        {% endif %}
+                    </div>
+                    {% endif %}
+                    <div class="state0-mismatch-screenshots state1-mismatch-screenshots-stacked">
+                        {% if _step.gt_state1_mismatch_rollout_capture_file %}
+                        <div class="state0-mismatch-screenshot-panel">
+                            <div class="state0-mismatch-label">Expected (rollout post-action){% if _step.gt_state1_mismatch_rollout_hash %} <span class="state0-hash">#{{ _step.gt_state1_mismatch_rollout_hash }}</span>{% endif %}</div>
+                            {% if _mm and _mm.ref_settle_s is not none %}
+                            <div class="state1-mismatch-settle">Settle time: <strong>{{ '%.2f' % _mm.ref_settle_s }} s</strong>{% if _mm.ref_settle_is_summed %} <span class="state1-mismatch-settle-note">(fallback total — first rollout settle not recorded)</span>{% endif %}</div>
+                            {% endif %}
+                            <img src="/task/{{ task_type }}/{{ task_id }}/screenshot/{{ _step.gt_state1_mismatch_rollout_capture_file }}?action_space={{ action_space }}&observation_type={{ observation_type }}&model_name={{ model_name }}{% if run_id %}&run_id={{ run_id }}{% endif %}{{ dataset_query }}"
+                                 alt="GT rollout state1 expected screenshot"
+                                 class="step-image" loading="lazy" decoding="async">
+                        </div>
+                        {% endif %}
+                        {% if _step.gt_state1_mismatch_live_capture_file %}
+                        <div class="state0-mismatch-screenshot-panel">
+                            <div class="state0-mismatch-label">Actual (next-step obs){% if _step.gt_state1_mismatch_live_hash %} <span class="state0-hash">#{{ _step.gt_state1_mismatch_live_hash }}</span>{% endif %}</div>
+                            {% if _mm and _mm.live_settle_s is not none %}
+                            <div class="state1-mismatch-settle">Settle time: <strong>{{ '%.2f' % _mm.live_settle_s }} s</strong>{% if _mm.live_recheck_s %} <span class="state1-mismatch-settle-note">(includes {{ '%.2f' % _mm.live_recheck_s }} s recheck)</span>{% elif _mm.live_settle_is_summed %} <span class="state1-mismatch-settle-note">(fallback total — first rollout settle not recorded)</span>{% endif %}</div>
+                            {% endif %}
+                            <img src="/task/{{ task_type }}/{{ task_id }}/screenshot/{{ _step.gt_state1_mismatch_live_capture_file }}?action_space={{ action_space }}&observation_type={{ observation_type }}&model_name={{ model_name }}{% if run_id %}&run_id={{ run_id }}{% endif %}{{ dataset_query }}"
+                                 alt="GT rollout state1 actual screenshot"
+                                 class="step-image" loading="lazy" decoding="async">
+                        </div>
+                        {% endif %}
+                    </div>
+                </div>
+                {% endif %}
+                <div class="step-section step-section-error">
+                    <strong>Error:</strong>
+                    <div class="step-content">{{ _step.Error }}</div>
+                    {% if _step.action_code %}
+                    <div class="step-content step-error-predicted-action"><strong>Predicted action:</strong>
+                        <pre class="step-error-action-pre"><span class="step-action-step-prefix">Step {{ _step.step_num }}:</span> {{ _step.action_code }}</pre>
+                    </div>
+                    {% elif _step.proposed_actions is defined and _step.proposed_actions is not none and _step.proposed_actions|length > 0 %}
+                    {% set _pa = _step.proposed_actions[0] %}
+                    {% set _pa_str = _pa.action | default(_pa) %}
+                    <div class="step-content step-error-predicted-action"><strong>Predicted action:</strong>
+                        <pre class="step-error-action-pre"><span class="step-action-step-prefix">Step {{ _step.step_num }}:</span> {{ _pa_str }}</pre>
+                    </div>
+                    {% endif %}
+                </div>
+                {{ render_planner_retry_actions(_step) }}
+                {{ render_step_execution_attempts(_step) }}
+                {{ render_proposed_actions(_step) }}
+            </div>
+        </div>
+        {% endif %}
+        <div class="task-steps">
+            <div class="task-steps-header-row">
+                <h2><i class="fas fa-list-ol"></i> Execution Steps <span class="keyboard-hint">(n / p: instruction → explanation → screenshots, i: jump to instruction, b: back)</span></h2>
+                {% if task_status.llm_diagnosis %}
+                <button type="button" id="jump-back-llm-btn" class="jump-back-llm-btn">Back to Last Root Cause (b)</button>
+                {% endif %}
+            </div>
+            <div id="steps-container">
+                {% if task_display_steps %}
+                {% for step_item in task_display_steps %}
+                {% set step = step_item.step %}
+                <div id="step-{{ step.step_num }}" class="step-card{% if step.Error %} step-card-error{% endif %}{% if step_item.is_mismatch %} step-card-mismatch{% endif %}" data-step-num="{{ step.step_num }}">
+                    <div class="step-header">
+                        <div class="step-title">{% if step.Error %}<i class="fas fa-exclamation-circle"></i>{% else %}<i
+                                class="fas fa-check-circle"></i>{% endif %} Step {{ step.step_num }}{% if step.Error %}
+                            (Error){% endif %}{% if step_item.is_mismatch %}<span class="step-mismatch-badge"><i class="fas fa-not-equal"></i> MISMATCH</span>{% endif %}</div>
+                        <div class="step-time"><i class="far fa-clock"></i> {{ step.action_timestamp | default('—') }}</div>
+                    </div>
+                    {% if step.observation %}
+                    <div class="step-section step-section-collapsible">
+                        <div class="step-section-header" tabindex="0" role="button" aria-expanded="false"><span
+                                class="step-section-chevron" aria-hidden="true"></span><strong>Observation:</strong>
+                        </div>
+                        <div class="step-section-body">
+                            <div class="step-content">{{ step.observation }}</div>
+                        </div>
+                    </div>
+                    {% endif %}
+                    {% if step.reflection is defined and step.reflection and step.reflection|string|trim|length > 0 %}
+                    <div class="step-section step-section-collapsible">
+                        <div class="step-section-header" tabindex="0" role="button" aria-expanded="false"><span
+                                class="step-section-chevron" aria-hidden="true"></span><strong>Reflection:</strong>
+                        </div>
+                        <div class="step-section-body">
+                            <div class="step-content">{{ step.reflection }}</div>
+                        </div>
+                    </div>
+                    {% endif %}
+                    {% if step.thought %}
+                    <div class="step-section step-section-collapsible">
+                        <div class="step-section-header" tabindex="0" role="button" aria-expanded="false"><span
+                                class="step-section-chevron" aria-hidden="true"></span><strong>{% if step.thought_source == 'selection_decision' %}Selection Thought:{% else %}Thought:{% endif %}</strong></div>
+                        <div class="step-section-body">
+                            <div class="step-content">{{ step.thought }}</div>
+                        </div>
+                    </div>
+                    {% endif %}
+                    {% if step.screenshot_file %}
+                    <div class="step-screenshot-wrapper screenshot-nav-target" data-screenshot-label="Step {{ step.step_num }} Policy Screenshot">
+                        <img src="/task/{{ task_type }}/{{ task_id }}/screenshot/{{ step.screenshot_file }}?action_space={{ action_space }}&observation_type={{ observation_type }}&model_name={{ model_name }}{% if run_id %}&run_id={{ run_id }}{% endif %}{{ dataset_query }}"
+                            alt="Step {{ step.step_num }} Policy Screenshot" class="step-image" loading="lazy" decoding="async">
+                        {% if step.grounding_coords is defined and step.grounding_coords %}
+                        {% set _sw = step.screenshot_width | default(screen_width) %}
+                        {% set _sh = step.screenshot_height | default(screen_height) %}
+                        {% set _screenshot_url = '/task/' ~ task_type ~ '/' ~ task_id ~ '/screenshot/' ~ step.screenshot_file ~ '?action_space=' ~ action_space ~ '&observation_type=' ~ observation_type ~ '&model_name=' ~ model_name ~ (('&run_id=' ~ run_id) if run_id else '') ~ dataset_query %}
+                        <div class="step-screenshot-grounding-overlay" aria-hidden="true">
+                            {% if step.grounding_coords|length == 2 and step.grounding_coords[0].type == 'drag_start' and step.grounding_coords[1].type == 'drag_end' %}
+                            <svg class="grounding-drag-line" viewBox="0 0 100 100" preserveAspectRatio="none">
+                                <defs><marker id="drag-arrow-{{ step.step_num }}" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="rgba(30, 136, 229, 0.8)"/></marker></defs>
+                                <line x1="{{ (step.grounding_coords[0].x / _sw) * 100 }}" y1="{{ (step.grounding_coords[0].y / _sh) * 100 }}" x2="{{ (step.grounding_coords[1].x / _sw) * 100 }}" y2="{{ (step.grounding_coords[1].y / _sh) * 100 }}" stroke="rgba(30, 136, 229, 0.6)" stroke-width="0.5" stroke-dasharray="2,2" marker-end="url(#drag-arrow-{{ step.step_num }})"/>
+                            </svg>
+                            {% endif %}
+                        {% for pt in step.grounding_coords %}
+                            <div class="step-screenshot-grounding-anchor grounding-type-{{ pt.type }}" style="left: {{ (pt.x / _sw) * 100 }}%; top: {{ (pt.y / _sh) * 100 }}%;" aria-hidden="true"><div class="step-screenshot-grounding-circle"></div><div class="step-screenshot-grounding-dot"></div></div>
+                            {# For drag paths, only render one zoom inset (Start) to avoid overlapping Start/End popups. #}
+                            {% if not (step.grounding_coords|length == 2 and pt.type == 'drag_end') %}
+                            <div class="step-screenshot-zoom-inset grounding-type-{{ pt.type }}" title="{{ pt.type }} ({{ pt.x }}, {{ pt.y }})"
+                                style="left: {{ (pt.x / _sw) * 100 }}%; top: {{ (pt.y / _sh) * 100 }}%; transform: translate({% if step.grounding_coords|length == 2 and loop.index0 == 1 %}{% if pt.x * 2 >= _sw %}-200{% else %}200{% endif %}{% else %}{% if pt.x * 2 < _sw %}200{% else %}-200{% endif %}{% endif %}px, {% if pt.y < (_sh * 0.25)|int %}0%{% elif pt.y > (_sh * 0.75)|int %}-100%{% else %}-50%{% endif %}); background-image: url('{{ _screenshot_url }}'); background-size: {{ _sw }}px {{ _sh }}px; background-position: {{ (60 - pt.x) | int }}px {{ (60 - pt.y) | int }}px;">{% if step.grounding_coords|length == 2 and pt.type == 'drag_start' %}<span class="grounding-drag-label">Start</span>{% elif step.grounding_coords|length == 2 and pt.type == 'drag_end' %}<span class="grounding-drag-label">End</span>{% endif %}</div>
+                            {% endif %}
+                            {% endfor %}
+                        </div>
+                        {% endif %}
+                        {% if step.action_code or (step.proposed_actions is defined and step.proposed_actions is not none and step.proposed_actions|length > 0) %}
+                        <div class="step-screenshot-chosen-action">
+                            {% if step.action_code %}
+                            <pre class="step-screenshot-chosen-pre{% if step.grounded_action %} step-grounded-action-trigger{% endif %}"{% if step.grounded_action %} tabindex="0" role="button" aria-expanded="false" title="Click to show grounded action"{% endif %}><span class="step-action-step-prefix">Step {{ step.step_num }}:</span> {{ step.action_code }}</pre>
+                            {% elif step.proposed_actions is defined and step.proposed_actions is not none and step.proposed_actions|length > 0 %}
+                            {% for proposed_action in step.proposed_actions %}
+                            {% set action_str = proposed_action.action | default(proposed_action) %}
+                            {% set is_selected = step.action_code and action_str|string|trim in step.action_code|string|trim %}
+                            {% if is_selected %}
+                            <pre class="step-screenshot-chosen-pre{% if step.grounded_action %} step-grounded-action-trigger{% endif %}"{% if step.grounded_action %} tabindex="0" role="button" aria-expanded="false" title="Click to show grounded action"{% endif %}><span class="step-action-step-prefix">Step {{ step.step_num }}:</span> {{ action_str }}</pre>
+                            {% endif %}
+                            {% endfor %}
+                            {% endif %}
+                            {% if step.grounded_action %}
+                            <div class="step-grounded-action-popup" aria-hidden="true">
+                                <pre class="step-screenshot-chosen-pre step-screenshot-grounded-pre"><span class="step-action-grounded-prefix">Grounded Action:</span> {{ step.grounded_action }}</pre>
+                            </div>
+                            {% endif %}
+                        </div>
+                        {% endif %}
+                    </div>
+                    {% endif %}
+                    {% if step.action_code and not (step.proposed_actions is defined and step.proposed_actions is not
+                    none and step.proposed_actions|length > 0) %}
+                    <div class="step-section" style="padding: 6px 10px; margin: 0 !important;">
+                        <strong
+                            style="margin: 0 0 4px 0 !important; padding: 0; display: block; line-height: 1.2;">Action:</strong>
+                        <div style="margin: 4px 0 0 0 !important; padding: 0; line-height: 1;">
+                            <pre
+                                style="margin: 0 !important; padding: 4px 8px; background: #f3f6fa; border-radius: 4px; font-size: 0.85em; border-left: 2px solid rgba(0, 123, 255, 0.3); white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word; line-height: 1.3; display: block;"><span class="step-action-step-prefix">Step {{ step.step_num }}:</span> {{ step.action_code }}</pre>
+                        </div>
+                    </div>
+                    {% endif %}
+                    {% if step.gt_state0_mismatch_obs_capture_file or step.gt_state0_mismatch_live_capture_file %}
+                    <div class="step-section state0-mismatch-prominent">
+                        <h3 class="state0-mismatch-heading"><i class="fas fa-not-equal"></i> STATE0 MISMATCH — Visual Comparison</h3>
+                        <div class="state0-mismatch-screenshots">
+                            {% if step.gt_state0_mismatch_obs_capture_file %}
+                            <div class="state0-mismatch-screenshot-panel">
+                                <div class="state0-mismatch-label">Expected (Obs capture){% if step.gt_state0_mismatch_obs_hash %} <span class="state0-hash">#{{ step.gt_state0_mismatch_obs_hash }}</span>{% endif %}</div>
+                                {% if step.gt_state0_expected_restore_s is defined and step.gt_state0_expected_restore_s is not none %}
+                                <div class="state1-mismatch-settle">Settle/restore time: <strong>{{ '%.2f' % step.gt_state0_expected_restore_s }} s</strong>{% if step.gt_state0_expected_restore_note %} <span class="state1-mismatch-settle-note">({{ step.gt_state0_expected_restore_note }})</span>{% endif %}</div>
+                                {% endif %}
+                                <img src="/task/{{ task_type }}/{{ task_id }}/screenshot/{{ step.gt_state0_mismatch_obs_capture_file }}?action_space={{ action_space }}&observation_type={{ observation_type }}&model_name={{ model_name }}{% if run_id %}&run_id={{ run_id }}{% endif %}{{ dataset_query }}"
+                                     alt="GT rollout obs capture mismatch screenshot"
+                                     class="step-image" loading="lazy" decoding="async">
+                            </div>
+                            {% endif %}
+                            {% if step.gt_state0_mismatch_live_capture_file %}
+                            <div class="state0-mismatch-screenshot-panel">
+                                <div class="state0-mismatch-label">Actual ({{ step.gt_state0_mismatch_live_capture_label | default('Pre-action after loadvm') }}){% if step.gt_state0_mismatch_live_hash %} <span class="state0-hash">#{{ step.gt_state0_mismatch_live_hash }}</span>{% endif %}</div>
+                                {% if step.gt_state0_actual_restore_s is defined and step.gt_state0_actual_restore_s is not none %}
+                                <div class="state1-mismatch-settle">Settle/restore time: <strong>{{ '%.2f' % step.gt_state0_actual_restore_s }} s</strong>{% if step.gt_state0_actual_restore_note %} <span class="state1-mismatch-settle-note">({{ step.gt_state0_actual_restore_note }})</span>{% endif %}</div>
+                                {% endif %}
+                                <img src="/task/{{ task_type }}/{{ task_id }}/screenshot/{{ step.gt_state0_mismatch_live_capture_file }}?action_space={{ action_space }}&observation_type={{ observation_type }}&model_name={{ model_name }}{% if run_id %}&run_id={{ run_id }}{% endif %}{{ dataset_query }}"
+                                     alt="GT rollout live mismatch screenshot"
+                                     class="step-image" loading="lazy" decoding="async">
+                            </div>
+                            {% endif %}
+                        </div>
+                        {% if step.gt_state0_mismatch_context %}
+                        <div class="state0-mismatch-context">Context: {{ step.gt_state0_mismatch_context }} | Candidate: {{ step.gt_state0_mismatch_candidate_idx | default('?') }}</div>
+                        {% endif %}
+                    </div>
+                    {% endif %}
+                    {% if step.state1_mismatch_displays is defined and step.state1_mismatch_displays %}
+                    {{ render_state1_mismatch_reports(step, step.state1_mismatch_displays) }}
+                    {% endif %}
+                    {% if (step.gt_state1_mismatch_rollout_capture_file or step.gt_state1_mismatch_live_capture_file) and not (step.state1_mismatch_displays is defined and step.state1_mismatch_displays) and not step.get('_state1_mismatch_shifted_to_committed_step') %}
+                    <div class="step-section state0-mismatch-prominent state1-mismatch-report">
+                        {% set _mm = step.state1_mismatch_detail if step.state1_mismatch_detail is defined else none %}
+                        <h3 class="state0-mismatch-heading"><i class="fas fa-not-equal"></i> STATE1 MISMATCH — Next-step observation diverged from rollout prediction</h3>
+                        <div class="state0-mismatch-screenshots">
+                            {% if step.gt_state1_mismatch_rollout_capture_file %}
+                            <div class="state0-mismatch-screenshot-panel">
+                                <div class="state0-mismatch-label">Expected (rollout post-action){% if step.gt_state1_mismatch_rollout_hash %} <span class="state0-hash">#{{ step.gt_state1_mismatch_rollout_hash }}</span>{% endif %}</div>
+                                {% if _mm and _mm.ref_settle_s is not none %}
+                                <div class="state1-mismatch-settle">Settle time: <strong>{{ '%.2f' % _mm.ref_settle_s }} s</strong>{% if _mm.ref_settle_is_summed %} <span class="state1-mismatch-settle-note">(fallback total — first rollout settle not recorded)</span>{% endif %}</div>
+                                {% endif %}
+                                <img src="/task/{{ task_type }}/{{ task_id }}/screenshot/{{ step.gt_state1_mismatch_rollout_capture_file }}?action_space={{ action_space }}&observation_type={{ observation_type }}&model_name={{ model_name }}{% if run_id %}&run_id={{ run_id }}{% endif %}{{ dataset_query }}"
+                                     alt="GT rollout state1 expected screenshot"
+                                     class="step-image" loading="lazy" decoding="async">
+                            </div>
+                            {% endif %}
+                            {% if step.gt_state1_mismatch_live_capture_file %}
+                            <div class="state0-mismatch-screenshot-panel">
+                                <div class="state0-mismatch-label">Actual (next-step obs){% if step.gt_state1_mismatch_live_hash %} <span class="state0-hash">#{{ step.gt_state1_mismatch_live_hash }}</span>{% endif %}</div>
+                                {% if _mm and _mm.live_settle_s is not none %}
+                                <div class="state1-mismatch-settle">Settle time: <strong>{{ '%.2f' % _mm.live_settle_s }} s</strong>{% if _mm.live_recheck_s %} <span class="state1-mismatch-settle-note">(includes {{ '%.2f' % _mm.live_recheck_s }} s recheck)</span>{% elif _mm.live_settle_is_summed %} <span class="state1-mismatch-settle-note">(fallback total — first rollout settle not recorded)</span>{% endif %}</div>
+                                {% endif %}
+                                <img src="/task/{{ task_type }}/{{ task_id }}/screenshot/{{ step.gt_state1_mismatch_live_capture_file }}?action_space={{ action_space }}&observation_type={{ observation_type }}&model_name={{ model_name }}{% if run_id %}&run_id={{ run_id }}{% endif %}{{ dataset_query }}"
+                                     alt="GT rollout state1 actual screenshot"
+                                     class="step-image" loading="lazy" decoding="async">
+                            </div>
+                            {% endif %}
+                        </div>
+                        <div class="state0-mismatch-context">Selected candidate: {{ step.gt_state1_mismatch_selected_idx | default('?') }}</div>
+                    </div>
+                    {% endif %}
+                    {% if step.Error %}
+                    <div class="step-section step-section-error">
+                        <strong>Error:</strong>
+                        <div class="step-content">{{ step.Error }}</div>
+                        {% if step.action_code %}
+                        <div class="step-content step-error-predicted-action"><strong>Predicted action:</strong>
+                            <pre class="step-error-action-pre"><span class="step-action-step-prefix">Step {{ step.step_num }}:</span> {{ step.action_code }}</pre>
+                        </div>
+                        {% elif step.proposed_actions is defined and step.proposed_actions is not none and step.proposed_actions|length > 0 %}
+                        {% set _pa = step.proposed_actions[0] %}
+                        {% set _pa_str = _pa.action | default(_pa) %}
+                        <div class="step-content step-error-predicted-action"><strong>Predicted action:</strong>
+                            <pre class="step-error-action-pre"><span class="step-action-step-prefix">Step {{ step.step_num }}:</span> {{ _pa_str }}</pre>
+                        </div>
+                        {% endif %}
+                    </div>
+                    {{ render_planner_retry_actions(step) }}
+                    {% endif %}
+                    {{ render_step_execution_attempts(step) }}
+                    {{ render_proposed_actions(step) }}
+                    {% if step.policy_tokens is defined or step.planner_tokens is defined or step.grounding_tokens is defined or step.select_tokens is defined %}
+                    <div class="step-section step-section-collapsible step-tokens">
+                        <div class="step-section-header" tabindex="0" role="button" aria-expanded="false"><span
+                                class="step-section-chevron" aria-hidden="true"></span><strong>Tokens this step:</strong>
+                        </div>
+                        <div class="step-section-body">
+                            <span class="step-tokens-value">
+                                Policy: {% if step.policy_tokens is defined and step.policy_tokens is not none %}{{ step.policy_tokens|intcomma }}{% elif step.planner_tokens is defined %}{{ step.planner_tokens|intcomma }}{% else %}—{% endif %}
+                                · Grounding: {{ step.grounding_tokens|intcomma }}
+                                · Judge: {{ step.select_tokens|intcomma }}
+                                {% if step.total_tokens is defined and step.total_tokens is not none %}
+                                <span style="margin-left: 8px; font-weight: 600;">Total: {{ step.total_tokens|intcomma }}</span>
+                                {% endif %}
+                            </span>
+                        </div>
+                    </div>
+                    {% endif %}
+                    {% set gt_rollout_time_s = none %}
+                    {% if step.rollout_call_s is defined and step.rollout_call_s is not none and (step.gt_rollouts is defined or (step.rollout_sub_timings is defined and step.rollout_sub_timings)) %}
+                    {% set gt_rollout_time_s = step.rollout_call_s %}
+                    {% elif step.rollout_sub_timings is defined and step.rollout_sub_timings and step.rollout_sub_timings.total_s is defined and step.rollout_sub_timings.total_s is not none %}
+                    {% set gt_rollout_time_s = step.rollout_sub_timings.total_s %}
+                    {% endif %}
+                    {% if step.policy_call_s is defined or step.planner_call_s is defined or step.judge_call_s is defined or step.grounding_call_s is defined or step.policy_to_judge_start_to_run_s is defined or step.planner_to_judge_start_to_run_s is defined or step.judge_to_grounding_start_to_run_s is defined or gt_rollout_time_s is not none %}
+                    <div class="step-section step-section-collapsible step-tokens">
+                        <div class="step-section-header" tabindex="0" role="button" aria-expanded="false"><span
+                                class="step-section-chevron" aria-hidden="true"></span><strong>Timers this step:</strong>
+                        </div>
+                        <div class="step-section-body">
+                            <span class="step-tokens-value" style="display: block; margin-top: 4px;">
+                                Policy call: {% if step.policy_call_s is defined and step.policy_call_s is not none %}{{ (step.policy_call_s|float)|round(2) }}s{% elif step.planner_call_s is defined and step.planner_call_s is not none %}{{ (step.planner_call_s|float)|round(2) }}s{% else %}N/A{% endif %}
+                                · Policy→Judge start to run: {% if step.policy_to_judge_start_to_run_s is defined and step.policy_to_judge_start_to_run_s is not none %}{{ (step.policy_to_judge_start_to_run_s|float)|round(2) }}s{% elif step.planner_to_judge_start_to_run_s is defined and step.planner_to_judge_start_to_run_s is not none %}{{ (step.planner_to_judge_start_to_run_s|float)|round(2) }}s{% else %}N/A{% endif %}
+                                · Judge call: {% if step.judge_call_s is defined and step.judge_call_s is not none %}{{ (step.judge_call_s|float)|round(2) }}s{% else %}N/A{% endif %}
+                                · Judge→Grounding start to run: {% if step.judge_to_grounding_start_to_run_s is defined and step.judge_to_grounding_start_to_run_s is not none %}{{ (step.judge_to_grounding_start_to_run_s|float)|round(2) }}s{% else %}N/A{% endif %}
+                                · Grounding call: {% if step.grounding_call_s is defined and step.grounding_call_s is not none %}{{ (step.grounding_call_s|float)|round(2) }}s{% else %}N/A{% endif %}
+                                {% if gt_rollout_time_s is not none %}
+                                · GT rollout: {{ (gt_rollout_time_s|float)|round(2) }}s
+                                {% endif %}
+                                · Settle: {% if step.info is mapping and step.info.main_vm_settle_s is defined and step.info.main_vm_settle_s is not none %}{{ (step.info.main_vm_settle_s|float)|round(2) }}s{% else %}N/A{% endif %}
+                            </span>
+                        </div>
+                    </div>
+                    {% endif %}
+                    {% if task_status.log_data and task_status.log_data.agent_responses and step_item.response_index <
+                        task_status.log_data.agent_responses|length %} <div class="step-intent">
+                        <i class="fas fa-comment"></i> <strong>Agent Intent:</strong> {{
+                        task_status.log_data.agent_responses[step_item.response_index] }}
+                </div>
+                {% endif %}
+            </div>
+            {% endfor %}
+            {% else %}
+            <div class="no-steps"><i class="far fa-frown"></i> No step data available</div>
+            {% endif %}
+            {% if task_status.initial_screenshot_file %}
+            <div class="task-final-state-after-steps">
+                <h2><i class="fas fa-image"></i> {% if task_status.initial_screenshot_file == 'final_state.png' %}Final State (after last action){% else %}Initial State (before first action){% endif %}</h2>
+                <div class="initial-screenshot-container screenshot-nav-target" data-screenshot-label="{% if task_status.initial_screenshot_file == 'final_state.png' %}Final state{% else %}Initial state{% endif %}">
+                    <img src="/task/{{ task_type }}/{{ task_id }}/screenshot/{{ task_status.initial_screenshot_file }}?action_space={{ action_space }}&observation_type={{ observation_type }}&model_name={{ model_name }}{% if run_id %}&run_id={{ run_id }}{% endif %}{{ dataset_query }}"
+                        alt="{% if task_status.initial_screenshot_file == 'final_state.png' %}Final state after last action{% else %}Initial state before first action{% endif %}" class="initial-screenshot" loading="lazy" decoding="async">
+                </div>
+            </div>
+            {% endif %}
+        </div>
+    </div>
+    </div>
+    <button class="fab fab-refresh" onclick="refreshPage()" title="Refresh"><i class="fas fa-sync-alt"></i></button>
+    <script>
+        window.TASK_DETAIL_PARAMS = {
+            dataset: {{ (dataset|default('OSWorld'))|tojson }},
+            task_type: "{{ task_type }}",
+            task_id: "{{ task_id }}",
+            filter: "{{ task_filter }}",
+            action_space: "{{ action_space }}",
+            observation_type: "{{ observation_type }}",
+            model_name: "{{ model_name }}",
+            run_id: "{{ run_id or '' }}",
+            wrong_data_evaluation: {{ (task_status.llm_wrong_data or false) | tojson }},
+            wrong_data_evaluation_fixed: {{ (wrong_data_evaluation_fixed or false) | tojson }},
+            prev_task_url: {{ prev_task_url|tojson }},
+            next_task_url: {{ next_task_url|tojson }}
+        };
+    </script>
+    <script>
+        function refreshPage() {
+            window.location.reload();
+        }
+
+        (function () {
+            var params = window.TASK_DETAIL_PARAMS || {};
+
+            function renderWrongDataEvalFixButton(btn, fixed) {
+                btn.dataset.fixed = fixed ? '1' : '0';
+                btn.textContent = fixed ? 'FIXED' : 'NOT FIXED';
+                btn.classList.toggle('is-fixed', !!fixed);
+                btn.classList.toggle('is-not-fixed', !fixed);
+            }
+
+            function initWrongDataEvaluationFixToggle() {
+                var btn = document.getElementById('wrong-data-eval-fix-btn');
+                if (!btn) return;
+                var meta = document.getElementById('wrong-data-eval-fix-meta');
+                var isSaving = false;
+
+                btn.addEventListener('click', function () {
+                    if (isSaving) return;
+                    var currentFixed = btn.dataset.fixed === '1';
+                    var nextFixed = !currentFixed;
+
+                    var q = ['dataset=' + encodeURIComponent(params.dataset || 'OSWorld')];
+                    if (params.action_space) q.push('action_space=' + encodeURIComponent(params.action_space));
+                    if (params.observation_type) q.push('observation_type=' + encodeURIComponent(params.observation_type));
+                    if (params.model_name) q.push('model_name=' + encodeURIComponent(params.model_name));
+                    if (params.run_id) q.push('run_id=' + encodeURIComponent(params.run_id));
+                    var query = q.length ? ('?' + q.join('&')) : '';
+                    var endpoint = '/api/task/' + encodeURIComponent(params.task_type) + '/' + encodeURIComponent(params.task_id) + '/wrong-data-evaluation-fix' + query;
+
+                    isSaving = true;
+                    btn.disabled = true;
+
+                    fetch(endpoint, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ fixed: nextFixed })
+                    })
+                    .then(function (resp) {
+                        return resp.json().catch(function () { return {}; }).then(function (body) {
+                            return { ok: resp.ok, body: body };
+                        });
+                    })
+                    .then(function (result) {
+                        if (!result.ok || !result.body || result.body.ok !== true) {
+                            var msg = (result.body && result.body.error) ? result.body.error : 'Failed to save status';
+                            throw new Error(msg);
+                        }
+                        var savedFixed = !!result.body.fixed;
+                        renderWrongDataEvalFixButton(btn, savedFixed);
+                        if (meta) {
+                            meta.textContent = result.body.updated_at ? ('Saved: ' + result.body.updated_at) : '';
+                        }
+                    })
+                    .catch(function (err) {
+                        console.error('wrong_data_evaluation_fix save error:', err);
+                        alert('Could not save FIXED state: ' + (err && err.message ? err.message : 'unknown error'));
+                    })
+                    .finally(function () {
+                        isSaving = false;
+                        btn.disabled = false;
+                    });
+                });
+            }
+
+            document.addEventListener('DOMContentLoaded', initWrongDataEvaluationFixToggle);
+        })();
+
+        // Mark Error task as Failed or Agent.fail()
+        (function () {
+            var params = window.TASK_DETAIL_PARAMS || {};
+            function buildQuery() {
+                var q = ['dataset=' + encodeURIComponent(params.dataset || 'OSWorld')];
+                if (params.action_space) q.push('action_space=' + encodeURIComponent(params.action_space));
+                if (params.observation_type) q.push('observation_type=' + encodeURIComponent(params.observation_type));
+                if (params.model_name) q.push('model_name=' + encodeURIComponent(params.model_name));
+                if (params.run_id) q.push('run_id=' + encodeURIComponent(params.run_id));
+                return q.length ? ('?' + q.join('&')) : '';
+            }
+            function markAs(btn, mode, label) {
+                btn.disabled = true;
+                btn.textContent = 'Saving...';
+                var endpoint = '/api/task/' + encodeURIComponent(params.task_type) + '/' + encodeURIComponent(params.task_id) + '/mark-failed' + buildQuery();
+                fetch(endpoint, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ mode: mode })
+                })
+                    .then(function (resp) { return resp.json(); })
+                    .then(function (data) {
+                        if (data.ok) {
+                            btn.textContent = 'Done';
+                            btn.classList.add('is-done');
+                            setTimeout(function () { location.reload(); }, 500);
+                        } else {
+                            throw new Error(data.error || 'Unknown error');
+                        }
+                    })
+                    .catch(function (err) {
+                        alert('Failed: ' + err.message);
+                        btn.disabled = false;
+                        btn.textContent = label;
+                    });
+            }
+            var failedBtn = document.getElementById('mark-failed-btn');
+            if (failedBtn) failedBtn.addEventListener('click', function () { markAs(failedBtn, 'failed', 'FAILED (score=0)'); });
+            var agentFailBtn = document.getElementById('mark-agent-fail-btn');
+            if (agentFailBtn) agentFailBtn.addEventListener('click', function () { markAs(agentFailBtn, 'agent_fail', 'Agent.fail()'); });
+        })();
+
+        // Prev/Next Task (respects main page filter); shortcuts: Shift+N = next, Shift+P = previous
+        (function () {
+            var params = window.TASK_DETAIL_PARAMS || {};
+            var prevLink = document.getElementById('prev-task-link');
+            var nextLink = document.getElementById('next-task-link');
+
+            function buildTaskUrl(taskType, taskId) {
+                var q = ['dataset=' + encodeURIComponent(params.dataset || 'OSWorld')];
+                if (params.action_space) q.push('action_space=' + encodeURIComponent(params.action_space));
+                if (params.observation_type) q.push('observation_type=' + encodeURIComponent(params.observation_type));
+                if (params.model_name) q.push('model_name=' + encodeURIComponent(params.model_name));
+                if (params.run_id) q.push('run_id=' + encodeURIComponent(params.run_id));
+                if (params.filter && params.filter !== 'all') q.push('filter=' + encodeURIComponent(params.filter));
+                var query = q.length ? '?' + q.join('&') : '';
+                // Always jump directly to the Instruction section on the target page.
+                return '/task/' + encodeURIComponent(taskType) + '/' + encodeURIComponent(taskId) + query + '#nav-instruction';
+            }
+
+            function initTaskNav() {
+                function applyTaskNavLinks(prevHref, nextHref) {
+                    if (prevHref) {
+                        prevLink.href = prevHref;
+                        prevLink.style.display = '';
+                    }
+                    if (nextHref) {
+                        nextLink.href = nextHref;
+                        nextLink.style.display = '';
+                    }
+                }
+
+                if (params.prev_task_url && params.next_task_url) {
+                    applyTaskNavLinks(params.prev_task_url, params.next_task_url);
+                    return;
+                }
+
+                var apiUrl = '/api/tasks/ordered-list?action_space=' + encodeURIComponent(params.action_space || '') +
+                    '&observation_type=' + encodeURIComponent(params.observation_type || '') +
+                    '&model_name=' + encodeURIComponent(params.model_name || '') +
+                    (params.run_id ? '&run_id=' + encodeURIComponent(params.run_id) : '') +
+                    '&filter=' + encodeURIComponent(params.filter || 'all') +
+                    '&dataset=' + encodeURIComponent(params.dataset || 'OSWorld');
+
+                fetch(apiUrl).then(function (r) { return r.json(); }).then(function (data) {
+                    var tasks = (data && data.tasks) ? data.tasks : [];
+                    var idx = -1;
+                    for (var i = 0; i < tasks.length; i++) {
+                        if (tasks[i].task_type === params.task_type && tasks[i].task_id === params.task_id) {
+                            idx = i;
+                            break;
+                        }
+                    }
+                    // No wraparound: only set prev/next when they exist in-bounds.
+                    if (idx >= 0 && tasks.length > 1) {
+                        var prev = idx > 0 ? tasks[idx - 1] : null;
+                        var next = idx < tasks.length - 1 ? tasks[idx + 1] : null;
+                        applyTaskNavLinks(
+                            prev ? buildTaskUrl(prev.task_type, prev.task_id) : null,
+                            next ? buildTaskUrl(next.task_type, next.task_id) : null
+                        );
+                    }
+                }).catch(function () {});
+            }
+
+            document.addEventListener('DOMContentLoaded', initTaskNav);
+
+            document.addEventListener('keydown', function (e) {
+                if (/^(input|textarea|select)$/i.test((e.target || {}).tagName) || (e.target || {}).isContentEditable) return;
+                if (e.key === '/') {
+                    var jumpInput = document.getElementById('task-id-jump-input');
+                    if (jumpInput) {
+                        e.preventDefault();
+                        jumpInput.focus();
+                        jumpInput.select();
+                    }
+                } else if (e.key === 'N') {
+                    if (nextLink.style.display !== 'none' && nextLink.href && nextLink.href !== '#') {
+                        e.preventDefault();
+                        window.location.href = nextLink.href;
+                    }
+                } else if (e.key === 'P') {
+                    if (prevLink.style.display !== 'none' && prevLink.href && prevLink.href !== '#') {
+                        e.preventDefault();
+                        window.location.href = prevLink.href;
+                    }
+                } else if (e.key === 'T' || e.key === 't') {
+                    var tutorialLink = document.getElementById('tutorial-link');
+                    if (tutorialLink && tutorialLink.href) {
+                        e.preventDefault();
+                        window.open(tutorialLink.href, '_blank', 'noopener,noreferrer');
+                    }
+                } else if (e.key === 'l' || e.key === 'L') {
+                    var runtimeLogLink = document.getElementById('runtime-log-link');
+                    if (runtimeLogLink && runtimeLogLink.href) {
+                        e.preventDefault();
+                        window.open(runtimeLogLink.href, '_blank', 'noopener,noreferrer');
+                    }
+                } else if (e.key === 'f' || e.key === 'F') {
+                    var wrongDataBtn = document.getElementById('wrong-data-eval-fix-btn');
+                    if (wrongDataBtn) {
+                        e.preventDefault();
+                        wrongDataBtn.click();
+                    }
+                }
+            });
+        })();
+
+        // Toggle Observation / Thought / Reflection when clicking the section header
+        var lastDiagnosisCauseEl = null;
+        var lastInstructionReturnTarget = null;
+
+        function captureCurrentNavContext() {
+            var y = window.scrollY || window.pageYOffset || document.documentElement.scrollTop || 0;
+            var viewportCenter = y + (window.innerHeight || 0) / 2;
+
+            var screenshotTargets = Array.prototype.slice.call(document.querySelectorAll('.screenshot-nav-target'));
+            var closestTarget = null;
+            var closestDist = Infinity;
+            for (var i = 0; i < screenshotTargets.length; i++) {
+                var rect = screenshotTargets[i].getBoundingClientRect();
+                var center = rect.top + y + rect.height / 2;
+                var dist = Math.abs(center - viewportCenter);
+                if (dist < closestDist) {
+                    closestDist = dist;
+                    closestTarget = screenshotTargets[i];
+                }
+            }
+
+            var stepCard = null;
+            var stepCards = Array.prototype.slice.call(document.querySelectorAll('.task-steps .step-card[data-step-num]'));
+            for (var j = 0; j < stepCards.length; j++) {
+                var cardRect = stepCards[j].getBoundingClientRect();
+                var cardTop = cardRect.top + y;
+                var cardBottom = cardTop + cardRect.height;
+                if (viewportCenter >= cardTop && viewportCenter <= cardBottom) {
+                    stepCard = stepCards[j];
+                    break;
+                }
+            }
+
+            lastInstructionReturnTarget = {
+                scrollY: y,
+                screenshotTargetId: closestTarget && closestTarget.id ? closestTarget.id : null,
+                stepNum: stepCard ? stepCard.getAttribute('data-step-num') : null
+            };
+            return lastInstructionReturnTarget;
+        }
+
+        function jumpToInstructionFromCurrent() {
+            var instructionEl = document.getElementById('nav-instruction');
+            if (!instructionEl) return false;
+            captureCurrentNavContext();
+            instructionEl.scrollIntoView({ behavior: 'auto', block: 'center' });
+            instructionEl.classList.add('screenshot-nav-highlight');
+            setTimeout(function () { instructionEl.classList.remove('screenshot-nav-highlight'); }, 1500);
+            return true;
+        }
+
+        function jumpBackFromInstruction() {
+            if (!lastInstructionReturnTarget) return false;
+            var target = lastInstructionReturnTarget;
+            lastInstructionReturnTarget = null;
+
+            if (target.screenshotTargetId) {
+                var byId = document.getElementById(target.screenshotTargetId);
+                if (byId) {
+                    byId.scrollIntoView({ behavior: 'auto', block: 'center' });
+                    byId.classList.add('screenshot-nav-highlight');
+                    setTimeout(function () { byId.classList.remove('screenshot-nav-highlight'); }, 1500);
+                    return true;
+                }
+            }
+
+            if (target.stepNum && jumpToStep(target.stepNum)) {
+                return true;
+            }
+
+            window.scrollTo({ top: Math.max(0, target.scrollY || 0), behavior: 'auto' });
+            return true;
+        }
+
+        function jumpToStep(stepNum) {
+            if (!stepNum) return false;
+            const stepCard = Array.prototype.find.call(
+                document.querySelectorAll('.task-steps .step-card[data-step-num]'),
+                function (el) { return String(el.getAttribute('data-step-num')) === String(stepNum); }
+            );
+            if (!stepCard) return false;
+            const screenshotTarget = stepCard.querySelector('.step-screenshot-wrapper');
+            const target = screenshotTarget || stepCard;
+            target.scrollIntoView({ behavior: 'auto', block: 'center' });
+            return true;
+        }
+
+        function jumpBackToDiagnosis() {
+            if (lastDiagnosisCauseEl && document.contains(lastDiagnosisCauseEl)) {
+                lastDiagnosisCauseEl.scrollIntoView({ behavior: 'auto', block: 'center' });
+                return true;
+            }
+            const diagnosis = document.getElementById('nav-llm-diagnosis');
+            if (!diagnosis) return false;
+            diagnosis.scrollIntoView({ behavior: 'auto', block: 'center' });
+            return true;
+        }
+
+        function closeGroundedActionPopups(exceptPopup) {
+            var popups = document.querySelectorAll('.step-grounded-action-popup.visible');
+            for (var i = 0; i < popups.length; i++) {
+                if (exceptPopup && popups[i] === exceptPopup) continue;
+                popups[i].classList.remove('visible');
+                popups[i].setAttribute('aria-hidden', 'true');
+                var trigger = popups[i].parentElement && popups[i].parentElement.querySelector('.step-grounded-action-trigger');
+                if (trigger) {
+                    trigger.setAttribute('aria-expanded', 'false');
+                }
+            }
+        }
+
+        function toggleGroundedActionPopup(trigger) {
+            if (!trigger) return;
+            var container = trigger.closest('.step-screenshot-chosen-action');
+            if (!container) return;
+            var popup = container.querySelector('.step-grounded-action-popup');
+            if (!popup) return;
+
+            var willOpen = !popup.classList.contains('visible');
+            closeGroundedActionPopups(willOpen ? popup : null);
+            popup.classList.toggle('visible', willOpen);
+            popup.setAttribute('aria-hidden', willOpen ? 'false' : 'true');
+            trigger.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+        }
+
+        document.addEventListener('DOMContentLoaded', function () {
+            const backBtn = document.getElementById('jump-back-llm-btn');
+            if (!backBtn) return;
+            backBtn.addEventListener('click', function () {
+                jumpBackToDiagnosis();
+            });
+        });
+
+        function hydrateDeferredRolloutImages(container) {
+            if (!container) return;
+            container.querySelectorAll('img[data-src]').forEach(function (img) {
+                img.src = img.dataset.src;
+                img.removeAttribute('data-src');
+            });
+        }
+
+        document.addEventListener('click', function (e) {
+
+            const diagnosisCause = e.target.closest('.llm-diagnosis-cause[data-step-num]');
+            if (diagnosisCause && jumpToStep(diagnosisCause.getAttribute('data-step-num'))) {
+                lastDiagnosisCauseEl = diagnosisCause;
+                e.preventDefault();
+                return;
+            }
+            var groundedTrigger = e.target.closest('.step-grounded-action-trigger');
+            if (groundedTrigger) {
+                e.preventDefault();
+                e.stopPropagation();
+                toggleGroundedActionPopup(groundedTrigger);
+                return;
+            }
+            const header = e.target.closest('.step-section-collapsible .step-section-header');
+            if (header) {
+                const section = header.closest('.step-section-collapsible');
+                if (section) {
+                    section.classList.toggle('expanded');
+                    header.setAttribute('aria-expanded', section.classList.contains('expanded'));
+                }
+                return;
+            }
+            const option = e.target.closest('.proposed-action-option.has-rationale, .proposed-action-option.has-rollout');
+            if (!option) {
+                if (!e.target.closest('.step-grounded-action-popup')) {
+                    closeGroundedActionPopups();
+                }
+                return;
+            }
+            const rationale = option.querySelector('.proposed-action-rationale-toggle');
+            if (rationale) rationale.classList.toggle('visible');
+            const rollout = option.querySelector('.proposed-action-rollout-toggle');
+            if (rollout) {
+                const willShow = !rollout.classList.contains('visible');
+                rollout.classList.toggle('visible');
+                if (willShow) hydrateDeferredRolloutImages(rollout);
+            }
+        });
+        document.addEventListener('keydown', function (e) {
+            const groundedTrigger = e.target.closest('.step-grounded-action-trigger');
+            if (groundedTrigger && (e.key === 'Enter' || e.key === ' ')) {
+                e.preventDefault();
+                toggleGroundedActionPopup(groundedTrigger);
+                return;
+            }
+            if (e.key === 'Escape') {
+                closeGroundedActionPopups();
+                return;
+            }
+            if (e.key !== 'Enter' && e.key !== ' ') return;
+            const header = e.target.closest('.step-section-collapsible .step-section-header');
+            if (!header) return;
+            e.preventDefault();
+            const section = header.closest('.step-section-collapsible');
+            if (section) {
+                section.classList.toggle('expanded');
+                header.setAttribute('aria-expanded', section.classList.contains('expanded'));
+            }
+        });
+
+        document.addEventListener('keydown', function (e) {
+            if (/^(input|textarea|select)$/i.test((e.target || {}).tagName) || (e.target || {}).isContentEditable) return;
+            if (e.key === 'i' || e.key === 'I') {
+                if (jumpToInstructionFromCurrent()) {
+                    e.preventDefault();
+                    return;
+                }
+            }
+            if (e.key === 'b' || e.key === 'B') {
+                if (jumpBackFromInstruction() || jumpBackToDiagnosis()) {
+                    e.preventDefault();
+                }
+            }
+        });
+
+        // N / P: jump to next/previous screenshot
+        (function () {
+            var screenshotIndex = 0;
+            function getScreenshotTargets() {
+                return Array.prototype.slice.call(document.querySelectorAll('.screenshot-nav-target'));
+            }
+            function goToScreenshot(delta) {
+                var targets = getScreenshotTargets();
+                if (targets.length === 0) return;
+                screenshotIndex = (screenshotIndex + delta + targets.length) % targets.length;
+                var el = targets[screenshotIndex];
+                if (el) {
+                    el.scrollIntoView({ behavior: 'auto', block: 'center' });
+                    el.classList.add('screenshot-nav-highlight');
+                    setTimeout(function () { el.classList.remove('screenshot-nav-highlight'); }, 1500);
+                }
+            }
+            document.addEventListener('keydown', function (e) {
+                if (/^(input|textarea|select)$/i.test((e.target || {}).tagName) || (e.target || {}).isContentEditable) return;
+                if (e.key === 'n') {
+                    e.preventDefault();
+                    goToScreenshot(1);
+                } else if (e.key === 'p') {
+                    e.preventDefault();
+                    goToScreenshot(-1);
+                }
+            });
+        })();
+
+        function getReplayUrl() {
+            return '/task/{{ task_type }}/{{ task_id }}/replay?action_space={{ action_space }}&observation_type={{ observation_type }}&model_name={{ model_name }}{% if run_id %}&run_id={{ run_id }}{% endif %}' + {{ dataset_query|tojson }};
+        }
+
+        function getRawRecordingUrl() {
+            return '/task/{{ task_type }}/{{ task_id }}/recording?action_space={{ action_space }}&observation_type={{ observation_type }}&model_name={{ model_name }}{% if run_id %}&run_id={{ run_id }}{% endif %}' + {{ dataset_query|tojson }};
+        }
+
+        function loadTaskVideo(url, source, statusText) {
+            var vid = document.getElementById('task-recording');
+            var btn = document.getElementById('toggle-video-btn');
+            if (!vid) return;
+            vid.setAttribute('data-video-source', source);
+            vid.querySelector('source').src = url + '&_t=' + Date.now();
+            vid.load();
+            if (statusText) {
+                var videoStatus = document.getElementById('video-status');
+                videoStatus.textContent = statusText;
+                videoStatus.className = 'video-status video-success';
+            }
+            if (btn) {
+                btn.textContent = source === 'replay' ? 'Show raw recording' : 'Show replay';
+            }
+        }
+
+        function generateReplay() {
+            var btn = document.getElementById('generate-replay-btn');
+            var toggleBtn = document.getElementById('toggle-video-btn');
+            var videoStatus = document.getElementById('video-status');
+            btn.disabled = true;
+            btn.textContent = 'Generating…';
+            toggleBtn.disabled = true;
+            videoStatus.textContent = 'Generating annotated replay…';
+            videoStatus.className = 'video-status';
+            var replayUrl = getReplayUrl();
+
+            fetch(replayUrl, { method: 'HEAD' }).then(function (response) {
+                var source = response.headers.get('X-OSWorld-Video-Source') || '';
+                if (response.ok && source === 'replay') {
+                    loadTaskVideo(replayUrl, 'replay', 'Annotated replay loaded');
+                    toggleBtn.disabled = false;
+                    btn.disabled = false;
+                    btn.textContent = 'Generate replay';
+                    return;
+                }
+
+                return fetch(replayUrl + '&generate=1', { method: 'HEAD' }).then(function () {
+                    var attempts = 0;
+
+                    function poll() {
+                        attempts += 1;
+                        fetch(replayUrl, { method: 'HEAD' }).then(function (r) {
+                            var src = r.headers.get('X-OSWorld-Video-Source') || '';
+                            if (r.ok && src === 'replay') {
+                                loadTaskVideo(replayUrl, 'replay', 'Annotated replay loaded');
+                                toggleBtn.disabled = false;
+                                btn.disabled = false;
+                                btn.textContent = 'Generate replay';
+                            } else if (attempts >= 40) {
+                                videoStatus.textContent = 'Replay generation did not finish. Check server logs.';
+                                videoStatus.className = 'video-status video-error';
+                                btn.disabled = false;
+                                btn.textContent = 'Generate replay';
+                            } else {
+                                setTimeout(poll, 3000);
+                            }
+                        }).catch(function () {
+                            if (attempts >= 40) {
+                                videoStatus.textContent = 'Replay generation did not finish. Check server logs.';
+                                videoStatus.className = 'video-status video-error';
+                                btn.disabled = false;
+                                btn.textContent = 'Generate replay';
+                            } else {
+                                setTimeout(poll, 3000);
+                            }
+                        });
+                    }
+
+                    setTimeout(poll, 3000);
+                });
+            }).catch(function () {
+                videoStatus.textContent = 'Unable to start replay generation';
+                videoStatus.className = 'video-status video-error';
+                btn.disabled = false;
+                btn.textContent = 'Generate replay';
+            });
+        }
+
+        function toggleVideoPlayback() {
+            var btn = document.getElementById('toggle-video-btn');
+            var vid = document.getElementById('task-recording');
+            var videoStatus = document.getElementById('video-status');
+            if (!vid || btn.disabled) return;
+
+            if (vid.getAttribute('data-video-source') === 'replay') {
+                loadTaskVideo(getRawRecordingUrl(), 'recording', 'Raw recording loaded');
+            } else {
+                loadTaskVideo(getReplayUrl(), 'replay', 'Annotated replay loaded');
+            }
+            videoStatus.className = 'video-status video-success';
+        }
+
+        // Handle video player with enhanced mobile support
+        document.addEventListener('DOMContentLoaded', function () {
+            const videoElement = document.getElementById('task-recording');
+            const videoStatus = document.getElementById('video-status');
+            const toggleVideoBtn = document.getElementById('toggle-video-btn');
+
+            if (videoElement) {
+                // Function to update status on successful video load (Range streaming allows play before full download)
+                function updateSuccessStatus() {
+                    videoStatus.textContent = 'Ready';
+                    videoStatus.className = 'video-status video-success';
+                }
+
+                // Multiple event listeners for different browser implementations
+                // The 'loadeddata' event might not fire on all mobile browsers
+                videoElement.addEventListener('loadeddata', updateSuccessStatus);
+                videoElement.addEventListener('loadedmetadata', updateSuccessStatus);
+                videoElement.addEventListener('canplay', updateSuccessStatus);
+
+                function showRecordingUnavailable() {
+                    videoStatus.textContent = 'Recording unavailable';
+                    videoStatus.className = 'video-status video-error';
+                    const reasonEl = document.getElementById('recording-unavailable-reason');
+                    const reason = document.getElementById('recording-container').getAttribute('data-recording-unavailable-reason');
+                    if (reasonEl) {
+                        reasonEl.textContent = reason || '';
+                        reasonEl.style.display = reason ? 'block' : 'none';
+                    }
+                }
+
+                // Error handling for video
+                videoElement.addEventListener('error', function (e) {
+                    console.error('Video error:', e);
+                    showRecordingUnavailable();
+                });
+
+                // Timeout for slow connections or browser issues
+                setTimeout(function () {
+                    if (videoElement.readyState >= 2 && videoStatus.textContent.indexOf('Loading') !== -1) {
+                        updateSuccessStatus();
+                    }
+                }, 3000);
+
+                // HEAD checks keep the initial page load on the raw recording while
+                // enabling replay playback only when a replay already exists.
+                function loadReplayIfReady() {
+                    fetch(getReplayUrl(), { method: 'HEAD' })
+                        .then(function (replayResponse) {
+                            var replaySource = replayResponse.headers.get('X-OSWorld-Video-Source') || '';
+                            if (replayResponse.ok && replaySource === 'replay') {
+                                toggleVideoBtn.disabled = false;
+                                toggleVideoBtn.textContent = 'Show raw recording';
+                                loadTaskVideo(getReplayUrl(), 'replay', 'Annotated replay loaded');
+                            } else {
+                                showRecordingUnavailable();
+                            }
+                        })
+                        .catch(function () {
+                            showRecordingUnavailable();
+                        });
+                }
+
+                fetch(getRawRecordingUrl(), { method: 'HEAD' })
+                    .then(function (response) {
+                        if (!response.ok && videoStatus.textContent.indexOf('Loading') !== -1) {
+                            loadReplayIfReady();
+                        }
+                    })
+                    .catch(function () {
+                        if (videoStatus.textContent.indexOf('Loading') !== -1) {
+                            loadReplayIfReady();
+                        }
+                    });
+
+                fetch(getReplayUrl(), { method: 'HEAD' })
+                    .then(function (response) {
+                        var source = response.headers.get('X-OSWorld-Video-Source') || '';
+                        if (response.ok && source === 'replay') {
+                            toggleVideoBtn.disabled = false;
+                            toggleVideoBtn.textContent = 'Show replay';
+                        }
+                    })
+                    .catch(function () {
+                    });
+            }
+        });
+    </script>
+</body>
+
+</html>

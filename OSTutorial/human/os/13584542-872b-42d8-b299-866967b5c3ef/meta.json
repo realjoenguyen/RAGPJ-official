@@ -1,0 +1,26 @@
+{
+  "id": "13584542-872b-42d8-b299-866967b5c3ef",
+  "category": "os",
+  "instruction": "I click in terminal: terminal->132x43 to change terminal size but after each reboot terminal size is set to default setting and I have to change it again. Help me set it permanently",
+  "url": "",
+  "fetched_at_unix": 1770841421,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/os/13584542-872b-42d8-b299-866967b5c3ef",
+    "article_markdown": "OSTutorial/human/os/13584542-872b-42d8-b299-866967b5c3ef/article_markdown.md",
+    "raw_json": "OSTutorial/human/os/13584542-872b-42d8-b299-866967b5c3ef/raw.json"
+  },
+  "images": {
+    "extracted_count": 1,
+    "downloaded_count": 0,
+    "failed_count": 1,
+    "reprocessed_at_unix": 1771738829
+  },
+  "source_type": "ai_generated",
+  "urls": [],
+  "task_sha256": "ff9a39c5d22737d52a49fde196318767c045f87ac74afd06a0b8fa30bd831ebe"
+}

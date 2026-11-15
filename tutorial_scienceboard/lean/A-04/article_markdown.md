@@ -1,0 +1,1 @@
+Infeasible. The task references an unresolved/undefined value `ℵ` in the theorem statement (`α.cof = ℵ`). In Lean 4 and Mathlib, `ℵ` alone is not a valid defined identifier (the notation for aleph-null is `ℵ₀`), resulting in an "unknown identifier" error that prevents the theorem statement from compiling.

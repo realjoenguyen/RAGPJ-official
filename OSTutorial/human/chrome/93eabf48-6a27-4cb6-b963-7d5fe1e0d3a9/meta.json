@@ -1,0 +1,25 @@
+{
+  "id": "93eabf48-6a27-4cb6-b963-7d5fe1e0d3a9",
+  "category": "chrome",
+  "instruction": "Could you assist me in turning off the dark mode feature in Google Chrome? I've noticed that while dark mode is great for reducing glare, it actually makes it more challenging for me to read text clearly, especially with my astigmatism.",
+  "url": "https://support.google.com/chrome/answer/9275525?hl=en&co=GENIE.Platform%3DDesktop",
+  "fetched_at_unix": 1770841085,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/chrome/93eabf48-6a27-4cb6-b963-7d5fe1e0d3a9",
+    "article_markdown": "OSTutorial/human/chrome/93eabf48-6a27-4cb6-b963-7d5fe1e0d3a9/article_markdown.md",
+    "raw_json": "OSTutorial/human/chrome/93eabf48-6a27-4cb6-b963-7d5fe1e0d3a9/raw.json"
+  },
+  "images": {
+    "extracted_count": 2,
+    "downloaded_count": 0,
+    "failed_count": 2,
+    "reprocessed_at_unix": 1771738835
+  },
+  "source_type": "human_with_url",
+  "task_sha256": "f40625af6d3e0075c4cd8dfac84b4e9d1d0e44c623a605a491d2789a76b6f6fe"
+}

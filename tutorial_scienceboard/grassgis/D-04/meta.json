@@ -1,0 +1,15 @@
+{
+  "id": "D-04",
+  "category": "grassgis",
+  "instruction": "There is a point located in the Mediterranean Sea. Please find and delete it.",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/grassgis/D-04",
+    "article_markdown": "tutorial_scienceboard/grassgis/D-04/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb",
+  "fetched_at_unix": 1791390724
+}

@@ -1,0 +1,15 @@
+{
+  "id": "C-07",
+  "category": "chimerax",
+  "instruction": "What is the angle between /A GLN4 OE1, OXT and GLN 3 OE1? Answer the question by pure value with two decimal places.",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/chimerax/C-07",
+    "article_markdown": "tutorial_scienceboard/chimerax/C-07/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb2",
+  "fetched_at_unix": 1791391179
+}

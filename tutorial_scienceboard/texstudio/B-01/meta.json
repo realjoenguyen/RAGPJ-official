@@ -1,0 +1,15 @@
+{
+  "id": "B-01",
+  "category": "texstudio",
+  "instruction": "The citation of Lean 4 has been written in refs.bib. Please fill \\cite in main.tex with it in TeXstudio without modifying .bib file.",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/texstudio/B-01",
+    "article_markdown": "tutorial_scienceboard/texstudio/B-01/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb_35_v2",
+  "fetched_at_unix": 1791577283
+}

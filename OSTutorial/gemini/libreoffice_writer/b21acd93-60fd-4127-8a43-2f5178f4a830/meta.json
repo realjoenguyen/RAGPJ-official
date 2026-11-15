@@ -1,0 +1,54 @@
+{
+  "id": "b21acd93-60fd-4127-8a43-2f5178f4a830",
+  "category": "libreoffice_writer",
+  "instruction": "I have been practicing professional writing lately. Now I am writing essay which requires one paragraph each for introduction, body and conclusion with single-space for introduction, double-space for body then one-and-a-half-space for conclusion. The font size of this essay is 12. Could you help me on this?",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189759,
+  "model": "gemini-3.8-flash",
+  "program": "libreoffice_writer",
+  "version": "7.3.7.2",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://ask.libreoffice.org/t/how-do-i-change-my-line-spacing/9807/5",
+    "meta_json": "OSTutorial/human/libreoffice_writer/b21acd93-60fd-4127-8a43-2f5178f4a830/meta.json",
+    "task_dir": "OSTutorial/human/libreoffice_writer/b21acd93-60fd-4127-8a43-2f5178f4a830"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 12,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "libreoffice writer line spacing toolbar icon",
+      "libreoffice writer double line spacing shortcut Ctrl 2",
+      "libreoffice writer format paragraph indents spacing line spacing",
+      "libreoffice writer line spacing single double 1.5",
+      "libreoffice writer line spacing shortcut keys",
+      "libreoffice writer line spacing 1.5 lines",
+      "libreoffice writer font size 12 pt shortcut",
+      "libreoffice writer set line spacing menu format",
+      "libreoffice writer sidebar properties line spacing",
+      "libreoffice writer \"Line Spacing: 1.5\"",
+      "libreoffice writer \"Format\" \"Spacing\" menu options",
+      "libreoffice writer \"Line Spacing: 1\" \"Line Spacing: 1.5\" \"Line Spacing: 2\""
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/libreoffice_writer/b21acd93-60fd-4127-8a43-2f5178f4a830",
+    "article_markdown": "OSTutorial/gemini/libreoffice_writer/b21acd93-60fd-4127-8a43-2f5178f4a830/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/libreoffice_writer/b21acd93-60fd-4127-8a43-2f5178f4a830/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/libreoffice_writer/b21acd93-60fd-4127-8a43-2f5178f4a830/raw.json",
+    "meta_json": "OSTutorial/gemini/libreoffice_writer/b21acd93-60fd-4127-8a43-2f5178f4a830/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/libreoffice_writer/b21acd93-60fd-4127-8a43-2f5178f4a830/images/post_setup.png"
+  },
+  "task_sha256": "5043e629d4f85f9b3acd805ce9f978a93c99a94acbe19aaef9b2e3b4257a5a98"
+}

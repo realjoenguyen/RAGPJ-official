@@ -1,0 +1,50 @@
+{
+  "id": "f3977615-2b45-4ac5-8bba-80c17dbe2a37",
+  "category": "vlc",
+  "instruction": "I want to watch two or more videos in same time on VLC. I tried to run multiple instances of VLC. It worked but can't play videos on those new instances. When I play video it plays on first instance instead of new instance.\nIs there any way to solve this problem?",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189811,
+  "model": "gemini-3.8-flash",
+  "program": "vlc",
+  "version": "3.0.16",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://wiki.videolan.org/VLC_HowTo/Play_multiple_instances/",
+    "meta_json": "OSTutorial/human/vlc/f3977615-2b45-4ac5-8bba-80c17dbe2a37/meta.json",
+    "task_dir": "OSTutorial/human/vlc/f3977615-2b45-4ac5-8bba-80c17dbe2a37"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "vlc use only one instance when started from file manager",
+      "vlc preferences playlist and instances",
+      "vlc allow only one instance setting",
+      "vlc multiple instances ubuntu 22 04",
+      "vlc command line multiple instances",
+      "vlc disable one instance mode linux",
+      "vlc tools preferences interface playlist and instances",
+      "vlc allow multiple instances shortcut preferences"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/vlc/f3977615-2b45-4ac5-8bba-80c17dbe2a37",
+    "article_markdown": "OSTutorial/gemini/vlc/f3977615-2b45-4ac5-8bba-80c17dbe2a37/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/vlc/f3977615-2b45-4ac5-8bba-80c17dbe2a37/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/vlc/f3977615-2b45-4ac5-8bba-80c17dbe2a37/raw.json",
+    "meta_json": "OSTutorial/gemini/vlc/f3977615-2b45-4ac5-8bba-80c17dbe2a37/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/vlc/f3977615-2b45-4ac5-8bba-80c17dbe2a37/images/post_setup.png"
+  },
+  "task_sha256": "ad9790c8ce93567daa20caafdd2fb04f7a75d2c7e24efbc77fee13e5f7515a71"
+}

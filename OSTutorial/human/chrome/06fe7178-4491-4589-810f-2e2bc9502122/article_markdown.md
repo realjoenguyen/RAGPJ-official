@@ -1,0 +1,1 @@
+Yes, you can easily restore the last closed tab in Chrome on Ubuntu by pressing Ctrl + Shift + T simultaneously. This shortcut works for individual tabs, groups of tabs, or entire closed windows in reverse order.

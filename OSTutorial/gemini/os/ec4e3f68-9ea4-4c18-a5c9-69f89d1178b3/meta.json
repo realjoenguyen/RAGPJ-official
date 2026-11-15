@@ -1,0 +1,50 @@
+{
+  "id": "ec4e3f68-9ea4-4c18-a5c9-69f89d1178b3",
+  "category": "os",
+  "instruction": "Can you remove vim from favorite app in 'favorites'?",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189787,
+  "model": "gemini-3.8-flash",
+  "program": "os",
+  "version": "Ubuntu 22.04.3 LTS",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://help.ubuntu.com/stable/ubuntu-help/shell-apps-favorites.html.en",
+    "meta_json": "OSTutorial/human/os/ec4e3f68-9ea4-4c18-a5c9-69f89d1178b3/meta.json",
+    "task_dir": "OSTutorial/human/os/ec4e3f68-9ea4-4c18-a5c9-69f89d1178b3"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "ubuntu 22 04 dock context menu remove from favorites",
+      "ubuntu remove app from favorites dock right click menu",
+      "ubuntu 22 04 remove from favorites dock",
+      "gnome shell favorite apps gsettings remove item",
+      "ubuntu 22 04 dash dock right click options",
+      "gsettings set org gnome shell favorite apps remove",
+      "ubuntu terminal remove app from dock favorites",
+      "gnome shell remove favorite terminal command"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/os/ec4e3f68-9ea4-4c18-a5c9-69f89d1178b3",
+    "article_markdown": "OSTutorial/gemini/os/ec4e3f68-9ea4-4c18-a5c9-69f89d1178b3/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/os/ec4e3f68-9ea4-4c18-a5c9-69f89d1178b3/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/os/ec4e3f68-9ea4-4c18-a5c9-69f89d1178b3/raw.json",
+    "meta_json": "OSTutorial/gemini/os/ec4e3f68-9ea4-4c18-a5c9-69f89d1178b3/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/os/ec4e3f68-9ea4-4c18-a5c9-69f89d1178b3/images/post_setup.png"
+  },
+  "task_sha256": "626d623ca44466ed3223d63fad5c08848396eca92610743d0e710971a8a31059"
+}

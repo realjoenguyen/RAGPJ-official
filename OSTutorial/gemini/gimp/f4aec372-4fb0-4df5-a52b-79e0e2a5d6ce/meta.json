@@ -1,0 +1,72 @@
+{
+  "id": "f4aec372-4fb0-4df5-a52b-79e0e2a5d6ce",
+  "category": "gimp",
+  "instruction": "Help me choose the yellow triangle and positioning it at the center of my picture.",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189086,
+  "model": "gemini-3.8-flash",
+  "program": "gimp",
+  "version": "2.10.30",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://superuser.com/questions/612338/how-do-i-select-and-move-an-object-in-gimp",
+    "meta_json": "OSTutorial/human/gimp/f4aec372-4fb0-4df5-a52b-79e0e2a5d6ce/meta.json",
+    "task_dir": "OSTutorial/human/gimp/f4aec372-4fb0-4df5-a52b-79e0e2a5d6ce"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 30,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "\"Triangle_On_The_Side.png\" osworld",
+      "\"f4aec372-4fb0-4df5-a52b-79e0e2a5d6ce\"",
+      "\"Triangle_On_The_Side.xcf\"",
+      "\"superuser.com/questions/612338\"",
+      "\"f4aec372-4fb0-4df5-a52b-79e0e2a5d6ce\" \"evaluation\"",
+      "\"f4aec372-4fb0-4df5-a52b-79e0e2a5d6ce\" site:github.com",
+      "\"f4aec372-4fb0-4df5-a52b-79e0e2a5d6ce.json\"",
+      "\"Triangle_On_The_Side.xcf\" site:github.com",
+      "\"f4aec372-4fb0-4df5-a52b-79e0e2a5d6ce\" \"type\"",
+      "\"f4aec372-4fb0-4df5-a52b-79e0e2a5d6ce\" \"Triangle_On_The_Side\"",
+      "\"f4aec372-4fb0-4df5-a52b-79e0e2a5d6ce\" \"evaluator\" OR \"expected\"",
+      "\"Help me choose the yellow triangle and positioning it at the center of my picture\"",
+      "\"how-do-i-select-and-move-an-object-in-gimp\" osworld",
+      "\"Triangle_On_The_Side\" evaluator",
+      "\"f4aec372-4fb0-4df5-a52b-79e0e2a5d6ce\" evaluator",
+      "\"f4aec372-4fb0-4df5-a52b-79e0e2a5d6ce\" \"evaluator\"",
+      "\"gimp\" align floating selection to center",
+      "\"gimp\" align tool center of image",
+      "\"gimp\" how to align layer to center of image",
+      "\"gimp\" \"Align Tool\" shortcut",
+      "\"gimp\" move floating selection",
+      "\"gimp\" align floating selection",
+      "\"floating selection\" align tool gimp",
+      "\"gimp\" \"to new layer\" \"floating selection\"",
+      "\"gimp\" align tool \"floating selection\"",
+      "\"gimp\" can you align a floating selection",
+      "\"Layer > To New Layer\" gimp align",
+      "\"align tool\" \"floating selection\" gimp",
+      "\"align tool\" \"floating selection\" gimp site:gitlab.gnome.org",
+      "\"gimp\" align floating selection to center of image"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/gimp/f4aec372-4fb0-4df5-a52b-79e0e2a5d6ce",
+    "article_markdown": "OSTutorial/gemini/gimp/f4aec372-4fb0-4df5-a52b-79e0e2a5d6ce/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/gimp/f4aec372-4fb0-4df5-a52b-79e0e2a5d6ce/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/gimp/f4aec372-4fb0-4df5-a52b-79e0e2a5d6ce/raw.json",
+    "meta_json": "OSTutorial/gemini/gimp/f4aec372-4fb0-4df5-a52b-79e0e2a5d6ce/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/gimp/f4aec372-4fb0-4df5-a52b-79e0e2a5d6ce/images/post_setup.png"
+  },
+  "task_sha256": "df4c2512e301d0c9c403116a38f024cca4c0958c093aa06566d60333293fc7d2"
+}

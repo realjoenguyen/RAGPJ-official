@@ -1,0 +1,50 @@
+{
+  "id": "6ada715d-3aae-4a32-a6a7-429b2e43fb93",
+  "category": "libreoffice_writer",
+  "instruction": "Copy the screenshot 1.png from the desktop to where my cursor is located",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189788,
+  "model": "gemini-3.8-flash",
+  "program": "libreoffice_writer",
+  "version": "7.3.7.2",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://books.libreoffice.org/en/WG76/WG7611-ImagesAndGraphics.html#toc11",
+    "meta_json": "OSTutorial/human/libreoffice_writer/6ada715d-3aae-4a32-a6a7-429b2e43fb93/meta.json",
+    "task_dir": "OSTutorial/human/libreoffice_writer/6ada715d-3aae-4a32-a6a7-429b2e43fb93"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "\"How-do-you-insert-images-into-a-LibreOffice-Writer-document\"",
+      "\"Copy the screenshot 1.png from the desktop to where my cursor is located\"",
+      "\"6ada715d-3aae-4a32-a6a7-429b2e43fb93\"",
+      "\"Viewing_Your_Class_Schedule_and_Textbooks.docx\" \"1.png\"",
+      "\"6ada715d-3aae-4a32-a6a7-429b2e43fb93\" evaluation",
+      "\"libreoffice_writer/6ada715d-3aae-4a32-a6a7-429b2e43fb93.json\"",
+      "\"Insert Image\" libreoffice writer shortcut menu",
+      "libreoffice writer \"Insert Image\" icon toolbar"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/libreoffice_writer/6ada715d-3aae-4a32-a6a7-429b2e43fb93",
+    "article_markdown": "OSTutorial/gemini/libreoffice_writer/6ada715d-3aae-4a32-a6a7-429b2e43fb93/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/libreoffice_writer/6ada715d-3aae-4a32-a6a7-429b2e43fb93/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/libreoffice_writer/6ada715d-3aae-4a32-a6a7-429b2e43fb93/raw.json",
+    "meta_json": "OSTutorial/gemini/libreoffice_writer/6ada715d-3aae-4a32-a6a7-429b2e43fb93/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/libreoffice_writer/6ada715d-3aae-4a32-a6a7-429b2e43fb93/images/post_setup.png"
+  },
+  "task_sha256": "69d0599a058dc88e41851a282127978dcaab66d18197ab210be224b192900529"
+}

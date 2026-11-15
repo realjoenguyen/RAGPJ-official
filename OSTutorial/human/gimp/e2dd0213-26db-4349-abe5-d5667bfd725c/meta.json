@@ -1,0 +1,25 @@
+{
+  "id": "e2dd0213-26db-4349-abe5-d5667bfd725c",
+  "category": "gimp",
+  "instruction": "Can you assist me in shifting the text box to the left? I keep accidentally selecting the image layer beneath it.",
+  "url": "",
+  "fetched_at_unix": 1771722011,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_batch_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/gimp/e2dd0213-26db-4349-abe5-d5667bfd725c",
+    "article_markdown": "OSTutorial/human/gimp/e2dd0213-26db-4349-abe5-d5667bfd725c/article_markdown.md",
+    "raw_json": "OSTutorial/human/gimp/e2dd0213-26db-4349-abe5-d5667bfd725c/raw.json"
+  },
+  "images": {
+    "extracted_count": 2,
+    "downloaded_count": 0,
+    "failed_count": 2,
+    "reprocessed_at_unix": 1771738824
+  },
+  "source_type": "ai_generated",
+  "urls": []
+}

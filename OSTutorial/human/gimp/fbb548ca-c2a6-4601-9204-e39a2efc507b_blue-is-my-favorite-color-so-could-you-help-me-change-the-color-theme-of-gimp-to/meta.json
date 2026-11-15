@@ -1,0 +1,24 @@
+{
+  "id": "fbb548ca-c2a6-4601-9204-e39a2efc507b",
+  "category": "gimp",
+  "source_type": "human_with_url",
+  "instruction": "Please help change GIMP's theme from dark to light.",
+  "url": "https://docs.gimp.org/3.0/en/gimp-prefs-theme.html",
+  "fetched_at_unix": 1771722667,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_batch_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/gimp/7767eef2-56a3-4cea-8c9f-48c070c7d65b",
+    "article_markdown": "OSTutorial/human/gimp/7767eef2-56a3-4cea-8c9f-48c070c7d65b/article_markdown.md",
+    "raw_json": "OSTutorial/human/gimp/7767eef2-56a3-4cea-8c9f-48c070c7d65b/raw.json"
+  },
+  "images": {
+    "extracted_count": 1,
+    "downloaded_count": 0,
+    "failed_count": 1,
+    "reprocessed_at_unix": 1771738824
+  }
+}

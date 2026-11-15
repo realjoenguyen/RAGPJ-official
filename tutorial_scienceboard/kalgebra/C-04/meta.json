@@ -1,0 +1,15 @@
+{
+  "id": "C-04",
+  "category": "kalgebra",
+  "instruction": "Calculate the sum of the first 20 terms of harmonic series in KAlgebra and store the result in variable `p`.",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/kalgebra/C-04",
+    "article_markdown": "tutorial_scienceboard/kalgebra/C-04/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb",
+  "fetched_at_unix": 1791390093
+}

@@ -1,0 +1,20 @@
+{
+  "downloaded": [
+    {
+      "url": "https://lh3.googleusercontent.com/E2q6Vj9j60Dw0Z6NZFEx5vSB9yoZJp7C8suuvQXVA_2weMCXstGD7JEvNrzX3wuQrPtL=h36",
+      "path": "OSTutorial/human/chrome/3720f614-37fd-4d04-8a6b-76f54f8c222d/images/E2q6Vj9j60Dw0Z6NZFEx5vSB9yoZJp7C8suuvQXVA_2weMCXstGD7JEvNrzX3wuQrPtL_h36.jpg"
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/3_l97rr0GvhSP2XV5OoCkV2ZDTIisAOczrSdzNCBxhIKWrjXjHucxNwocghoUa39gw=h36",
+      "path": "OSTutorial/human/chrome/3720f614-37fd-4d04-8a6b-76f54f8c222d/images/3_l97rr0GvhSP2XV5OoCkV2ZDTIisAOczrSdzNCBxhIKWrjXjHucxNwocghoUa39gw_h36.jpg"
+    }
+  ],
+  "failed": [
+    "https://superuser.com/questions/984668/images/3OI32.png",
+    "https://superuser.com/questions/984668/images/P0JIY.png",
+    "https://superuser.com/questions/984668/images/PekXL.png",
+    "https://superuser.com/questions/984668/images/cjULl.png",
+    "https://superuser.com/questions/984668/images/x2DF0.png"
+  ],
+  "extracted_count": 0
+}

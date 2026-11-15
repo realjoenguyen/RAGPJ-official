@@ -1,0 +1,26 @@
+{
+  "id": "62f7fd55-0687-4a43-b6e1-3eda16fc6252",
+  "category": "gimp",
+  "instruction": "Could you help me convert the image located at \"/home/user/logo.png\" to \".svg\" format by GIMP?",
+  "url": "",
+  "fetched_at_unix": 1770862111,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_batch_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/gimp/62f7fd55-0687-4a43-b6e1-3eda16fc6252",
+    "article_markdown": "OSTutorial/human/gimp/62f7fd55-0687-4a43-b6e1-3eda16fc6252/article_markdown.md",
+    "raw_json": "OSTutorial/human/gimp/62f7fd55-0687-4a43-b6e1-3eda16fc6252/raw.json"
+  },
+  "images": {
+    "extracted_count": 1,
+    "downloaded_count": 0,
+    "failed_count": 1,
+    "reprocessed_at_unix": 1771738826
+  },
+  "source_type": "ai_generated",
+  "urls": [],
+  "task_sha256": "141e5725a156773d44856baa33b31fdebb9ab7b34f5e8fe08e7c0ef9b9e5f1a0"
+}

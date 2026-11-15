@@ -1,0 +1,54 @@
+{
+  "id": "bedcedc4-4d72-425e-ad62-21960b11fe0d",
+  "category": "os",
+  "instruction": "Could you set the 'Dim screen when inactive' to off in setting?",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189787,
+  "model": "gemini-3.8-flash",
+  "program": "os",
+  "version": "Ubuntu 22.04.3 LTS",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://www.reddit.com/r/Ubuntu/comments/1bvfjj2/ubuntu_dims_screen_despite_dim_screen_option/",
+    "meta_json": "OSTutorial/human/os/bedcedc4-4d72-425e-ad62-21960b11fe0d/meta.json",
+    "task_dir": "OSTutorial/human/os/bedcedc4-4d72-425e-ad62-21960b11fe0d"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 12,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "gsettings org gnome settings-daemon plugins power idle-dim",
+      "ubuntu 22 04 settings power dim screen",
+      "ubuntu 22 04 dim screen when inactive setting",
+      "gnome control center power dim screen when inactive ubuntu 22 04",
+      "ubuntu 22 04 settings power saving dim screen toggle",
+      "gnome settings power screen blank dim screen ubuntu",
+      "gsettings set dim screen ubuntu 22 04",
+      "ubuntu 22 04 turn off dim screen when inactive",
+      "\"Dim Screen\" toggle power ubuntu \"22.04\"",
+      "\"Dim Screen\" \"Power\" settings ubuntu 22.04",
+      "\"Dim screen\" \"Power Saving\" ubuntu 22.04",
+      "gnome control center power \"Dim Screen\" label"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/os/bedcedc4-4d72-425e-ad62-21960b11fe0d",
+    "article_markdown": "OSTutorial/gemini/os/bedcedc4-4d72-425e-ad62-21960b11fe0d/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/os/bedcedc4-4d72-425e-ad62-21960b11fe0d/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/os/bedcedc4-4d72-425e-ad62-21960b11fe0d/raw.json",
+    "meta_json": "OSTutorial/gemini/os/bedcedc4-4d72-425e-ad62-21960b11fe0d/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/os/bedcedc4-4d72-425e-ad62-21960b11fe0d/images/post_setup.png"
+  },
+  "task_sha256": "73a3fa1fb13e26f1976f4e8e78803e3c4bb4d9ed369680e503fa734c2c8f37bc"
+}

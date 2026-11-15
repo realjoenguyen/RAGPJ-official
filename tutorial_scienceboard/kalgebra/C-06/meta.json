@@ -1,0 +1,15 @@
+{
+  "id": "C-06",
+  "category": "kalgebra",
+  "instruction": "Given planes 3x + 4y + 5z - 1 = 0 and 3x + 4y + 5z + 6 = 0, calculate their distance in KAlgebra and store the result in variable `p`.",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/kalgebra/C-06",
+    "article_markdown": "tutorial_scienceboard/kalgebra/C-06/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb",
+  "fetched_at_unix": 1791390773
+}

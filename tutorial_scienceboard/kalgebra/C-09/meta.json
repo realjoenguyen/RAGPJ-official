@@ -1,0 +1,15 @@
+{
+  "id": "C-09",
+  "category": "kalgebra",
+  "instruction": "Load the script from ~/script.kal where Archimedean spiral's equation r(a) is defined, then use the predefined variable r to plot the spiral of r(2) in KAlgebra.",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/kalgebra/C-09",
+    "article_markdown": "tutorial_scienceboard/kalgebra/C-09/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb_human",
+  "fetched_at_unix": 1791575480
+}

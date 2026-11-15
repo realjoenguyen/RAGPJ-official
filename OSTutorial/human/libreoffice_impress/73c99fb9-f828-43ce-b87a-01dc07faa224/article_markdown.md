@@ -1,0 +1,4 @@
+-   **Select Slide 2** from the Slide Pane on the left.
+-   **Click inside the content textbox** (the main area usually titled "Click to add Text").
+-   **Type "Page 1"**.
+-   **Click outside the text box** to save the changes.

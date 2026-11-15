@@ -1,0 +1,15 @@
+{
+  "id": "E-01",
+  "category": "lean",
+  "instruction": "def OP_1 (n : ℤ) : Decidable (∃ a b c d : ℤ, n = a ^ 3 + b ^ 3 + c ^ 3 + d ^ 3) := by sorry",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/lean/E-01",
+    "article_markdown": "tutorial_scienceboard/lean/E-01/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb_human_v2",
+  "fetched_at_unix": 1791576923
+}

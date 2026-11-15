@@ -1,0 +1,50 @@
+{
+  "id": "15c3b339-88f7-4a86-ab16-e71c58dcb01e",
+  "category": "thunderbird",
+  "instruction": "Help me access my outlook account with address \"anonym-x2024@outlook.com\" and password 'password' (without ') in Thunderbird. Just fill in the information and stay on that page. I will check it manually later.",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189796,
+  "model": "gemini-3.8-flash",
+  "program": "thunderbird",
+  "version": "115.6.0",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://support.mozilla.org/en-US/kb/automatic-account-configuration",
+    "meta_json": "OSTutorial/human/thunderbird/15c3b339-88f7-4a86-ab16-e71c58dcb01e/meta.json",
+    "task_dir": "OSTutorial/human/thunderbird/15c3b339-88f7-4a86-ab16-e71c58dcb01e"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "thunderbird 115 account setup \"continue\" button manual configuration",
+      "thunderbird 115 account setup fields your full name email address password",
+      "thunderbird 115 add existing email account",
+      "thunderbird setup account dialog fields \"your full name\"",
+      "thunderbird account setup fill in information and stay on that page",
+      "thunderbird add account menu file new existing mail account",
+      "thunderbird 115 switch window ubuntu dock",
+      "thunderbird 115 account manager add mail account keyboard shortcut"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/thunderbird/15c3b339-88f7-4a86-ab16-e71c58dcb01e",
+    "article_markdown": "OSTutorial/gemini/thunderbird/15c3b339-88f7-4a86-ab16-e71c58dcb01e/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/thunderbird/15c3b339-88f7-4a86-ab16-e71c58dcb01e/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/thunderbird/15c3b339-88f7-4a86-ab16-e71c58dcb01e/raw.json",
+    "meta_json": "OSTutorial/gemini/thunderbird/15c3b339-88f7-4a86-ab16-e71c58dcb01e/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/thunderbird/15c3b339-88f7-4a86-ab16-e71c58dcb01e/images/post_setup.png"
+  },
+  "task_sha256": "52c9dfcb68a25d91b44ca09de5fcc0ac349765a78a47764186d3598e8d92f94d"
+}

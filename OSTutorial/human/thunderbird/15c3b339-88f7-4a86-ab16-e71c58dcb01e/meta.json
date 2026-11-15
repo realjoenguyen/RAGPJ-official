@@ -1,0 +1,25 @@
+{
+  "id": "15c3b339-88f7-4a86-ab16-e71c58dcb01e",
+  "category": "thunderbird",
+  "instruction": "Help me access my outlook account with address \"anonym-x2024@outlook.com\" and password 'password' (without ') in Thunderbird. Just fill in the information and stay on that page. I will check it manually later.",
+  "url": "https://support.mozilla.org/en-US/kb/automatic-account-configuration",
+  "fetched_at_unix": 1771737341,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_batch_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/thunderbird/15c3b339-88f7-4a86-ab16-e71c58dcb01e",
+    "article_markdown": "OSTutorial/human/thunderbird/15c3b339-88f7-4a86-ab16-e71c58dcb01e/article_markdown.md",
+    "raw_json": "OSTutorial/human/thunderbird/15c3b339-88f7-4a86-ab16-e71c58dcb01e/raw.json"
+  },
+  "images": {
+    "extracted_count": 8,
+    "downloaded_count": 0,
+    "failed_count": 8,
+    "reprocessed_at_unix": 1771738825
+  },
+  "source_type": "human_with_url",
+  "task_sha256": "52c9dfcb68a25d91b44ca09de5fcc0ac349765a78a47764186d3598e8d92f94d"
+}

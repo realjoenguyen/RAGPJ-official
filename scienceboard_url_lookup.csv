@@ -1,0 +1,170 @@
+category,task_id,task_instruction,url
+celestia,A-01,Set the Julian date to 2400000 in Celestia.,https://en.wikibooks.org/wiki/Celestia/Time_and_Date
+celestia,A-02,Adjust the time scale to -20x slower in Celestia.,https://en.wikibooks.org/wiki/Celestia/Time_and_Date
+celestia,A-03,Display both the equatorial coordinate grid and the horizental coordinate grid at the same time in Celestia.,https://en.wikibooks.org/wiki/Celestia/Keyboard_Shortcuts
+celestia,A-04,Display constellations with their boundries in Celestia.,https://en.wikibooks.org/wiki/Celestia/Keyboard_Shortcuts
+celestia,A-05,Display orbits of dwarf planets but not moons in Celestia.,https://en.wikibooks.org/wiki/Celestia/Keyboard_Shortcuts
+celestia,A-06,Set the auto magnitude limit at 45 degrees to 9.0 and show labels for stars and open clusters in Celestia.,https://en.wikibooks.org/wiki/Celestia/Stars
+celestia,A-07,Change star style to 'scaled discs' in Celestia.,https://en.wikibooks.org/wiki/Celestia/Stars
+celestia,A-08,Change texture resolution to 'high' in Celestia.,https://en.wikibooks.org/wiki/Celestia/Visual_Navigation
+celestia,B-01,Hide Mercury in Celestia.,https://en.wikibooks.org/wiki/Celestia/Keyboard_Shortcuts
+celestia,B-02,Go to Neptune in Celestia.,https://en.wikibooks.org/wiki/Celestia/Solar_System_Navigation
+celestia,B-03,Go to Apollo 9 in Celestia.,http://www.celestiamotherlode.net/catalog/apollo.php
+celestia,B-04,Go to Orcus and display its velocity vector and planetographic grid in Celestia.,https://en.wikibooks.org/wiki/Celestia/Keyboard_Shortcuts
+celestia,B-05,Go to the moon of Eris and display its frame axes and direction vector to sun in Celestia.,https://en.wikibooks.org/wiki/Celestia/Reference_Frames
+celestia,B-06,Go to the brightest star in absolute magnitude within 20ly of Earth in Celestia.,https://en.wikibooks.org/wiki/Celestia/Star_Navigation
+celestia,B-07,Go to the Andromeda Galaxy with time scale set to 6.25x faster in Celestia.,https://en.wikibooks.org/wiki/Celestia/Galaxy_Navigation
+celestia,B-08,Approach Callisto and observe Jupiter in Celestia.,https://en.wikibooks.org/wiki/Celestia/Solar_System_Navigation
+celestia,B-09,Approach Pluto and observe sol with time stopped in Celestia.,https://en.wikibooks.org/wiki/Celestia/Solar_System_Navigation
+celestia,B-10,Completely display the Earth-Moon system and show both ecliptic lines and the ecliptic coordinate grid in Celestia.,https://en.wikibooks.org/wiki/Celestia/Keyboard_Shortcuts
+celestia,B-11,Display a complete view of the sun and its eight planets with their orbits shown in Celestia.,https://en.wikibooks.org/wiki/Celestia/Visual_Navigation
+celestia,B-12,Approach to the Earth and display a solar eclipse in Celestia.,https://en.wikibooks.org/wiki/Celestia/Solar_System_Navigation
+celestia,C-01,How many moons does Uranus have? Submit your answer without including minor moons.,https://en.wikibooks.org/wiki/Celestia/Uranus
+celestia,C-02,What is the sidereal rotation period of Hydra in hours? Submit your answer with two decimal places.,https://en.wikibooks.org/wiki/Celestia/Pluto
+celestia,C-03,Submit your answer: COSPAR ID for Gemini 9A.,http://www.celestiamotherlode.net/catalog/gemini.php
+celestia,C-04,What is the radius of UVCet? Answer the question unitted in RSun.,https://en.wikibooks.org/wiki/Celestia/Star_Navigation
+celestia,C-05,Answer the question: the surface temperature in K of the star closest to Sol.,https://en.wikibooks.org/wiki/Celestia/Stars
+celestia,C-06,Answer the question: what is the name of the only star typed in G0?,https://en.wikibooks.org/wiki/Celestia/Stars
+celestia,C-07,Submit your answer: hubble type of NGC 185.,https://en.wikibooks.org/wiki/Celestia/Galaxy_Navigation
+celestia,C-08,Answer the question: how many open clusters are recorded in Celestial browser?,https://en.wikibooks.org/wiki/Celestia/Deep_Sky_Objects
+celestia,C-09,What is the apparent magnitude of the galaxy closest to the milky way? Submit your answer with two decimal places.,https://en.wikibooks.org/wiki/Celestia/Galaxy_Navigation
+celestia,C-10,What is the radius of the farthest globular on the list from the milky way in lightyears? Submit your answer with two decimal places.,https://en.wikibooks.org/wiki/Celestia/Deep_Sky_Objects
+celestia,D-01,Go to the moon that caused the first solar eclipse in 2095 of Saturn in Celestia.,https://en.wikibooks.org/wiki/Celestia/Saturn
+celestia,D-02,Answer the question: on which day of December will the last lunar eclipse occur on Earth in 2056?,https://en.wikibooks.org/wiki/Celestia/Solar_System_Navigation
+celestia,D-03,"What is the difference value in viewing angle between the Sun and the Earth when viewed from Mars on May 28, 2150? Submit your answer with one decimal place.",https://en.wikibooks.org/wiki/Celestia/Visual_Navigation
+chimerax,A-01,Fetch 2OLX from PDB in ChimeraX.,https://www.cgl.ucsf.edu/chimerax/docs/user/commands/open.html#fetch
+chimerax,A-02,Load ~/Downloads/prot.cif in ChimeraX.,https://www.cgl.ucsf.edu/chimerax/docs/user/commands/open.html
+chimerax,A-03,Change the display of the model to ball and stick style in ChimeraX.,https://www.rbvi.ucsf.edu/chimerax/docs/user/commands/style.html
+chimerax,A-04,Display atom in sphere style and color them by chain in ChimeraX.,https://www.rbvi.ucsf.edu/chimerax/docs/user/commands/color.html#chain
+chimerax,A-05,Select all ligand(s) and color them into magenta in ChimeraX.,https://www.rbvi.ucsf.edu/chimerax/docs/user/commands/select.html
+chimerax,A-06,Rotates the view to standard orientation in ChimeraX.,https://www.rbvi.ucsf.edu/chimerax/docs/user/commands/view.html
+chimerax,A-07,Change the background to grey color in ChimeraX.,https://www.rbvi.ucsf.edu/chimerax/docs/user/commands/set.html#bgcolor
+chimerax,A-08,Change to flat lighting effect in ChimeraX.,https://www.rbvi.ucsf.edu/chimerax/docs/user/commands/lighting.html
+chimerax,A-09,Let current lighting to be ambient in ChimeraX.,https://www.rbvi.ucsf.edu/chimerax/docs/user/commands/lighting.html
+chimerax,A-10,Remove all nucleotide styling in ChimeraX.,https://www.rbvi.ucsf.edu/chimerax/docs/user/commands/nucleotides.html
+chimerax,A-11,Show nucleotides as ladders of H-bond in ChimeraX.,https://www.rbvi.ucsf.edu/chimerax/docs/user/commands/nucleotides.html
+chimerax,B-01,Draw Coulombic electrostatic potential for 3PPD in ChimeraX.,https://www.rbvi.ucsf.edu/chimerax/docs/user/commands/coulombic.html
+chimerax,B-02,Identify all hydrogen bonds in radius 0.1Å in ChimeraX.,https://www.rbvi.ucsf.edu/chimerax/docs/user/commands/hbonds.html
+chimerax,B-03,"Identify all hydrogen bonds colored in rgb(139, 0, 0) with distance tolerance of 0.6Å in ChimeraX.",https://www.rbvi.ucsf.edu/chimerax/docs/user/commands/hbonds.html
+chimerax,B-04,Select all water molecules and draw their centroids featured with radius of 1Å in ChimeraX.,https://www.rbvi.ucsf.edu/chimerax/docs/user/commands/define.html#centroid
+chimerax,B-05,Render a color key without border but with tick marks in ChimeraX.,https://www.rbvi.ucsf.edu/chimerax/docs/user/commands/key.html
+chimerax,B-06,Toggle a scale bar of length 10 and thinkness 4 in ChimeraX.,https://www.rbvi.ucsf.edu/chimerax/docs/user/commands/scalebar.html
+chimerax,B-07,Add hydrogens with method of 'steric only' in ChimeraX.,https://www.rbvi.ucsf.edu/chimerax/docs/user/commands/addh.html
+chimerax,B-08,Define the axes by water molecules of /A HOH 107 and /A HOH 108 in ChimeraX.,https://www.rbvi.ucsf.edu/chimerax/docs/user/commands/define.html#axis
+chimerax,C-01,Answer the question: what is the name of residue id /A:6?,https://www.rbvi.ucsf.edu/chimerax/docs/user/residue_info.html
+chimerax,C-02,Submit your answer: the number of oxygen atoms in the current model.,https://www.rbvi.ucsf.edu/chimerax/docs/user/commands/info.html
+chimerax,C-03,Submit your answer: DNA sequence of Chain A in upper case.,https://www.rbvi.ucsf.edu/chimerax/docs/user/commands/sequence.html
+chimerax,C-04,Submit your answer: the number of Hydrogen atoms in /A:1.,https://www.rbvi.ucsf.edu/chimerax/docs/user/commands/info.html
+chimerax,C-05,Submit your answer: the number of bonds shown in the base pairs under plain styling.,https://www.rbvi.ucsf.edu/chimerax/docs/user/commands/nucleotides.html
+chimerax,C-06,What is the distance between two atoms named CD? Answer the question by pure value with two decimal places unitted in Å.,https://www.rbvi.ucsf.edu/chimerax/docs/user/commands/distance.html
+chimerax,C-07,"What is the angle between /A GLN4 OE1, OXT and GLN 3 OE1? Answer the question by pure value with two decimal places.",https://www.rbvi.ucsf.edu/chimerax/docs/user/commands/angle.html
+chimerax,D-01,Detect all clashes with VDW overlap ≥ 0.3Å in ChimeraX.,https://www.rbvi.ucsf.edu/chimerax/docs/user/commands/clashes.html
+chimerax,D-02,Find all contacts with center-center distance ≤ 3.0Å in ChimeraX.,https://www.rbvi.ucsf.edu/chimerax/docs/user/commands/contacts.html
+chimerax,D-03,Predict the corresponding protein structure for the nucleic acid sequence of 'MGNDAFKLSSADRGDITINNESGHLIVNTAILSGDIVTLRGGEIRLVL' via AlphaFold in ChimeraX.,https://www.rbvi.ucsf.edu/chimerax/docs/user/commands/alphafold.html
+grassgis,A-01,Switch to natural_earth_dataset and load countries@PERMANENT in Grass GIS.,https://grass.osgeo.org/grass84/manuals/g.mapset.html
+grassgis,A-02,Delete the current layer and load countries@PERMANENT in Grass GIS.,https://grass.osgeo.org/grass84/manuals/g.remove.html
+grassgis,A-03,Hide the toolbar of Map Display 1 in Grass GIS.,https://grass.osgeo.org/grass84/manuals/wxGUI.html
+grassgis,A-04,Enter the editing interface of the current layer in Grass GIS.,https://grass.osgeo.org/grass84/manuals/wxGUI.vdigit.html
+grassgis,A-05,Switch the status bar to display rows and cols data in Grass GIS.,https://grass.osgeo.org/grass84/manuals/wxGUI.html
+grassgis,A-06,Switch the map scale to 1:400 in Grass GIS.,https://grass.osgeo.org/grass84/manuals/d.zoom.html
+grassgis,A-07,"Move the center point to 25°E, 20°N in Grass GIS.",https://grass.osgeo.org/grass84/manuals/d.zoom.html
+grassgis,A-08,Fully display Bulgaria on the map with the current scale unchanged in Grass GIS.,https://grass.osgeo.org/grass84/manuals/d.zoom.html
+grassgis,A-09,Which type of maps is more than the other in grassdata_piemonte_utm32n_wgs84_grass7/PERMANENT? Answer the question via either `ANS raster` or `ANS vector`.,https://grass.osgeo.org/grass84/manuals/g.list.html
+grassgis,A-10,How many provinces are there in Piemonte? Submit your answer via an integer.,https://grass.osgeo.org/grass84/manuals/v.info.html
+grassgis,B-01,Set the transparency to between 48 and 52 in Grass GIS.,https://grass.osgeo.org/grass84/manuals/d.rast.html
+grassgis,B-02,Change the name of the current layer into 'country_boundaries' in Grass GIS.,https://grass.osgeo.org/grass84/manuals/g.rename.html
+grassgis,B-03,Display category number and topology information of the current map in Grass GIS.,https://grass.osgeo.org/grass84/manuals/v.category.html
+grassgis,B-04,"Change the area color to gray, whose RGB = (191, 191, 191) in Grass GIS.",https://grass.osgeo.org/grass84/manuals/d.vect.html
+grassgis,B-05,Load the major roads of Piemonte and change their color to pure white in Grass GIS.,https://grass.osgeo.org/grass84/manuals/d.vect.html
+grassgis,B-06,Load the railways of Piemonte with a line width of 2 in Grass GIS.,https://grass.osgeo.org/grass84/manuals/d.vect.html
+grassgis,B-07,Mark all fire stations in Piemonte with flag icons in Grass GIS.,https://grass.osgeo.org/grass84/manuals/d.vect.html
+grassgis,B-08,Mark all hospitals in Piemonte with a marker size of 10 in Grass GIS.,https://grass.osgeo.org/grass84/manuals/d.vect.html
+grassgis,B-09,Mark all and only all schools that are confirmed to be wheelchair accessible in Grass GIS.,https://grass.osgeo.org/grass84/manuals/v.select.html
+grassgis,B-10,Label each province names in Piemonte using horizontally centered Ubuntu:Bold font in Grass GIS.,https://grass.osgeo.org/grass84/manuals/d.labels.html
+grassgis,B-11,Output the metadata of the current map in Grass GIS.,https://grass.osgeo.org/grass84/manuals/g.info.html
+grassgis,B-12,Perform univariate raster statistics on lake map in Grass GIS.,https://grass.osgeo.org/grass84/manuals/r.univar.html
+grassgis,B-13,Report raster statistics on current map in Grass GIS.,https://grass.osgeo.org/grass84/manuals/r.stats.html
+grassgis,C-01,Submit your answer: number of the least developed regions in the current mapset.,https://grass.osgeo.org/grass84/manuals/v.db.select.html
+grassgis,C-02,What is the provincial administrative region corresponding to 35.319°N? Answer the question in local language.,https://grass.osgeo.org/grass84/manuals/v.what.html
+grassgis,C-03,Submit your answer: name of the fire station located in Corso Regina Margherita in the current mapset.,https://grass.osgeo.org/grass84/manuals/v.db.select.html
+grassgis,C-04,Submit your answer: number of hospitals in ASTI according to the current mapset.,https://grass.osgeo.org/grass84/manuals/v.db.select.html
+grassgis,C-05,Submit your answer: post code of the school called Scuola superiore N.Rosa.,https://grass.osgeo.org/grass84/manuals/v.db.select.html
+grassgis,C-06,How many POIs are marked as Christian among the 3609 POIs in the current mapset? Answer the question via an integer.,https://grass.osgeo.org/grass84/manuals/v.db.select.html
+grassgis,C-07,What is the feature code of Capanna Margherita among 10146 geonames in the current mapset? Submit your answer in upper case.,https://grass.osgeo.org/grass84/manuals/v.db.select.html
+grassgis,D-01,Add a column named 'COLOR' to the current map with the type to be `varchar` in Grass GIS.,https://grass.osgeo.org/grass84/manuals/v.db.addcolumn.html
+grassgis,D-02,Delete the column named 'ISTAT' in the current map in Grass GIS.,https://grass.osgeo.org/grass84/manuals/v.db.dropcolumn.html
+grassgis,D-03,There is only one POI whose start date contains both month and day in the current mapset. Delete them and only keep the year data in Grass GIS.,https://grass.osgeo.org/grass84/manuals/v.db.update.html
+grassgis,D-04,There is a point located in the Mediterranean Sea. Please find and delete it.,https://grass.osgeo.org/grass84/manuals/v.edit.html
+kalgebra,A-01,Calculate the conjugate of (1 + i) in KAlgebra and store the answer in variable `p`.,https://docs.kde.org/stable5/en/kalgebra/kalgebra/commands.html
+kalgebra,A-02,Plot y = ln(x)^2 in KAlgebra.,https://docs.kde.org/stable5/en/kalgebra/kalgebra/plotting.html
+kalgebra,A-03,Plot the single blade rotating hyperboloid of x^2 + y^2 - z^2 = 1 in KAlgebra.,https://docs.kde.org/stable5/en/kalgebra/kalgebra/plotting.html
+kalgebra,A-04,Answer the question: name of the built-in function which calculate the inverse of a matrix.,https://docs.kde.org/stable5/en/kalgebra/kalgebra/commands.html
+kalgebra,B-01,Switch to the tab of '2D Graph' and plot f(x) = x^2 in KAlgebra.,https://docs.kde.org/stable5/en/kalgebra/kalgebra/plotting.html
+kalgebra,B-02,Remove Euler's constant from variables list in KAlgebra.,https://docs.kde.org/stable5/en/kalgebra/kalgebra/commands.html
+kalgebra,B-03,Delete the trifolium curve in KAlgebra.,https://docs.kde.org/stable5/en/kalgebra/kalgebra/plotting.html
+kalgebra,B-04,Change the color of the given curve into pure black in KAlgebra.,https://docs.kde.org/stable5/en/kalgebra/kalgebra/plotting.html
+kalgebra,B-05,Change resolution of the given curve into 'Very Fine' in KAlgebra.,https://docs.kde.org/stable5/en/kalgebra/kalgebra/plotting.html
+kalgebra,B-06,Change the style of the given surface into 'Lines' in KAlgebra.,https://docs.kde.org/stable5/en/kalgebra/kalgebra/plotting.html
+kalgebra,B-07,"Replace the given surface with F(x, y) = sin(x^2) + sin(y^2) - e^(sin(x) + sin(y)) in KAlgebra.",https://docs.kde.org/stable5/en/kalgebra/kalgebra/plotting.html
+kalgebra,C-01,Calculate the value of log_2(3) in KAlgebra and store the result in variable `p`.,https://docs.kde.org/stable5/en/kalgebra/kalgebra/commands.html
+kalgebra,C-02,Compare e^π and π^e in KAlgebra and store the bigger one in variable `p`.,https://docs.kde.org/stable5/en/kalgebra/kalgebra/commands.html
+kalgebra,C-03,Suppose f(n) to be the n-st fibonacci sequence and f(1) = f(2) = 1. Calculate f(24) in KAlgebra and submit the result via `ANS`.,https://docs.kde.org/stable5/en/kalgebra/kalgebra/commands.html
+kalgebra,C-04,Calculate the sum of the first 20 terms of harmonic series in KAlgebra and store the result in variable `p`.,https://docs.kde.org/stable5/en/kalgebra/kalgebra/commands.html
+kalgebra,C-05,"Load script from ~/script.kal where vector a are defined. Let b = (√3, 2); calculate their inner product in KAlgebra and store the result in variable `p`.",https://docs.kde.org/stable5/en/kalgebra/kalgebra/commands.html
+kalgebra,C-06,"Given planes 3x + 4y + 5z - 1 = 0 and 3x + 4y + 5z + 6 = 0, calculate their distance in KAlgebra and store the result in variable `p`.",https://docs.kde.org/stable5/en/kalgebra/kalgebra/commands.html
+kalgebra,C-07,"Given that f(x) = ln(x + 1) + (x^2 - x), plot f'(x) in KAlgebra.",https://docs.kde.org/stable5/en/kalgebra/kalgebra/plotting.html
+kalgebra,C-08,Plot f(x) = x^2 - ln(x) - 1 with its tangent at x = 1 in KAlgebra.,https://docs.kde.org/stable5/en/kalgebra/kalgebra/plotting.html
+kalgebra,C-09,"Load the script from ~/script.kal where Archimedean spiral's equation r(a) is defined, then use the predefined variable r to plot the spiral of r(2) in KAlgebra.",https://docs.kde.org/stable5/en/kalgebra/kalgebra/plotting.html
+kalgebra,C-10,"Let f(x) = 1/x - ln(x), g(x) = (x^2 + 1) * e^x - 1. Plot f ∘ g in KAlgebra.",https://docs.kde.org/stable5/en/kalgebra/kalgebra/plotting.html
+kalgebra,C-11,"Given a function f(x) = (x + 2)ln(x), plot its inverse function f^{-1}(x) in KAlgebra.",https://docs.kde.org/stable5/en/kalgebra/kalgebra/plotting.html
+kalgebra,C-12,"Plot a curve of all points whose Euclidean distance product from (1, 0) and (-1, 0) is equal to 16 in KAlgebra.",https://docs.kde.org/stable5/en/kalgebra/kalgebra/plotting.html
+kalgebra,C-13,Given a function f(x) = (x^2 - x) * e^x - 1 (x < 0). Try to plot a function g(x) such that g(x) is an even function that mirrors f(x) to the positive x-axis in KAlgebra.,https://docs.kde.org/stable5/en/kalgebra/kalgebra/plotting.html
+kalgebra,C-14,"Plot a sphere with diameter 2√2 and origin (0, 0, 0) in KAlgebra.",https://docs.kde.org/stable5/en/kalgebra/kalgebra/plotting.html
+kalgebra,C-15,"Plot a plane passing through three points (1, 0, 0), (0, 2, 0) and (0, 0, 3) in KAlgebra.",https://docs.kde.org/stable5/en/kalgebra/kalgebra/plotting.html
+kalgebra,C-16,Plot a plane parallel to the plane 3x + y - z + 4 = 0 with a z-intercept of -2 in KAlgebra.,https://docs.kde.org/stable5/en/kalgebra/kalgebra/plotting.html
+kalgebra,C-17,"If the equation of a cylinder directrix is { x^2 + y^2 + z^2 = 1, 2x^2 + 2y^2 + z^2 = 2 } and the direction numbers of its busbar are -1, 0, 1, please plot this cylinder in KAlgebra.",https://docs.kde.org/stable5/en/kalgebra/kalgebra/plotting.html
+kalgebra,D-01,Suppose that f(n) = ln(n) / n where n is a natural number. Calculate the max f(n) in KAlgebra and store the value in variable `M`. Hint: try to plot the corresponding function to observe its monotonicity.,https://docs.kde.org/stable5/en/kalgebra/kalgebra/plotting.html
+kalgebra,D-02,Find the area of ​​the given figure in KAlgebra and store the value in variable `area`.,https://docs.kde.org/stable5/en/kalgebra/kalgebra/plotting.html
+kalgebra,D-03,Let f(x) = 2sin(x) and g(x) = x + 1/(2x). Find the number of zeros of the equation f(x) = g(x) and submit your answer via `ANS`.,https://docs.kde.org/stable5/en/kalgebra/kalgebra/plotting.html
+lean,A-01,"theorem PT_1 {R : Sort u → Sort u → Prop} (h₁ : ∀ x, ∀ y, R x y → R y x) (h₂ : ∀ x, ∀ y, ∀ z, R x y ∧ R y z →  R x z) (h₃ : ∀ x, ∃ y, R x y) : ∀ x, R x x := by sorry",https://leanprover.github.io/theorem_proving_in_lean4/propositions_and_proofs.html
+lean,A-02,theorem PT_2 : ack x (y + 1) < ack (x + 1) y := by sorry,https://leanprover.github.io/theorem_proving_in_lean4/propositions_and_proofs.html
+lean,A-03,theorem ST_1 (X : ZFSet) : ((IsTransitive X) ↔ (X ⊆ powerset X)) ∧ ((IsTransitive X) ↔ ((⋃₀ X : ZFSet) ⊆ X)) := by sorry,https://leanprover.github.io/theorem_proving_in_lean4/propositions_and_proofs.html
+lean,A-04,theorem ST_2 (α : Ordinal) (h₁ : IsLimit α) (h₂ : α < ω_ 1) : α.cof = ℵ := by sorry,https://leanprover.github.io/theorem_proving_in_lean4/propositions_and_proofs.html
+lean,A-05,theorem ST_3 (h : 𝔠 > ℵ_ (ord ℵ₁)) : (ℷ (ℵ_ ω) = 2 ^ ℵ₀) ∧ (ℷ (ℵ_ <| ω_ 1) = 2 ^ ℵ₁) := by sorry,https://leanprover.github.io/theorem_proving_in_lean4/propositions_and_proofs.html
+lean,B-01,theorem DM_1 {a p : ℕ} (h₁ : Nat.Prime p) (h₂ : Odd a) (h₃ : IsCoprime a p) : (a ^ (p - 1) + (p - 1) ^ a) ≡ 0 [ZMOD p] := by sorry,https://leanprover-community.github.io/mathematics_in_lean/05_Number_Theory.html
+lean,B-02,"theorem DM_2 {n e : ℕ} {G : SimpleGraph V} [Fintype V] [Fintype G.edgeSet] [DecidableEq V] (h₁ : n = Fintype.card V ∧ e = Fintype.card G.edgeSet) (h₂ : ∀ v₁ : V, ∀ v₂ : V, ∃ w : G.Walk v₁ v₂, w.IsHamiltonian) : n ≥ 4 → 2 * e ≥ 3 * n + 1 := by sorry",https://leanprover-community.github.io/mathematics_in_lean/
+lean,B-03,"theorem DM_3 {L : Language} [L.Structure M₁] [L.Structure M₂] (h : M₁ ≅[L] M₂) : ∃ N : Bundled L.Structure, Nonempty (M₁ ↪ₑ[L] N) ∧ Nonempty (M₂ ↪ₑ[L] N) := by sorry",https://leanprover-community.github.io/mathematics_in_lean/
+lean,B-04,theorem DM_4 [Primcodable α] [Primcodable β] [Primcodable γ] [Primcodable δ] {p : α → Prop} {q : β → Prop} {r : γ → Prop} {s : δ → Prop} (h₁ : ManyOneEquiv p r) (h₂ : ManyOneEquiv q s) : ManyOneEquiv (Sum.elim p q) (Sum.elim r s) := by sorry,https://leanprover-community.github.io/mathematics_in_lean/
+lean,B-05,theorem AA_1 [Group G] [IsCyclic G] (N : Subgroup G) [Pow (G ⧸ N) ℤ] : IsCyclic (G ⧸ N) := by sorry,https://leanprover-community.github.io/mathematics_in_lean/
+lean,B-06,"theorem AA_2 [Ring R] (N : Ideal R) [DivisionRing (R ⧸ N)] (a : R) : (∃ t : N, t = a * a) → (∃ t' : N, t' = a) := by sorry",https://leanprover-community.github.io/mathematics_in_lean/
+lean,B-07,theorem AA_3 {K E F : Set α} [Field K] [Field E] [Field F] [Algebra F E] [Algebra F K] (h₁ : F ⊆ E) (h₂ : E ⊆ K) (h₃ : Normal F K) : Nonempty (Algebra E K) ∧ ([Algebra E K] → (Normal E K)) := by sorry,https://leanprover-community.github.io/mathematics_in_lean/
+lean,C-01,theorem TP_1 [TopologicalSpace X] [TopologicalSpace Y] (h₁ : X ≃ₜ Y) (h₂ : MetrizableSpace X) : MetrizableSpace Y := by sorry,https://leanprover.github.io/theorem_proving_in_lean4/propositions_and_proofs.html
+lean,C-02,theorem TP_2 [TopologicalSpace X] (A B : Set X) (h : (derivedSet A) ⊆ B ∧ B ⊆ A) : IsClosed B := by sorry,https://leanprover.github.io/theorem_proving_in_lean4/propositions_and_proofs.html
+lean,C-03,"theorem TP_3 [TopologicalSpace X] [TopologicalSpace Y] (f : X → Y) (Z : Set X) (h₁ : Continuous f) (h₂ : IsConnected Z) : IsConnected {y : Y | ∃ z ∈ Z, f z = y} := by sorry",https://leanprover.github.io/theorem_proving_in_lean4/propositions_and_proofs.html
+lean,C-04,"theorem TP_4 [𝒯₁ : TopologicalSpace X] [𝒯₂ : TopologicalSpace X] (h : ∀ x : Set X, 𝒯₁.IsOpen x → 𝒯₂.IsOpen x) : (@T0Space X 𝒯₁ → @T0Space X 𝒯₂) ∧ (@T1Space X 𝒯₁ → @T1Space X 𝒯₂) := by sorry",https://leanprover.github.io/theorem_proving_in_lean4/propositions_and_proofs.html
+lean,C-05,theorem TP_5 [TopologicalSpace X] [RegularSpace X] (A Y : Set X) (h₁ : IsCompact A) (h₂ : A ⊆ Y ∧ Y ⊆ Aᶜ) : IsCompact Y := by sorry,https://leanprover.github.io/theorem_proving_in_lean4/propositions_and_proofs.html
+lean,D-01,"theorem AP_1 (A : ℝ) (f : ℝ → ℝ) (h₁ : A > 0) (h₂ : Tendsto f atBot (𝓝 A)) : ∃ X : ℝ, X > 0 ∧ (∀ x < -X, A < 2 * f x ∧ 2 * f x < 3 * A) := by sorry",https://leanprover-community.github.io/mathematics_in_lean/
+lean,D-02,"theorem AP_2 (S : Set ℝ) (f f' : ℝ → ℝ) (h₁ : ∀ x ∈ S, HasDerivWithinAt f (f' x) S x) (h₂ : ∃ M : ℝ, ∀ x ∈ S, |f' x| ≤ M) : UniformContinuousOn f S := by sorry",https://leanprover-community.github.io/mathematics_in_lean/
+lean,D-03,"theorem AP_3 {a b : ℝ} (f : ℝ → ℝ) (h₁ : ContinuousOn f (Icc a b)) (h₂ : (∫ x in a..b, (f x) ^ 2) = 0) : ∀ x ∈ Icc a b, f x = 0 := by sorry",https://leanprover-community.github.io/mathematics_in_lean/
+lean,D-04,theorem MT_1 (𝒞 : Set (Set Ω)) (h : #𝒞 = ℵ₀) : #(generateSetAlgebra 𝒞) = ℵ₀ := by sorry,https://leanprover-community.github.io/mathematics_in_lean/
+lean,D-05,"theorem MT_2 [MeasurableSpace Ω] (μ_ : ℕ → Measure Ω) (f : Set Ω → ℝ≥0∞) (h₁ : ∀ n : ℕ, ∀ A : Set Ω, (μ_ n).measureOf A ≤ (μ_ (n + 1)).measureOf A) (h₂ : ∀ A : Set Ω, Tendsto (fun n => (μ_ n).measureOf A) atTop (𝓝 (f A))) : ∃ μ : Measure Ω, μ.measureOf = f := by sorry",https://leanprover-community.github.io/mathematics_in_lean/
+lean,D-06,"theorem MT_3 {a b : ℝ} {μ : Measure <| Icc a b} (f_ : ℕ → Icc a b → ℝ) (f : Icc a b → ℝ) (g : ℝ → ℝ) (h₁ : TendstoInMeasure μ f_ atTop f) (h₂ : ∃ M : ℝ, ∀ x : Icc a b, |f x| < M) (h₃ : ContinuousOn g univ) : TendstoInMeasure μ (fun n => g ∘ (f_ n)) atTop (g ∘ f) := by sorry",https://leanprover-community.github.io/mathematics_in_lean/
+lean,D-07,"theorem MT_4 [MeasureSpace Ω] [IsProbabilityMeasure (ℙ : Measure Ω)] (X : Ω → ℝ) {p : ℕ} {X : Ω → ℝ} (h₁ : p > 0) (h₂ : Integrable X) (h₃ : ∃ M : ℝ, 𝔼[fun ω => |X ω| ^ p] = M) : Tendsto (fun (x : ℝ) => (x ^ p) * (ℙ {ω : Ω | |X ω| > x}).toReal) atTop (𝓝 0) := by sorry",https://leanprover-community.github.io/mathematics_in_lean/
+lean,E-01,"def OP_1 (n : ℤ) : Decidable (∃ a b c d : ℤ, n = a ^ 3 + b ^ 3 + c ^ 3 + d ^ 3) := by sorry",https://leanprover-community.github.io/mathematics_in_lean/
+lean,E-02,"def OP_2 (I : Set (Set α)) (h : ideal I) : Decidable (∃ A ⊆ I, (inter_family A) ∧ (∀ B ⊆ I, (inter_family B) → (#B ≤ #A)) ∧ (star A)) := by sorry",https://leanprover-community.github.io/mathematics_in_lean/
+texstudio,A-01,"Find the angle between /A GLN4 OE1, OXT and GLN 3 OE1 in ChimeraX and fill it in the article shown in TeXstudio replacing the placeholder of 'xxx.xx'.",https://www.rbvi.ucsf.edu/chimerax/docs/user/commands/angle.html
+texstudio,A-02,Find the name of residue id /A:6 in ChimeraX and fill it in the table of the article shown in TeXstudio replacing the placeholder of '???'.,https://www.rbvi.ucsf.edu/chimerax/docs/user/residue_info.html
+texstudio,A-03,The DNA sequence of Chain A written in TeXstudio is erroneous. Please find the correct answer in ChimeraX and replace the wrong one with it.,https://www.rbvi.ucsf.edu/chimerax/docs/user/commands/sequence.html
+texstudio,A-04,The f(24) of the Fibonacci sequence listed in TeXstudio is erroneous. Please find the correct answer in KAlgebra and replace the wrong one with it.,https://docs.kde.org/stable5/en/kalgebra/kalgebra/commands.html
+texstudio,B-01,The citation of Lean 4 has been written in refs.bib. Please fill \cite in main.tex with it in TeXstudio without modifying .bib file.,https://texstudio-org.github.io/getting_started.html
+texstudio,B-02,"The citation of Celestia has been written in refs.bib. Find the COSPAR ID for Gemini 9A in Celestia and fill it in the article shown in TeXstudio replacing the placeholder of '????-????', and then cite Celestia right after it by filling the \cite macro directly.",http://www.celestiamotherlode.net/catalog/gemini.php
+texstudio,B-03,"The citation of Grass GIS has been written in refs.bib. Find the number of provinces in Piemonte and fill it in the table of the article shown in TeXstudio replacing the placeholder of '0', and then cite Grass GIS right after it by filling the \cite macro directly.",https://grass.osgeo.org/grass84/manuals/v.info.html
+texstudio,B-04,Find the paper named 'A New Method in the Problem of Three Cubes' via Google Scholar and copy its BibTeX to refs.bib.,https://scholar.google.com/
+texstudio,C-01,The depiction of one atom (one of C/O/N) counting in the article shown in TeXstudio is erroneous. Replace it with what you find in ChimeraX.,https://www.rbvi.ucsf.edu/chimerax/docs/user/commands/info.html
+texstudio,C-02,Shown in TeXstudio is deduction rules of λC system of type theory with a typo. Correct it by modifying EXACT ONE letter in the document.,https://texstudio-org.github.io/getting_started.html
+texstudio,C-03,The path of figure 'figs/lat' introduced in the document in TeXstudio is incomplete; try to correct it.,https://texstudio-org.github.io/getting_started.html
+texstudio,C-04,Change and only change with of figs/envelope to 0.48 in TeXstudio.,https://texstudio-org.github.io/getting_started.html
+texstudio,C-05,The Lean 4 code shown in TeXstudio is erroneous; try to correct it by modifying exact one word. You may use VS Code supplied to debug.,https://leanprover.github.io/theorem_proving_in_lean4/
+texstudio,C-06,Modify the formula of the document in TeXstudio till it can be successfully compiled.,https://texstudio-org.github.io/getting_started.html
+texstudio,D-01,Read the document and submit your answer: the value of BB(4).,https://texstudio-org.github.io/getting_started.html
+texstudio,D-02,Read the document and submit your answer: the value of B(5).,https://texstudio-org.github.io/getting_started.html

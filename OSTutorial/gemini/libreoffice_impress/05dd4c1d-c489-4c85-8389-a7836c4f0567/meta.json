@@ -1,0 +1,56 @@
+{
+  "id": "05dd4c1d-c489-4c85-8389-a7836c4f0567",
+  "category": "libreoffice_impress",
+  "instruction": "Align the text of the first textbox on slide 3 to the right, on slide 4 to the center, and on slide 5 to the left. Ensure that the alignment is applied correctly to each respective slide.",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189747,
+  "model": "gemini-3.8-flash",
+  "program": "libreoffice_impress",
+  "version": "7.3.7.2",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://books.libreoffice.org/en/IG70/IG7002-SlideMastersStylesTemplates.html#toc20",
+    "meta_json": "OSTutorial/human/libreoffice_impress/05dd4c1d-c489-4c85-8389-a7836c4f0567/meta.json",
+    "task_dir": "OSTutorial/human/libreoffice_impress/05dd4c1d-c489-4c85-8389-a7836c4f0567"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 14,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "\"libreoffice impress\" align text keyboard shortcuts ubuntu",
+      "\"libreoffice impress\" align text menu format text",
+      "\"libreoffice impress\" align text shortcut",
+      "\"libreoffice impress\" align text right center left",
+      "\"libreoffice impress\" select text box select all text",
+      "\"libreoffice impress\" text formatting toolbar align",
+      "\"libreoffice impress\" sidebar properties text align",
+      "libreoffice impress format align left centered right shortcuts",
+      "\"Format\" \"Align Text\" \"Left\" \"Right\" \"Centered\" impress",
+      "\"Align Text\" \"Left\" \"Centered\" \"Right\" libreoffice help",
+      "\"libreoffice impress\" select object Tab key",
+      "\"libreoffice impress\" \"select\" \"next object\" Tab",
+      "\"Format - Align Text\" \"Impress\" object selected",
+      "\"Align Text\" in Impress select frame or text"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/libreoffice_impress/05dd4c1d-c489-4c85-8389-a7836c4f0567",
+    "article_markdown": "OSTutorial/gemini/libreoffice_impress/05dd4c1d-c489-4c85-8389-a7836c4f0567/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/libreoffice_impress/05dd4c1d-c489-4c85-8389-a7836c4f0567/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/libreoffice_impress/05dd4c1d-c489-4c85-8389-a7836c4f0567/raw.json",
+    "meta_json": "OSTutorial/gemini/libreoffice_impress/05dd4c1d-c489-4c85-8389-a7836c4f0567/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/libreoffice_impress/05dd4c1d-c489-4c85-8389-a7836c4f0567/images/post_setup.png"
+  },
+  "task_sha256": "3ce45d9d04a319721cda86eda9727f1397f0b292a0ff472bebef920a0a6e9464"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "d06f0d4d-2cd5-4ede-8de9-598629438c6e",
+  "category": "vlc",
+  "instruction": "Can you change the color of the volume slider to black-ish color? I often use the player in a low-light environment, and a darker color scheme would be less straining on my eyes, especially during nighttime usage.",
+  "url": "",
+  "fetched_at_unix": 1770841493,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/vlc/d06f0d4d-2cd5-4ede-8de9-598629438c6e",
+    "article_markdown": "OSTutorial/human/vlc/d06f0d4d-2cd5-4ede-8de9-598629438c6e/article_markdown.md",
+    "raw_json": "OSTutorial/human/vlc/d06f0d4d-2cd5-4ede-8de9-598629438c6e/raw.json"
+  },
+  "images": {
+    "extracted_count": 5,
+    "downloaded_count": 0,
+    "failed_count": 5,
+    "reprocessed_at_unix": 1771738821
+  },
+  "source_type": "ai_generated",
+  "urls": [],
+  "task_sha256": "a0d029cd0d1641a46712bdda5f3b99451ed414dde55db183d8db2a3ec2ce490c"
+}

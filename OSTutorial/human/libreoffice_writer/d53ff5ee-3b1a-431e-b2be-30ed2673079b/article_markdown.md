@@ -1,0 +1,1 @@
+Select all your text to convert. In the menu select Format | Text | lowercase and all your text will be converted to lower case.

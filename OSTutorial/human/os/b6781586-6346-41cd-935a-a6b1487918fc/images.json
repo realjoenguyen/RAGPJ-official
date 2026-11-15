@@ -1,0 +1,14 @@
+{
+  "downloaded": [],
+  "failed": [
+    "https://www.hostinger.com/tutorials/wp-content/uploads/sites/2/2019/04/Date-Time-and-Time-Zone-changed.png",
+    "https://www.hostinger.com/tutorials/wp-content/uploads/sites/2/2019/04/List-of-timezones-on-Ubuntu.png",
+    "https://www.hostinger.com/tutorials/wp-content/uploads/sites/2/2019/04/List-timezones-option-on-Ubuntu.png",
+    "https://www.hostinger.com/tutorials/wp-content/uploads/sites/2/2019/04/The-Automatic-Date-Time-option-turned-off.png",
+    "https://www.hostinger.com/tutorials/wp-content/uploads/sites/2/2019/04/The-Date-Time-menu-of-Ubuntu-1024x576.png",
+    "https://www.hostinger.com/tutorials/wp-content/uploads/sites/2/2019/04/The-Date-Time-menu-of-Ubuntu-with-the-Time-Zone-option-highlighted.png",
+    "https://www.hostinger.com/tutorials/wp-content/uploads/sites/2/2019/04/The-systems-local-timezone-is-set-to-UTC.png",
+    "https://www.hostinger.com/tutorials/wp-content/uploads/sites/2/2019/04/Ubuntus-Time-Zone-map-display.png"
+  ],
+  "extracted_count": 8
+}

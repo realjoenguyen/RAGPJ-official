@@ -1,0 +1,25 @@
+{
+  "id": "eabc805a-bfcf-4460-b250-ac92135819f6",
+  "category": "vs_code",
+  "instruction": "Please help me install the extension Python in VS Code.",
+  "url": "https://code.visualstudio.com/docs/configure/extensions/extension-marketplace",
+  "fetched_at_unix": 1771722024,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_batch_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/vs_code/eabc805a-bfcf-4460-b250-ac92135819f6",
+    "article_markdown": "OSTutorial/human/vs_code/eabc805a-bfcf-4460-b250-ac92135819f6/article_markdown.md",
+    "raw_json": "OSTutorial/human/vs_code/eabc805a-bfcf-4460-b250-ac92135819f6/raw.json"
+  },
+  "images": {
+    "extracted_count": 26,
+    "downloaded_count": 0,
+    "failed_count": 26,
+    "reprocessed_at_unix": 1771738854
+  },
+  "source_type": "human_with_url",
+  "task_sha256": "8215f1f713a842e2b3342ce3f401bb53dcbe32d1840c0524927b1c5c0fc25eb3"
+}

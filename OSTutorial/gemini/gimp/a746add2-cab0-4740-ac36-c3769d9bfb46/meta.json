@@ -1,0 +1,50 @@
+{
+  "id": "a746add2-cab0-4740-ac36-c3769d9bfb46",
+  "category": "gimp",
+  "instruction": "Help me open up the Vignette filter window.",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189722,
+  "model": "gemini-3.8-flash",
+  "program": "gimp",
+  "version": "2.10.30",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://docs.gimp.org/2.10/en/gimp-filter-vignette.html",
+    "meta_json": "OSTutorial/human/gimp/a746add2-cab0-4740-ac36-c3769d9bfb46/meta.json",
+    "task_dir": "OSTutorial/human/gimp/a746add2-cab0-4740-ac36-c3769d9bfb46"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "gimp menu filters light and shadow",
+      "gimp search actions shortcut",
+      "gimp filters light and shadow vignette",
+      "gimp 2.10 vignette filter menu location",
+      "gimp vignette filter documentation",
+      "gimp 2.10 search and run a command shortcut",
+      "gimp convert to rgb working space dialog keep convert",
+      "gimp vignette filter dialog"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/gimp/a746add2-cab0-4740-ac36-c3769d9bfb46",
+    "article_markdown": "OSTutorial/gemini/gimp/a746add2-cab0-4740-ac36-c3769d9bfb46/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/gimp/a746add2-cab0-4740-ac36-c3769d9bfb46/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/gimp/a746add2-cab0-4740-ac36-c3769d9bfb46/raw.json",
+    "meta_json": "OSTutorial/gemini/gimp/a746add2-cab0-4740-ac36-c3769d9bfb46/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/gimp/a746add2-cab0-4740-ac36-c3769d9bfb46/images/post_setup.png"
+  },
+  "task_sha256": "111830cf202d1d752e9e1e3f56860d95b82a472217b1afa05a2fd478bc9fe8d4"
+}

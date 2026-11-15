@@ -1,0 +1,25 @@
+{
+  "downloaded": [
+    {
+      "url": "https://lh3.googleusercontent.com/QJlKTqhHzh9_ml0pWmdYzxr6slgZEuZkjH20s0Z2bxJsyZgBN0aPBnF5Vgt5yS3dnfI=h36",
+      "path": "OSTutorial/human/chrome/93eabf48-6a27-4cb6-b963-7d5fe1e0d3a9/images/QJlKTqhHzh9_ml0pWmdYzxr6slgZEuZkjH20s0Z2bxJsyZgBN0aPBnF5Vgt5yS3dnfI_h36.jpg"
+    },
+    {
+      "url": "https://storage.googleapis.com/support-kms-prod/98qZHjXj7aWX0z9jURhpS2bt7YWpA40Oa74w",
+      "path": "OSTutorial/human/chrome/93eabf48-6a27-4cb6-b963-7d5fe1e0d3a9/images/98qZHjXj7aWX0z9jURhpS2bt7YWpA40Oa74w.jpg"
+    },
+    {
+      "url": "https://storage.googleapis.com/support-kms-prod/XBd6I2cJQuwYF0k1r994uGVgULCoqKoRkCFK",
+      "path": "OSTutorial/human/chrome/93eabf48-6a27-4cb6-b963-7d5fe1e0d3a9/images/XBd6I2cJQuwYF0k1r994uGVgULCoqKoRkCFK.jpg"
+    },
+    {
+      "url": "https://storage.googleapis.com/support-kms-prod/ucCR4jcosqc7AFjcHIgQ0pCZtY6wuOW8LDxv",
+      "path": "OSTutorial/human/chrome/93eabf48-6a27-4cb6-b963-7d5fe1e0d3a9/images/ucCR4jcosqc7AFjcHIgQ0pCZtY6wuOW8LDxv.jpg"
+    }
+  ],
+  "failed": [
+    "https://superuser.com/questions/1417973/images/0KUrR.png",
+    "https://superuser.com/questions/1417973/images/sU3af.png"
+  ],
+  "extracted_count": 0
+}

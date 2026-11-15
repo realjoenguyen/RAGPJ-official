@@ -1,0 +1,58 @@
+{
+  "id": "99146c54-4f37-4ab8-9327-5f3291665e1e",
+  "category": "chrome",
+  "instruction": "Please help me set Chrome to delete my browsing data automatically every time I close the browser.",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189063,
+  "model": "gemini-3.8-flash",
+  "program": "chrome",
+  "version": "130.0.6723.58",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://support.google.com/chrome/community-guide/245444314/how-to-automatically-clear-browsing-data-when-closing-google-chrome-window-a-step-by-step-guide?hl=en",
+    "meta_json": "OSTutorial/human/chrome/99146c54-4f37-4ab8-9327-5f3291665e1e/meta.json",
+    "task_dir": "OSTutorial/human/chrome/99146c54-4f37-4ab8-9327-5f3291665e1e"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 16,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "chrome settings content cookies site data on exit",
+      "chrome delete cookies and site data when you close all windows",
+      "chrome delete browsing data automatically every time I close the browser",
+      "youtube watch v0kxqB7Xa6I",
+      "chrome clear browsing data on exit",
+      "can chrome delete browsing data automatically on exit",
+      "chrome settings clear browsing data on close",
+      "chrome clear browsing history on exit automatically",
+      "site:youtube.com/watch?v=v0kxqB7Xa6I",
+      "\"v0kxqB7Xa6I\"",
+      "\"v0kxqB7Xa6I\" site:youtube.com",
+      "inurl:v0kxqB7Xa6I",
+      "\"Delete data sites have saved to your device when you close all windows\"",
+      "\"chrome://settings/content/siteData\" \"Delete data sites have saved\"",
+      "\"chrome://settings/content/siteData\" \"Default behavior\"",
+      "\"On-device site data\" \"Default behavior\" chrome settings"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/chrome/99146c54-4f37-4ab8-9327-5f3291665e1e",
+    "article_markdown": "OSTutorial/gemini/chrome/99146c54-4f37-4ab8-9327-5f3291665e1e/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/chrome/99146c54-4f37-4ab8-9327-5f3291665e1e/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/chrome/99146c54-4f37-4ab8-9327-5f3291665e1e/raw.json",
+    "meta_json": "OSTutorial/gemini/chrome/99146c54-4f37-4ab8-9327-5f3291665e1e/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/chrome/99146c54-4f37-4ab8-9327-5f3291665e1e/images/post_setup.png"
+  },
+  "task_sha256": "22fcfa65332023c1c0813dc74df577e70481c8a3b673f6e1a36941fe26299656"
+}

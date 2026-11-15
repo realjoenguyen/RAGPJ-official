@@ -1,0 +1,50 @@
+{
+  "id": "9656a811-9b5b-4ddf-99c7-5117bcef0626",
+  "category": "chrome",
+  "instruction": "I want Chrome to warn me whenever I visit a potentially harmful or unsafe website. Can you enable this safety feature?",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189716,
+  "model": "gemini-3.8-flash",
+  "program": "chrome",
+  "version": "130.0.6723.58",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://support.google.com/chrome/answer/9890866?hl=en&co=GENIE.Platform%3DDesktop",
+    "meta_json": "OSTutorial/human/chrome/9656a811-9b5b-4ddf-99c7-5117bcef0626/meta.json",
+    "task_dir": "OSTutorial/human/chrome/9656a811-9b5b-4ddf-99c7-5117bcef0626"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "chrome settings security direct url chrome settings security",
+      "chrome standard protection enhanced protection safe browsing warning",
+      "chrome enable safe browsing steps ubuntu",
+      "chrome preferences json safebrowsing enabled",
+      "chrome settings privacy and security security safe browsing options",
+      "chrome safe browsing settings url",
+      "chrome enable safe browsing official help",
+      "chrome keyboard shortcut open settings linux"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/chrome/9656a811-9b5b-4ddf-99c7-5117bcef0626",
+    "article_markdown": "OSTutorial/gemini/chrome/9656a811-9b5b-4ddf-99c7-5117bcef0626/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/chrome/9656a811-9b5b-4ddf-99c7-5117bcef0626/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/chrome/9656a811-9b5b-4ddf-99c7-5117bcef0626/raw.json",
+    "meta_json": "OSTutorial/gemini/chrome/9656a811-9b5b-4ddf-99c7-5117bcef0626/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/chrome/9656a811-9b5b-4ddf-99c7-5117bcef0626/images/post_setup.png"
+  },
+  "task_sha256": "b0320d50def9e2482a8e6d4ac935c1de4aa8aeff50ca3cddfdc6459bcb428516"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "a53f80cd-4a90-4490-8310-097b011433f6",
+  "category": "libreoffice_impress",
+  "urls": [
+    "https://books.libreoffice.org/en/IG74/IG7401-IntroducingImpress.html#toc10",
+    "https://books.libreoffice.org/en/IG70/IG7003-AddingFormattingText.html#toc23",
+    "https://books.libreoffice.org/en/IG70/IG7003-AddingFormattingText.html#toc27"
+  ],
+  "url": "https://books.libreoffice.org/en/IG74/IG7401-IntroducingImpress.html#toc10",
+  "source_type": "human_with_url",
+  "fetched_at_unix": 1773355252,
+  "task_sha256": "09e2a10fecb4513bb70d312ef6016b694bedd0b04ad2da19fbfa57cbcae36b82"
+}

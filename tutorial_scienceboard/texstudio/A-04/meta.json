@@ -1,0 +1,15 @@
+{
+  "id": "A-04",
+  "category": "texstudio",
+  "instruction": "The f(24) of the Fibonacci sequence listed in TeXstudio is erroneous. Please find the correct answer in KAlgebra and replace the wrong one with it.",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/texstudio/A-04",
+    "article_markdown": "tutorial_scienceboard/texstudio/A-04/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb4",
+  "fetched_at_unix": 1791393171
+}

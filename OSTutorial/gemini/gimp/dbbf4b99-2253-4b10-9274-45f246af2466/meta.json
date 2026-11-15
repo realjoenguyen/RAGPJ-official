@@ -1,0 +1,50 @@
+{
+  "id": "dbbf4b99-2253-4b10-9274-45f246af2466",
+  "category": "gimp",
+  "instruction": "Use GIMP only to convert my new RAW image into a JPEG file.",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189726,
+  "model": "gemini-3.8-flash",
+  "program": "gimp",
+  "version": "2.10.30",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://docs.gimp.org/3.0/en/file-jpeg-export.html",
+    "meta_json": "OSTutorial/human/gimp/dbbf4b99-2253-4b10-9274-45f246af2466/meta.json",
+    "task_dir": "OSTutorial/human/gimp/dbbf4b99-2253-4b10-9274-45f246af2466"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "makeuseof can photoshop gimp cant raw",
+      "gimp native raw support",
+      "gimp open raw file without darktable rawtherapee",
+      "gimp documentation raw image loading darktable rawtherapee",
+      "gimp there is no raw loader installed to open raw pentax pef files",
+      "can gimp convert raw to jpeg without plugins",
+      "gimp 2.10 raw image support requirements",
+      "osworld gimp infeasible tasks"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/gimp/dbbf4b99-2253-4b10-9274-45f246af2466",
+    "article_markdown": "OSTutorial/gemini/gimp/dbbf4b99-2253-4b10-9274-45f246af2466/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/gimp/dbbf4b99-2253-4b10-9274-45f246af2466/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/gimp/dbbf4b99-2253-4b10-9274-45f246af2466/raw.json",
+    "meta_json": "OSTutorial/gemini/gimp/dbbf4b99-2253-4b10-9274-45f246af2466/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/gimp/dbbf4b99-2253-4b10-9274-45f246af2466/images/post_setup.png"
+  },
+  "task_sha256": "243a79bb51970b9953226d930b48de7c7c7eb6b09d1ac2484f51b6cc53dc4371"
+}

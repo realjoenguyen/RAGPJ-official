@@ -1,0 +1,15 @@
+{
+  "id": "A-01",
+  "category": "celestia",
+  "instruction": "Set the Julian date to 2400000 in Celestia.",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/celestia/A-01",
+    "article_markdown": "tutorial_scienceboard/celestia/A-01/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb",
+  "fetched_at_unix": 1791390396
+}

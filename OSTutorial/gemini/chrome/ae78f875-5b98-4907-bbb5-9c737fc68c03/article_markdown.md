@@ -1,0 +1,1 @@
+Infeasible. Google Chrome does not have a native setting to configure the number of search results displayed per page, and Google Search has deprecated and removed the "Results per page" customization option from its search settings.

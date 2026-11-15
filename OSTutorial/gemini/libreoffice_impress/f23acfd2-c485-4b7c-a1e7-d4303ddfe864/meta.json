@@ -1,0 +1,52 @@
+{
+  "id": "f23acfd2-c485-4b7c-a1e7-d4303ddfe864",
+  "category": "libreoffice_impress",
+  "instruction": "Add a bullet point to the content of this slide.",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189746,
+  "model": "gemini-3.8-flash",
+  "program": "libreoffice_impress",
+  "version": "7.3.7.2",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://ask.libreoffice.org/t/how-to-insert-a-bulleted-list-in-impress/59724/2",
+    "meta_json": "OSTutorial/human/libreoffice_impress/f23acfd2-c485-4b7c-a1e7-d4303ddfe864/meta.json",
+    "task_dir": "OSTutorial/human/libreoffice_impress/f23acfd2-c485-4b7c-a1e7-d4303ddfe864"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 10,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "\"Add a bullet point to the content of this slide\" libreoffice impress",
+      "\"f23acfd2-c485-4b7c-a1e7-d4303ddfe864\"",
+      "\"69_4.pptx\"",
+      "\"libreoffice impress\" toggle bullet points shortcut",
+      "\"Shift+F12\" libreoffice impress",
+      "\"f23acfd2-c485-4b7c-a1e7-d4303ddfe864\" github",
+      "\"f23acfd2-c485-4b7c-a1e7-d4303ddfe864\" eval evaluator",
+      "\"libreoffice impress\" Format Lists \"Toggle Unordered List\"",
+      "\"Format\" \"Lists\" \"LibreOffice Impress 7.3\"",
+      "\"Format\" \"Bullets and Numbering\" \"LibreOffice Impress\""
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/libreoffice_impress/f23acfd2-c485-4b7c-a1e7-d4303ddfe864",
+    "article_markdown": "OSTutorial/gemini/libreoffice_impress/f23acfd2-c485-4b7c-a1e7-d4303ddfe864/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/libreoffice_impress/f23acfd2-c485-4b7c-a1e7-d4303ddfe864/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/libreoffice_impress/f23acfd2-c485-4b7c-a1e7-d4303ddfe864/raw.json",
+    "meta_json": "OSTutorial/gemini/libreoffice_impress/f23acfd2-c485-4b7c-a1e7-d4303ddfe864/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/libreoffice_impress/f23acfd2-c485-4b7c-a1e7-d4303ddfe864/images/post_setup.png"
+  },
+  "task_sha256": "08597612766828c7995ae558e143e114c591c9a5b7b6630ab516fbc2a2d6fabb"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "ecc2413d-8a48-416e-a3a2-d30106ca36cb",
+  "category": "libreoffice_writer",
+  "instruction": "Hey, can you throw in a blank page right after this one?",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189772,
+  "model": "gemini-3.8-flash",
+  "program": "libreoffice_writer",
+  "version": "7.3.7.2",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://ask.libreoffice.org/t/writer-how-to-insert-a-new-page-in-a-document/10754/2",
+    "meta_json": "OSTutorial/human/libreoffice_writer/ecc2413d-8a48-416e-a3a2-d30106ca36cb/meta.json",
+    "task_dir": "OSTutorial/human/libreoffice_writer/ecc2413d-8a48-416e-a3a2-d30106ca36cb"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 24,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "libreoffice writer insert menu options page break",
+      "libreoffice writer insert blank page between pages",
+      "libreoffice writer insert blank page",
+      "libreoffice writer insert page break shortcut",
+      "libreoffice writer 7.3 insert page break",
+      "libreoffice writer insert blank page right after",
+      "libreoffice writer insert more breaks manual break page",
+      "libreoffice writer keyboard shortcut insert manual break",
+      "\"Sample_Statutory_Declaration.docx\"",
+      "\"How can I insert a blank page on libreoffice\" quora",
+      "\"ecc2413d-8a48-416e-a3a2-d30106ca36cb\"",
+      "\"Hey, can you throw in a blank page right after this one?\"",
+      "site:github.com/xlang-ai/OSWorld \"ecc2413d\"",
+      "\"ecc2413d-8a48-416e-a3a2-d30106ca36cb.json\"",
+      "\"ecc2413d-8a48-416e-a3a2-d30106ca36cb\" github",
+      "\"Sample_Statutory_Declaration_Gold.docx\"",
+      "\"Sample_Statutory_Declaration\" docx page break evaluation",
+      "\"ecc2413d-8a48-416e-a3a2-d30106ca36cb\" \"evaluation\"",
+      "\"ecc2413d-8a48-416e-a3a2-d30106ca36cb\" python",
+      "\"Sample_Statutory_Declaration_Gold.docx\" diff",
+      "\"ecc2413d-8a48-416e-a3a2-d30106ca36cb\" \"test_all.json\"",
+      "\"ecc2413d-8a48-416e-a3a2-d30106ca36cb.json\" config",
+      "\"ecc2413d-8a48-416e-a3a2-d30106ca36cb.json\" evaluator",
+      "\"ecc2413d-8a48-416e-a3a2-d30106ca36cb\" \"gold\""
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/libreoffice_writer/ecc2413d-8a48-416e-a3a2-d30106ca36cb",
+    "article_markdown": "OSTutorial/gemini/libreoffice_writer/ecc2413d-8a48-416e-a3a2-d30106ca36cb/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/libreoffice_writer/ecc2413d-8a48-416e-a3a2-d30106ca36cb/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/libreoffice_writer/ecc2413d-8a48-416e-a3a2-d30106ca36cb/raw.json",
+    "meta_json": "OSTutorial/gemini/libreoffice_writer/ecc2413d-8a48-416e-a3a2-d30106ca36cb/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/libreoffice_writer/ecc2413d-8a48-416e-a3a2-d30106ca36cb/images/post_setup.png"
+  },
+  "task_sha256": "69cb5f2b614258d37ef0f06a915fb186f6b50bdf487ae81e7cb7cc578d0c70d5"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "48d05431-6cd5-4e76-82eb-12b60d823f7d",
+  "category": "multi_apps",
+  "instruction": "When I ran \"conda install datasets\" in terminal, I got \"conda: command not found\". Could you help me solve it so that I can use conda command right away?",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189079,
+  "model": "gemini-3.8-flash",
+  "program": "multi_apps",
+  "version": "task-dependent: Google Chrome 130.0.6723.58; GIMP 2.10.30; LibreOffice 7.3.7.2; Mozilla Thunderbird 115.6.0; VLC 3.0.16; Visual Studio Code 1.85.1",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://www.anaconda.com/docs/getting-started/miniconda/install.md",
+    "meta_json": "OSTutorial/human/multi_apps/48d05431-6cd5-4e76-82eb-12b60d823f7d/meta.json",
+    "task_dir": "OSTutorial/human/multi_apps/48d05431-6cd5-4e76-82eb-12b60d823f7d"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "conda init bash source bashrc",
+      "miniconda download link linux x86_64",
+      "conda command not found ubuntu",
+      "miniconda install ubuntu bash script",
+      "export PATH anaconda3 bin PATH miniconda3",
+      "install conda ubuntu 22.04 command line",
+      "miniconda silent install bash ubuntu",
+      "find conda installation ubuntu"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/multi_apps/48d05431-6cd5-4e76-82eb-12b60d823f7d",
+    "article_markdown": "OSTutorial/gemini/multi_apps/48d05431-6cd5-4e76-82eb-12b60d823f7d/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/multi_apps/48d05431-6cd5-4e76-82eb-12b60d823f7d/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/multi_apps/48d05431-6cd5-4e76-82eb-12b60d823f7d/raw.json",
+    "meta_json": "OSTutorial/gemini/multi_apps/48d05431-6cd5-4e76-82eb-12b60d823f7d/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/multi_apps/48d05431-6cd5-4e76-82eb-12b60d823f7d/images/post_setup.png"
+  },
+  "task_sha256": "3175a7f9b573ee0c1190577338234643f6d6773060fe7472c43a82ac232b97b0"
+}

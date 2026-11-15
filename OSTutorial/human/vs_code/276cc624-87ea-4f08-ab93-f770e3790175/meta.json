@@ -1,0 +1,25 @@
+{
+  "id": "276cc624-87ea-4f08-ab93-f770e3790175",
+  "category": "vs_code",
+  "instruction": "Please help me set the current user's line length for code wrapping to 50 characters in VS Code.",
+  "url": "https://www.quora.com/unanswered/How-do-you-set-the-line-length-in-Visual-Studio-Code",
+  "fetched_at_unix": 1770841541,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/vs_code/276cc624-87ea-4f08-ab93-f770e3790175",
+    "article_markdown": "OSTutorial/human/vs_code/276cc624-87ea-4f08-ab93-f770e3790175/article_markdown.md",
+    "raw_json": "OSTutorial/human/vs_code/276cc624-87ea-4f08-ab93-f770e3790175/raw.json"
+  },
+  "images": {
+    "extracted_count": 7,
+    "downloaded_count": 0,
+    "failed_count": 7,
+    "reprocessed_at_unix": 1771738851
+  },
+  "source_type": "human_with_url",
+  "task_sha256": "d45d2cb5b37334e222c8dfaec337664eecc0cde031139a36d463aa42619b5111"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "b6781586-6346-41cd-935a-a6b1487918fc",
+  "category": "os",
+  "instruction": "I want to set my current time zone to UTC+0. Can you help me?",
+  "url": "https://help.ubuntu.com/lts/ubuntu-help/clock-timezone.html.en",
+  "fetched_at_unix": 1770841429,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/os/b6781586-6346-41cd-935a-a6b1487918fc",
+    "article_markdown": "OSTutorial/human/os/b6781586-6346-41cd-935a-a6b1487918fc/article_markdown.md",
+    "raw_json": "OSTutorial/human/os/b6781586-6346-41cd-935a-a6b1487918fc/raw.json"
+  },
+  "images": {
+    "extracted_count": 0,
+    "downloaded_count": 0,
+    "failed_count": 0,
+    "reprocessed_at_unix": 1771738829
+  },
+  "source_type": "human_with_url",
+  "task_sha256": "576d58ef66b663a285decb6ebb6eba4a05028c58a54d30dc611ea05a5e09b880"
+}

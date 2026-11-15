@@ -1,0 +1,25 @@
+{
+  "id": "a4d98375-215b-4a4d-aee9-3d4370fccc41",
+  "category": "os",
+  "instruction": "I want to have my computer automatically locked after I leaved. Can you help me?",
+  "url": "https://help.ubuntu.com/lts/ubuntu-help/privacy-screen-lock.html.en",
+  "fetched_at_unix": 1770841425,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/os/a4d98375-215b-4a4d-aee9-3d4370fccc41",
+    "article_markdown": "OSTutorial/human/os/a4d98375-215b-4a4d-aee9-3d4370fccc41/article_markdown.md",
+    "raw_json": "OSTutorial/human/os/a4d98375-215b-4a4d-aee9-3d4370fccc41/raw.json"
+  },
+  "images": {
+    "extracted_count": 0,
+    "downloaded_count": 0,
+    "failed_count": 0,
+    "reprocessed_at_unix": 1771738829
+  },
+  "source_type": "human_with_url",
+  "task_sha256": "9aa2920e88b502b4b5164c97e1376de67d676671eaba38d21dd44f4707a1703c"
+}

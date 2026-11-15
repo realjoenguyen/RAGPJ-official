@@ -1,0 +1,50 @@
+{
+  "id": "3f49d2cc-f400-4e7d-90cc-9b18e401cc31",
+  "category": "thunderbird",
+  "instruction": "I've got a bunch of email accounts in Thunderbird, and it's a hassle to check them one by one. Can you show me how to set up a unified inbox so I can see all my emails in one place?",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189795,
+  "model": "gemini-3.8-flash",
+  "program": "thunderbird",
+  "version": "115.6.0",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://support.mozilla.org/en-US/questions/1009047",
+    "meta_json": "OSTutorial/human/thunderbird/3f49d2cc-f400-4e7d-90cc-9b18e401cc31/meta.json",
+    "task_dir": "OSTutorial/human/thunderbird/3f49d2cc-f400-4e7d-90cc-9b18e401cc31"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "thunderbird folder pane options unified folders",
+      "thunderbird 115 folder modes unified folders",
+      "thunderbird 115 unified folders how to enable",
+      "thunderbird 115 unified inbox supernova",
+      "thunderbird view folders unified shortcuts",
+      "thunderbird appmenu folders unified folders",
+      "thunderbird customize unified folders select folders",
+      "thunderbird unified folders missing or not showing"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/thunderbird/3f49d2cc-f400-4e7d-90cc-9b18e401cc31",
+    "article_markdown": "OSTutorial/gemini/thunderbird/3f49d2cc-f400-4e7d-90cc-9b18e401cc31/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/thunderbird/3f49d2cc-f400-4e7d-90cc-9b18e401cc31/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/thunderbird/3f49d2cc-f400-4e7d-90cc-9b18e401cc31/raw.json",
+    "meta_json": "OSTutorial/gemini/thunderbird/3f49d2cc-f400-4e7d-90cc-9b18e401cc31/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/thunderbird/3f49d2cc-f400-4e7d-90cc-9b18e401cc31/images/post_setup.png"
+  },
+  "task_sha256": "4ab5b3efc0d6ffb3c7efd1b2a163b3f46728c25203b526f00a977e920dd7e8b9"
+}

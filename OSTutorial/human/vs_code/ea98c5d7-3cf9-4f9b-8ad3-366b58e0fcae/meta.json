@@ -1,0 +1,32 @@
+{
+  "id": "ea98c5d7-3cf9-4f9b-8ad3-366b58e0fcae",
+  "category": "vs_code",
+  "instruction": "Please help me remove the shortcut \"ctrl+f\" for Tree view Find (Explorer search) in VS Code Explorer view to avoid shortcut conflict.",
+  "url": "https://code.visualstudio.com/docs/configure/keybindings",
+  "fetched_at_unix": 1770862138,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_batch_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/vs_code/ea98c5d7-3cf9-4f9b-8ad3-366b58e0fcae",
+    "article_markdown": "OSTutorial/human/vs_code/ea98c5d7-3cf9-4f9b-8ad3-366b58e0fcae/article_markdown.md",
+    "raw_json": "OSTutorial/human/vs_code/ea98c5d7-3cf9-4f9b-8ad3-366b58e0fcae/raw.json"
+  },
+  "images": {
+    "extracted_count": 11,
+    "downloaded_count": 0,
+    "failed_count": 11,
+    "reprocessed_at_unix": 1771738862
+  },
+  "source_type": "human_with_url",
+  "replaced_human_tutorial": {
+    "original_source_type": "human_with_url",
+    "original_url": "https://code.visualstudio.com/docs/configure/keybindings",
+    "reason": "Human tutorial (generic VS Code docs snippet) gave the right-click Remove Keybinding mechanism but never named the target command id, so agents right-clicked the wrong duplicate 'Find' entry (actions.find, editor Find) instead of list.find (Explorer Tree Find). Replaced with Gemini-verified tutorial that explicitly names list.find, from tutorial_osworld_gemini.",
+    "replaced_from": "OSTutorial/gemini/vs_code/ea98c5d7-3cf9-4f9b-8ad3-366b58e0fcae/meta.json",
+    "replaced_at_unix": 1785881424
+  },
+  "task_sha256": "d94e9179419cfb0b3cf554d4156d167142b0c30281603081b99a1b76f459be07"
+}

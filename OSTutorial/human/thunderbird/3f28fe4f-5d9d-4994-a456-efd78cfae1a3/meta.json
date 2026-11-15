@@ -1,0 +1,25 @@
+{
+  "id": "3f28fe4f-5d9d-4994-a456-efd78cfae1a3",
+  "category": "thunderbird",
+  "instruction": "Set up a plain text signature for my email account in Thunderbird. The first line is my name \"Anonym\" and the second line is my affiliation \"XYZ Lab\".",
+  "url": "https://www.adsigner.com/user-manual/signatures/setup-email-client-thunderbird/#:~:text=is%20probably%20hidden.-,Right%20click%20on%20the%20empty%20space%20at%20the%20top%20of,signature%20from%20a%20file%20instead.",
+  "fetched_at_unix": 1771721997,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_batch_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/thunderbird/3f28fe4f-5d9d-4994-a456-efd78cfae1a3",
+    "article_markdown": "OSTutorial/human/thunderbird/3f28fe4f-5d9d-4994-a456-efd78cfae1a3/article_markdown.md",
+    "raw_json": "OSTutorial/human/thunderbird/3f28fe4f-5d9d-4994-a456-efd78cfae1a3/raw.json"
+  },
+  "images": {
+    "extracted_count": 13,
+    "downloaded_count": 0,
+    "failed_count": 13,
+    "reprocessed_at_unix": 1771738832
+  },
+  "source_type": "human_with_url",
+  "task_sha256": "ac84beba357dda872935aadbe42500dc246d896b02d2c1c8956b9eeec7c64aa5"
+}

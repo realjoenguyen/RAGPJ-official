@@ -1,0 +1,50 @@
+{
+  "id": "7a5a7856-f1b6-42a4-ade9-1ca81ca0f263",
+  "category": "chrome",
+  "instruction": "Can you save this webpage I'm looking at to bookmarks bar so I can come back to it later?",
+  "source_type": "gemini_generated",
+  "fetched_at_unix": 1789189715,
+  "model": "gemini-3.8-flash",
+  "program": "chrome",
+  "version": "130.0.6723.58",
+  "ubuntu_version": "Ubuntu 22.04.3 LTS",
+  "screenshot_source": "tutorial_post_setup",
+  "human_tutorial": {
+    "source_type": "human_with_url",
+    "url": "https://support.google.com/chrome/answer/188842?hl=en&co=GENIE.Platform%3DDesktop",
+    "meta_json": "OSTutorial/human/chrome/7a5a7856-f1b6-42a4-ade9-1ca81ca0f263/meta.json",
+    "task_dir": "OSTutorial/human/chrome/7a5a7856-f1b6-42a4-ade9-1ca81ca0f263"
+  },
+  "google_search": {
+    "enabled": true,
+    "required": true,
+    "target_call_count": 8,
+    "call_count": 8,
+    "target_satisfied": true,
+    "strict_target": false,
+    "queries": [
+      "chrome show bookmarks bar shortcut linux",
+      "chrome bookmark this tab folder bookmarks bar",
+      "chrome bookmark current tab shortcut linux",
+      "chrome bookmark star icon address bar",
+      "chrome bookmark menu options bookmark this tab",
+      "chrome 130 bookmark dialog options",
+      "chrome bookmark current page ubuntu",
+      "chrome bookmark manager bookmarks bar"
+    ]
+  },
+  "fetch": {
+    "ok": true,
+    "via": "gemini_interactions_api",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/gemini/chrome/7a5a7856-f1b6-42a4-ade9-1ca81ca0f263",
+    "article_markdown": "OSTutorial/gemini/chrome/7a5a7856-f1b6-42a4-ade9-1ca81ca0f263/article_markdown.md",
+    "input_prompt": "OSTutorial/gemini/chrome/7a5a7856-f1b6-42a4-ade9-1ca81ca0f263/input_prompt.md",
+    "raw_json": "OSTutorial/gemini/chrome/7a5a7856-f1b6-42a4-ade9-1ca81ca0f263/raw.json",
+    "meta_json": "OSTutorial/gemini/chrome/7a5a7856-f1b6-42a4-ade9-1ca81ca0f263/meta.json",
+    "post_setup_screenshot": "OSTutorial/gemini/chrome/7a5a7856-f1b6-42a4-ade9-1ca81ca0f263/images/post_setup.png"
+  },
+  "task_sha256": "e42d84ee1bb6abeb20599b60eb90a756f5b296ea491bf428cad18ee9690f1764"
+}

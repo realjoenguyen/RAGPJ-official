@@ -1,0 +1,32 @@
+{
+  "id": "08c73485-7c6d-4681-999d-919f5c32dcfa",
+  "category": "thunderbird",
+  "instruction": "Thunderbird's message filters seem to only fire on Inbox automatically. If you want to filter on subfolders, you'd have to start this filter manually. I am wondering if the filter can be applied automatically. Could you help me apply automatic message filters to subfolders",
+  "url": "https://superuser.com/questions/544480/how-to-apply-automatic-message-filters-to-subfolders-too?noredirect=1&lq=1",
+  "fetched_at_unix": 1770841488,
+  "fetch": {
+    "ok": true,
+    "via": "firecrawl_v2_scrape",
+    "error": null
+  },
+  "paths": {
+    "task_dir": "OSTutorial/human/thunderbird/08c73485-7c6d-4681-999d-919f5c32dcfa",
+    "article_markdown": "OSTutorial/human/thunderbird/08c73485-7c6d-4681-999d-919f5c32dcfa/article_markdown.md",
+    "raw_json": "OSTutorial/human/thunderbird/08c73485-7c6d-4681-999d-919f5c32dcfa/raw.json"
+  },
+  "images": {
+    "extracted_count": 2,
+    "downloaded_count": 0,
+    "failed_count": 2,
+    "reprocessed_at_unix": 1771738819
+  },
+  "source_type": "human_with_url",
+  "replaced_human_tutorial": {
+    "original_source_type": "human_with_url",
+    "original_url": "https://superuser.com/questions/544480/how-to-apply-automatic-message-filters-to-subfolders-too?noredirect=1&lq=1",
+    "reason": "Human tutorial (superuser.com) referenced a classic 'Tools' menu-bar item that this Thunderbird build hides by default (hamburger icon only), causing grounding to fail and the agent to emit agent.fail(); replaced with Gemini-verified native-UI tutorial from tutorial_osworld_gemini.",
+    "replaced_from": "OSTutorial/gemini/thunderbird/08c73485-7c6d-4681-999d-919f5c32dcfa/meta.json",
+    "replaced_at_unix": 1785880969
+  },
+  "task_sha256": "8e17f8b56d1db9037d1cc35fbf15a85295c4c7e500e1f3d372ba84855a2e3144"
+}

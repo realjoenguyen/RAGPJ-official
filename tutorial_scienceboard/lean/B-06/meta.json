@@ -1,0 +1,15 @@
+{
+  "id": "B-06",
+  "category": "lean",
+  "instruction": "theorem AA_2 [Ring R] (N : Ideal R) [DivisionRing (R ⧸ N)] (a : R) : (∃ t : N, t = a * a) → (∃ t' : N, t' = a) := by sorry",
+  "url": "",
+  "source_type": "ai_generated",
+  "urls": [],
+  "paths": {
+    "task_dir": "tutorial_scienceboard/lean/B-06",
+    "article_markdown": "tutorial_scienceboard/lean/B-06/article_markdown.md"
+  },
+  "model": "gemini-3.8-flash",
+  "generated_from": "gemini_sb6",
+  "fetched_at_unix": 1791400083
+}
